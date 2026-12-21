@@ -1,0 +1,31 @@
+[
+  {
+    "path": "/hub/v1/nodes/c/agents",
+    "status": 200,
+    "method": "POST"
+  },
+  {
+    "path": "/hub/v1/nodes/c/agents/qawriter",
+    "status": 200,
+    "method": "PATCH"
+  },
+  {
+    "path": "/hub/v1/nodes/c/agents/qawriter/restart",
+    "status": 200,
+    "method": "POST"
+  },
+  {
+    "retainedSelection": false
+  },
+  {
+    "changedInstance": true
+  },
+  {
+    "path": "/hub/v1/nodes/c/agents/qawriter",
+    "status": 200,
+    "method": "DELETE"
+  },
+  {
+    "removed": true
+  }
+]

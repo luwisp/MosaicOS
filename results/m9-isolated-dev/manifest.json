@@ -1,0 +1,1056 @@
+{
+  "python": "3.13.11",
+  "arch": "x86_64",
+  "image": "59d974344c792698dd724f8fc345243ef42292d57c91acf1a89e1dc2363bf697",
+  "judge": {
+    "data_verified": true,
+    "hidden": {
+      "F1": {
+        "count": 398,
+        "original_passed_hidden": true,
+        "original_passed_public": false,
+        "reference_passed": true
+      },
+      "F2": {
+        "count": 363,
+        "original_passed_hidden": false,
+        "original_passed_public": false,
+        "reference_passed": true
+      },
+      "F3": {
+        "count": 363,
+        "original_passed_hidden": false,
+        "original_passed_public": false,
+        "reference_passed": true
+      },
+      "F4": {
+        "count": 781,
+        "original_passed_hidden": false,
+        "original_passed_public": false,
+        "reference_passed": true
+      }
+    },
+    "hidden_verified": true
+  },
+  "model": {
+    "name": "deepseek-flash",
+    "temperature": 0,
+    "max_output_tokens": 2048,
+    "gateway_slots": 2,
+    "paid_probe": false,
+    "max_calls": 2592
+  },
+  "remote": {
+    "alias": "school",
+    "python": "3.12.3",
+    "arch": "x86_64",
+    "distinct": true,
+    "roundtrip_ms": [
+      27.19087999957992,
+      18.919117000223196,
+      28.89716300069267
+    ],
+    "upload_bytes_per_s": 3145608,
+    "snapshot": {
+      "hosts": [
+        {
+          "capacity": {
+            "cpu_m": 32000,
+            "mem_mib": 15587,
+            "gpu_mib": 0
+          },
+          "static": {
+            "cpu_m": 2000,
+            "mem_mib": 2048,
+            "gpu_mib": 0
+          },
+          "budget": {
+            "cpu_m": 2000,
+            "mem_mib": 2048,
+            "gpu_mib": 0
+          },
+          "reserved": {
+            "cpu_m": 0,
+            "mem_mib": 0,
+            "gpu_mib": 0
+          },
+          "grantable": {
+            "cpu_m": 2000,
+            "mem_mib": 2048,
+            "gpu_mib": 0
+          },
+          "conservative": true,
+          "host_id": "local",
+          "sampler": "b",
+          "sample": {
+            "cpu_m": 32000,
+            "mem_mib": 15587,
+            "free_cpu_m": 31652,
+            "free_mem_mib": 10269,
+            "gpu_mib": 0,
+            "free_gpu_mib": 0,
+            "disk_mib": 7749
+          },
+          "age_s": 2.694312655,
+          "active": 0,
+          "development": false,
+          "online": true,
+          "snapshot_id": "b:06bb6faac1e6fe1894cd61178052e553:5"
+        },
+        {
+          "capacity": {
+            "cpu_m": 8000,
+            "mem_mib": 7935,
+            "gpu_mib": 0
+          },
+          "static": {
+            "cpu_m": 2000,
+            "mem_mib": 2048,
+            "gpu_mib": 0
+          },
+          "budget": {
+            "cpu_m": 2000,
+            "mem_mib": 2048,
+            "gpu_mib": 0
+          },
+          "reserved": {
+            "cpu_m": 0,
+            "mem_mib": 0,
+            "gpu_mib": 0
+          },
+          "grantable": {
+            "cpu_m": 2000,
+            "mem_mib": 2048,
+            "gpu_mib": 0
+          },
+          "conservative": true,
+          "host_id": "school",
+          "sampler": "c",
+          "sample": {
+            "cpu_m": 8000,
+            "mem_mib": 7935,
+            "free_cpu_m": 6990,
+            "free_mem_mib": 5740,
+            "gpu_mib": 0,
+            "free_gpu_mib": 0,
+            "disk_mib": 44944
+          },
+          "age_s": 0.005157448,
+          "active": 0,
+          "development": false,
+          "online": true,
+          "snapshot_id": "c:f73285b24138b0c2ddf29bdffec98390:1"
+        }
+      ],
+      "nodes": {
+        "b": {
+          "policy": "mlfq",
+          "max_inflight": 4,
+          "aging_s": 2.0,
+          "threshold_s": 0.5,
+          "inflight": 0,
+          "queued": 0,
+          "control": 0,
+          "usage_ms": {},
+          "waiting": [],
+          "running": [],
+          "recent": [],
+          "node": "b",
+          "host_id": "local",
+          "boot_id": "06bb6faac1e6fe1894cd61178052e553",
+          "seq": 5,
+          "age_s": 2.694312655,
+          "online": true,
+          "instances": 8,
+          "active": 0,
+          "reason": null,
+          "development": false
+        },
+        "c": {
+          "policy": "mlfq",
+          "max_inflight": 4,
+          "aging_s": 2.0,
+          "threshold_s": 0.5,
+          "inflight": 0,
+          "queued": 0,
+          "control": 0,
+          "usage_ms": {},
+          "waiting": [],
+          "running": [],
+          "recent": [],
+          "node": "c",
+          "host_id": "school",
+          "boot_id": "f73285b24138b0c2ddf29bdffec98390",
+          "seq": 1,
+          "age_s": 0.005157448,
+          "online": true,
+          "instances": 8,
+          "active": 0,
+          "reason": null,
+          "development": false
+        }
+      },
+      "ready": [],
+      "leases": [],
+      "gateway": {
+        "active": 0,
+        "capacity": 2
+      },
+      "policy": "S5",
+      "decision_id": null,
+      "overhead_ns": 4217,
+      "development_hosts": [],
+      "node_list": [
+        {
+          "node": "b",
+          "host_id": "local",
+          "boot_id": "06bb6faac1e6fe1894cd61178052e553",
+          "seq": 5,
+          "age_s": 2.694312655,
+          "online": true,
+          "instances": 8,
+          "active": 0,
+          "reason": null,
+          "development": false
+        },
+        {
+          "node": "c",
+          "host_id": "school",
+          "boot_id": "f73285b24138b0c2ddf29bdffec98390",
+          "seq": 1,
+          "age_s": 0.005157448,
+          "online": true,
+          "instances": 8,
+          "active": 0,
+          "reason": null,
+          "development": false
+        }
+      ]
+    },
+    "capacity": true
+  },
+  "matrix": {
+    "E4": 216,
+    "E5": 144,
+    "E6": 9
+  },
+  "sources": {
+    "uv.lock": "48886ced7d83f28bb1540452c79c422a927b9947dbaa954dfed741199c127f24",
+    "pyproject.toml": "16fed4a27a9d06f3f5c67ede8a3fd3292af2a996f3ef4d18b4c5fe2daa74c3af",
+    "docs/M9-M11/matrix.csv": "c52d3a8d4a3ecb2f8c7a9b163dcda82c46a6e00dfc8e82f4d6a36c78b34eaab1",
+    "docs/M9-M11/cases.json": "e70c5968c4007f5cbf930db8d582ae987747291876297eb0716dc5bed33cd2d4",
+    "mosaic/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mosaic/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "mosaic/acp_bridge.py": "09c64037cf97846205dc56305250e241b90902d6a102679f73089ac267d9c9bb",
+    "mosaic/adapters/__init__.py": "28c9e4962796d141ad5a2704f002784477dd5dc912cbf693b653b217a5ac5916",
+    "mosaic/adapters/base.py": "c36bbb57c815fba546f37144a96226ad30615514c8808938b3c3e53573df14eb",
+    "mosaic/adapters/codex.py": "3526b8f60db858a709faf40707e8882644efb01fc568238faa8be918bfae23b4",
+    "mosaic/adapters/dsh.py": "3204eef1462a950e848c8abfa4d862bc28049421bc8260b096bef778f6c2f25b",
+    "mosaic/adapters/environment.py": "6e2a2e39e0f44e7edd223bdc8d7e787e107f54203b9352c2943c0962f9e45b8d",
+    "mosaic/api.py": "06f1a0bac408c746bb5188ca6bb09ecbda506b6d42e973bcdd4555f10b6b71a2",
+    "mosaic/assets.py": "225de7be5f7336f5bdd4a33ff640fc37c3fc425da9ced935ef1b668b5eddf179",
+    "mosaic/bench_ops.py": "1080bdf8fc872fb44487f8c87f08ecb966a98580c7ce9df3eeb290528aae3f51",
+    "mosaic/capabilities.py": "810b37045cc6a8f32db9541c773e8b3ce08367a4a34505532eda1127d0aabbaf",
+    "mosaic/cli.py": "bb7c1b18203ad1caff0fc3bec56ae499ea139707fb558db52df33aacd3be806b",
+    "mosaic/core.py": "9f644f30e32613573ddcc86c8fdabd8caec2438e79f78a3988e568417c83d65a",
+    "mosaic/daemon.py": "de00e53a9bcc4f84350d4062734d6de469460e2952473eb732a6055f30ace60f",
+    "mosaic/data_tasks.py": "9361168f04119d27dabecdc1087d25e54968babc3d892e420c853c1fe4e6f083",
+    "mosaic/effects.py": "af02cd30fd29bcbf70100462a406c92a4dad02461653307818dc58a41e062b73",
+    "mosaic/events.py": "b4560f36e0f68aa84ad6c28b542e49dd7b960caf6a3ea0ab63f47f55109a90c2",
+    "mosaic/gate.py": "9863b8de630ab37b8502bc992bfbc61ee3d2667bd4fb70bfdb17900fe59db017",
+    "mosaic/gateway.py": "54fc1142b82ef99ec7af43997d8949a39f1c3589a3dafcc00fe710048f8a6a7b",
+    "mosaic/goals.py": "1675b7df180e2451582c9f9b497233f18e6ae8c5d1c1c978e6f6f60e48d46215",
+    "mosaic/graph_tools.py": "bae8d04ff486079f63fa2d40cb69a1250fa905d64a21b873733146ea6b6683d1",
+    "mosaic/load_tools.py": "0e0ef53b962de14ecde79f00ab2214caf1322e158e70bb83cbedad17ce0b1d5e",
+    "mosaic/mcp_bridge.py": "5e6f2ebfe6affe2eef05b82ecdd7216d538909ff94b7fa92785d94c29dec6b9f",
+    "mosaic/placement.py": "2b2c85f09b211075bd94bb138f891b7cffbdc10adef803bb68ff7dc4467f0b30",
+    "mosaic/plan_ir.py": "d17bf7cb97ba9fb1886f80658dc8c9df37987c183d2cc3815e53e6830c59e8d8",
+    "mosaic/planner.py": "703cc113de0af98b5c7a229238a16f7648ae47ed437fa5f1193b5fccccde945b",
+    "mosaic/policy_compile.py": "4654e4e4e8783b17434615e7e87b45f43fba52c387d84f6fa287c5e71316b6c0",
+    "mosaic/pool.py": "1cb6fe6b518bdfd07f1ef777d784642cee9361f2c91c1f73c76a42cc1bf2d762",
+    "mosaic/protocol.py": "dd557f907cdd19b6cb032c998440c25ed09e9462d39ccd3ee50caa176c0d7c2e",
+    "mosaic/resources.py": "4458433e35a5f3b7d6123c2de600955e734f050ca2fa683c95bfcda8b60f9412",
+    "mosaic/router.py": "01504af8d422727b75e91ba59659bab94f5d7cec86f0c43866ba856331e13b11",
+    "mosaic/run_api.py": "1ec1edbd2fb44dba00ba17b686121e5fc99c15a12c60213a71c70fb388459c93",
+    "mosaic/runs.py": "8fa1b10019b3897fe7d69bba6d555c9af3f12979f4c61b36029ec5470a80eda3",
+    "mosaic/scheduler.py": "7bd2058bcfddd9e59db7ae9fb7e646820c41d7eeb3eca75a6689ad3aa50405b9",
+    "mosaic/source_task.py": "0f0d997b75448ad5ee17a7a5fd5c8c0c11346f298861c767cf36a484d023761a",
+    "mosaic/store.py": "7dc57e4b83ad2addcd09731186efcae279f77b7df4dd45e22f56b900d81df310",
+    "mosaic/worker.py": "778d7c3fb8bc5b9b436bb820f8a001500ea991f8ea68e5206244ed5dc98eef1d",
+    "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/bench_dispatch.py": "43ca218f5015eb54dff16aace1eb78dfe3e741de1caf8f6653aa72be10df7f80",
+    "scripts/bench_goals.py": "fab6963b9d4a782c91d6948654ae538d795227ad3f4c0fe44e94a565faeaf337",
+    "scripts/bench_harness.py": "9f0458058e9f0867254545391d6ac7d0e971ca401f8cd3912a54038512539a13",
+    "scripts/benchmark.py": "114db0c5f884ff450a941b53ee7baae056acbc77d99c807f7a9a3b98e5bda519",
+    "scripts/cluster.py": "7f25efb4803fd029dcbfecdc519900684f4c76a879ca4cca248dcf6086af8584",
+    "scripts/experiment_view.py": "f11dbcde5e2bd29c6bba11ebef0b5ff86d50d60b7028ba9697f921ff6e640314",
+    "scripts/faults.py": "47edea458fc280b2617af1c05851265a3781466a65d061aa2d6606e575189a39",
+    "scripts/goals_matrix.py": "7d3264f523d4a4cb3c4c08e331403e8c217761b303f686c0c6c995a193ee7e78",
+    "scripts/lab.py": "45c71360035c3ae8d72f1539ed4a9702d1a7deee222692a6d84a084e36d9f8a4",
+    "scripts/m4_demo.py": "c4f65a0c2aebae3e7b0551188d252e5c2bec9ee35fb1467f86149fce09621e87",
+    "scripts/plot_benchmarks.py": "3766e0b69c6d4e9448c8a7318168bc33ba2c68adc552fb943475812eeb6e0db7",
+    "scripts/run_demo.py": "47035af3df1efde8b9ee3e052ef5745dd8ac693b2292f44c9048d4f44bcc2d8a",
+    "scripts/run_matrix.py": "aca60ff3a19155859187cebecbc2d199749152f7692f8bf358c75f850a825cf6",
+    "scripts/ssh_cluster.py": "1b17549c8b466fa1c6b6cf817252ced2be0d18f6e4bcfea6fecbe8c478a1c317",
+    "eval/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eval/freeze_quixbugs.py": "df5b495b05f266d1834569ddbf67479bf7eed0ba483db7c8faf2dae6aa426e35",
+    "eval/gateway.py": "d9f4dd7c7105d8386f37c1cf3d28a309c4f10de916ead8d7b7495c846701e76d",
+    "eval/goal_judge.py": "6f14ae77ae2e155ad6753472e99e570305c3b6e2fb3bdc4be7da4b1a22ab1c8c",
+    "eval/inject.py": "2d508d9c46ff51622cc0e9805f52c54092fdc6939cc1fe69bcc601dea14d7cac",
+    "eval/isolation.py": "80b158d809342c9f536a78bafb512cc784d4cb2ec985a1673d95275426f59ad7",
+    "eval/judge.py": "6d2f67984e8308e575136b8514cb0613dd836a8a9b3158a1d5cb16d8641eb22e",
+    "eval/prepare.py": "63dfc953d13894f039ecf5e314a32f95b86fe39826ff7f636422130cc4d0e871",
+    "eval/replay.py": "45121bd6d4749ae4789c3cb9b91adc16bce4883175989a1d7a326c5afd550e8f",
+    "eval/report.py": "aefadc576f14509427d3c4bf6b65af82ba156974073d36a8ec3dc62c177314bf",
+    "eval/runner.py": "ed0fe75102843e84ac59efb3d2f87b96d56fb1d55454cc379decb15a38ee250c",
+    "eval/suite.py": "9746661f3f71db516ce71980bb37c24fffc30f09d79f19ce44c3ec015d9daf0d",
+    "eval/tools.py": "384692ce46b32bc82a17ffd650d923662bbf15dc462780176f75cdb0955967ae",
+    "eval/transport.py": "b9910ef9e844a10d5677bf6e8fe74992676a3833806dfbb03ddad2bd710dc02b"
+  },
+  "capabilities": {
+    "read.shard": {
+      "name": "read.shard",
+      "version": "1",
+      "input_schema": {
+        "src": "asset:numbers|orders|text"
+      },
+      "output_schema": {
+        "out": "Numbers|RawOrders|Text"
+      },
+      "args_schema": {},
+      "effect": "read",
+      "system": false,
+      "allow_locations": [
+        "replica"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "read.source": {
+      "name": "read.source",
+      "version": "1",
+      "input_schema": {
+        "src": "asset:source"
+      },
+      "output_schema": {
+        "out": "Source"
+      },
+      "args_schema": {},
+      "effect": "read",
+      "system": false,
+      "allow_locations": [
+        "replica"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "read.tests": {
+      "name": "read.tests",
+      "version": "1",
+      "input_schema": {
+        "src": "asset:tests"
+      },
+      "output_schema": {
+        "out": "Tests"
+      },
+      "args_schema": {},
+      "effect": "read",
+      "system": false,
+      "allow_locations": [
+        "replica"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "numbers.partial": {
+      "name": "numbers.partial",
+      "version": "1",
+      "input_schema": {
+        "values": "Numbers"
+      },
+      "output_schema": {
+        "out": "Partial"
+      },
+      "args_schema": {},
+      "effect": "pure",
+      "system": false,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "aggregate",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "numbers.reduce": {
+      "name": "numbers.reduce",
+      "version": "1",
+      "input_schema": {
+        "parts": "Partial[]"
+      },
+      "output_schema": {
+        "out": "sum|stats|histogram"
+      },
+      "args_schema": {
+        "op": {
+          "enum": [
+            "sum",
+            "stats",
+            "histogram"
+          ]
+        }
+      },
+      "effect": "pure",
+      "system": false,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "aggregate",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "orders.latest": {
+      "name": "orders.latest",
+      "version": "1",
+      "input_schema": {
+        "parts": "RawOrders[]"
+      },
+      "output_schema": {
+        "out": "LatestOrders"
+      },
+      "args_schema": {},
+      "effect": "pure",
+      "system": false,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "orders.duplicates": {
+      "name": "orders.duplicates",
+      "version": "1",
+      "input_schema": {
+        "parts": "RawOrders[]"
+      },
+      "output_schema": {
+        "out": "duplicates"
+      },
+      "args_schema": {},
+      "effect": "pure",
+      "system": false,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "orders.totals": {
+      "name": "orders.totals",
+      "version": "1",
+      "input_schema": {
+        "rows": "LatestOrders"
+      },
+      "output_schema": {
+        "out": "totals"
+      },
+      "args_schema": {
+        "unit": {
+          "enum": [
+            "分",
+            "元"
+          ],
+          "default": "分"
+        }
+      },
+      "effect": "pure",
+      "system": false,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "aggregate",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "orders.refunds": {
+      "name": "orders.refunds",
+      "version": "1",
+      "input_schema": {
+        "rows": "LatestOrders"
+      },
+      "output_schema": {
+        "out": "refunds"
+      },
+      "args_schema": {},
+      "effect": "pure",
+      "system": false,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "text.count": {
+      "name": "text.count",
+      "version": "1",
+      "input_schema": {
+        "text": "Text"
+      },
+      "output_schema": {
+        "out": "Counts"
+      },
+      "args_schema": {},
+      "effect": "pure",
+      "system": false,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "text.merge": {
+      "name": "text.merge",
+      "version": "1",
+      "input_schema": {
+        "parts": "Counts[]"
+      },
+      "output_schema": {
+        "out": "MergedCounts"
+      },
+      "args_schema": {},
+      "effect": "pure",
+      "system": false,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "text.top": {
+      "name": "text.top",
+      "version": "1",
+      "input_schema": {
+        "counts": "MergedCounts"
+      },
+      "output_schema": {
+        "out": "top"
+      },
+      "args_schema": {
+        "n": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 10
+        }
+      },
+      "effect": "pure",
+      "system": false,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "aggregate",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "code.inspect": {
+      "name": "code.inspect",
+      "version": "1",
+      "input_schema": {
+        "source": "Source"
+      },
+      "output_schema": {
+        "out": "Inspected"
+      },
+      "args_schema": {},
+      "effect": "pure",
+      "system": false,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "code.reproduce": {
+      "name": "code.reproduce",
+      "version": "1",
+      "input_schema": {
+        "source": "Inspected",
+        "tests": "Tests"
+      },
+      "output_schema": {
+        "out": "Reproduced"
+      },
+      "args_schema": {},
+      "effect": "pure",
+      "system": false,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 1000,
+        "mem_mib": 512,
+        "estimated_ms": 1500,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "code.patch": {
+      "name": "code.patch",
+      "version": "1",
+      "input_schema": {
+        "source": "Reproduced",
+        "tests": "Tests"
+      },
+      "output_schema": {
+        "out": "Candidate"
+      },
+      "args_schema": {},
+      "effect": "model",
+      "system": false,
+      "allow_locations": [
+        "core"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "estimated_ms": 3000,
+        "gateway_slots": 1,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 45,
+      "retry_class": "never"
+    },
+    "code.check": {
+      "name": "code.check",
+      "version": "1",
+      "input_schema": {
+        "source": "Inspected",
+        "tests": "Tests",
+        "candidate": "Candidate"
+      },
+      "output_schema": {
+        "out": "Checked"
+      },
+      "args_schema": {},
+      "effect": "pure",
+      "system": false,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 1000,
+        "mem_mib": 512,
+        "estimated_ms": 1500,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "code.review": {
+      "name": "code.review",
+      "version": "1",
+      "input_schema": {
+        "source": "Inspected",
+        "tests": "Tests",
+        "candidate": "Checked"
+      },
+      "output_schema": {
+        "out": "Reviewed"
+      },
+      "args_schema": {},
+      "effect": "model",
+      "system": false,
+      "allow_locations": [
+        "core"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "estimated_ms": 3000,
+        "gateway_slots": 1,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 45,
+      "retry_class": "never"
+    },
+    "report.compose": {
+      "name": "report.compose",
+      "version": "1",
+      "input_schema": {
+        "<field>": "sum|stats|histogram|duplicates|totals|refunds|top"
+      },
+      "output_schema": {
+        "out": "Report"
+      },
+      "args_schema": {},
+      "effect": "pure",
+      "system": false,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "answer": {
+      "name": "answer",
+      "version": "1",
+      "input_schema": {
+        "<field>": "sum|stats|histogram|duplicates|totals|refunds|top"
+      },
+      "output_schema": {
+        "out": "Report"
+      },
+      "args_schema": {},
+      "effect": "pure",
+      "system": false,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "verify.data": {
+      "name": "verify.data",
+      "version": "1",
+      "input_schema": {
+        "value": "Report|Field",
+        "<kind>": "Shard[]"
+      },
+      "output_schema": {
+        "out": "VerifiedData"
+      },
+      "args_schema": {},
+      "effect": "pure",
+      "system": true,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 200,
+        "mem_mib": 96,
+        "estimated_ms": 150,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "verify.code": {
+      "name": "verify.code",
+      "version": "1",
+      "input_schema": {
+        "source": "Source",
+        "tests": "Tests",
+        "candidate": "Reviewed"
+      },
+      "output_schema": {
+        "out": "VerifiedCode"
+      },
+      "args_schema": {},
+      "effect": "pure",
+      "system": true,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 1000,
+        "mem_mib": 512,
+        "estimated_ms": 1500,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "artifact.prepare": {
+      "name": "artifact.prepare",
+      "version": "1",
+      "input_schema": {
+        "value": "VerifiedData|VerifiedCode"
+      },
+      "output_schema": {
+        "out": "Prepared"
+      },
+      "args_schema": {},
+      "effect": "prepare",
+      "system": true,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "gate": {
+      "name": "gate",
+      "version": "1",
+      "input_schema": {
+        "value": "Prepared"
+      },
+      "output_schema": {
+        "out": "Approved"
+      },
+      "args_schema": {},
+      "effect": "approval",
+      "system": true,
+      "allow_locations": [
+        "core"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "never"
+    },
+    "commit": {
+      "name": "commit",
+      "version": "1",
+      "input_schema": {
+        "value": "Approved"
+      },
+      "output_schema": {
+        "out": "Committed"
+      },
+      "args_schema": {},
+      "effect": "write",
+      "system": true,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "reconcile"
+    },
+    "readback": {
+      "name": "readback",
+      "version": "1",
+      "input_schema": {
+        "value": "Committed"
+      },
+      "output_schema": {
+        "out": "Receipt"
+      },
+      "args_schema": {},
+      "effect": "read",
+      "system": true,
+      "allow_locations": [
+        "authorized"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "idempotent"
+    },
+    "publish.new": {
+      "name": "publish.new",
+      "version": "1",
+      "input_schema": {
+        "value": "VerifiedData|VerifiedCode"
+      },
+      "output_schema": {
+        "out": "Receipt"
+      },
+      "args_schema": {},
+      "effect": "write",
+      "system": true,
+      "allow_locations": [
+        "core"
+      ],
+      "transfer_policy": "inherit",
+      "resource_profile": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "estimated_ms": 80,
+        "gateway_slots": 0,
+        "gpu_mib": 0,
+        "input_bytes": 0
+      },
+      "timeout": 30,
+      "retry_class": "reconcile"
+    }
+  },
+  "freeze_time": 1797782097.9379258,
+  "local": {
+    "cpu_m": 32000,
+    "mem_mib": 15587,
+    "free_cpu_m": 31581,
+    "free_mem_mib": 10414,
+    "gpu_mib": 0,
+    "free_gpu_mib": 0,
+    "disk_mib": 7749
+  }
+}

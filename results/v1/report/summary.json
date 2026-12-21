@@ -1,0 +1,636 @@
+{
+  "rounds": {
+    "1": {
+      "complete": true,
+      "arms": {
+        "B0": {
+          "groups": {
+            "Q": {
+              "passed": 36,
+              "valid": 40,
+              "total": 40,
+              "bounds": [
+                0.9,
+                0.9
+              ]
+            },
+            "M": {
+              "passed": 9,
+              "valid": 20,
+              "total": 20,
+              "bounds": [
+                0.45,
+                0.45
+              ]
+            },
+            "all": {
+              "passed": 45,
+              "valid": 60,
+              "total": 60,
+              "bounds": [
+                0.75,
+                0.75
+              ]
+            },
+            "M01-M04": {
+              "passed": 0,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "M05-M08": {
+              "passed": 3,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.75,
+                0.75
+              ]
+            },
+            "M09-M12": {
+              "passed": 2,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.5,
+                0.5
+              ]
+            },
+            "M13-M16": {
+              "passed": 0,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "M17-M20": {
+              "passed": 4,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            }
+          },
+          "median_s": 11.091245389005053,
+          "p95_s": 17.95183971199731,
+          "timeouts": 0,
+          "usage": {
+            "model_calls": 348,
+            "tool_calls": 507,
+            "prompt_tokens": 744981,
+            "completion_tokens": 60887,
+            "cached_tokens": 633211
+          },
+          "cost": null,
+          "cost_per_pass": null
+        },
+        "B1": {
+          "groups": {
+            "Q": {
+              "passed": 33,
+              "valid": 40,
+              "total": 40,
+              "bounds": [
+                0.825,
+                0.825
+              ]
+            },
+            "M": {
+              "passed": 9,
+              "valid": 20,
+              "total": 20,
+              "bounds": [
+                0.45,
+                0.45
+              ]
+            },
+            "all": {
+              "passed": 42,
+              "valid": 60,
+              "total": 60,
+              "bounds": [
+                0.7,
+                0.7
+              ]
+            },
+            "M01-M04": {
+              "passed": 0,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "M05-M08": {
+              "passed": 3,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.75,
+                0.75
+              ]
+            },
+            "M09-M12": {
+              "passed": 3,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.75,
+                0.75
+              ]
+            },
+            "M13-M16": {
+              "passed": 2,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.5,
+                0.5
+              ]
+            },
+            "M17-M20": {
+              "passed": 1,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.25,
+                0.25
+              ]
+            }
+          },
+          "median_s": 10.38622945050156,
+          "p95_s": 21.849394681994454,
+          "timeouts": 0,
+          "usage": {
+            "model_calls": 404,
+            "tool_calls": 528,
+            "prompt_tokens": 961108,
+            "completion_tokens": 98016,
+            "cached_tokens": 769278
+          },
+          "cost": null,
+          "cost_per_pass": null
+        },
+        "B2": {
+          "groups": {
+            "Q": {
+              "passed": 34,
+              "valid": 40,
+              "total": 40,
+              "bounds": [
+                0.85,
+                0.85
+              ]
+            },
+            "M": {
+              "passed": 9,
+              "valid": 20,
+              "total": 20,
+              "bounds": [
+                0.45,
+                0.45
+              ]
+            },
+            "all": {
+              "passed": 43,
+              "valid": 60,
+              "total": 60,
+              "bounds": [
+                0.7166666666666667,
+                0.7166666666666667
+              ]
+            },
+            "M01-M04": {
+              "passed": 0,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "M05-M08": {
+              "passed": 3,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.75,
+                0.75
+              ]
+            },
+            "M09-M12": {
+              "passed": 3,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.75,
+                0.75
+              ]
+            },
+            "M13-M16": {
+              "passed": 1,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.25,
+                0.25
+              ]
+            },
+            "M17-M20": {
+              "passed": 2,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.5,
+                0.5
+              ]
+            }
+          },
+          "median_s": 11.686714931995084,
+          "p95_s": 22.786696241004393,
+          "timeouts": 0,
+          "usage": {
+            "model_calls": 445,
+            "tool_calls": 574,
+            "prompt_tokens": 1134960,
+            "completion_tokens": 104138,
+            "cached_tokens": 950007
+          },
+          "cost": null,
+          "cost_per_pass": null
+        }
+      },
+      "matched": {
+        "B2-B0": {
+          "n": 60,
+          "delta_pp": -3.3333333333333335,
+          "ci95_pp": [
+            -16.666666666666664,
+            8.333333333333332
+          ],
+          "both": 37,
+          "only_left": 6,
+          "only_right": 8,
+          "neither": 9,
+          "mcnemar_p": 0.79052734375,
+          "matched_wall_s": [
+            12.168096938010422,
+            12.340934138002922
+          ]
+        },
+        "B1-B0": {
+          "n": 60,
+          "delta_pp": -5.0,
+          "ci95_pp": [
+            -20.0,
+            10.0
+          ],
+          "both": 33,
+          "only_left": 9,
+          "only_right": 12,
+          "neither": 6,
+          "mcnemar_p": 0.6636238098144531,
+          "matched_wall_s": [
+            11.034179220005171,
+            11.584383709996473
+          ]
+        },
+        "B2-B1": {
+          "n": 60,
+          "delta_pp": 1.6666666666666667,
+          "ci95_pp": [
+            -10.0,
+            13.333333333333334
+          ],
+          "both": 36,
+          "only_left": 7,
+          "only_right": 6,
+          "neither": 11,
+          "mcnemar_p": 1,
+          "matched_wall_s": [
+            11.862669543501397,
+            10.937454373502987
+          ]
+        }
+      },
+      "per_case": {
+        "Q01": {
+          "B0": false,
+          "B1": true,
+          "B2": true
+        },
+        "Q02": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q03": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q04": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q05": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q06": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q07": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q08": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q09": {
+          "B0": false,
+          "B1": true,
+          "B2": true
+        },
+        "Q10": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q11": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q12": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q13": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q14": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q15": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q16": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q17": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q18": {
+          "B0": true,
+          "B1": false,
+          "B2": false
+        },
+        "Q19": {
+          "B0": true,
+          "B1": false,
+          "B2": true
+        },
+        "Q20": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q21": {
+          "B0": true,
+          "B1": false,
+          "B2": true
+        },
+        "Q22": {
+          "B0": true,
+          "B1": false,
+          "B2": false
+        },
+        "Q23": {
+          "B0": true,
+          "B1": false,
+          "B2": false
+        },
+        "Q24": {
+          "B0": true,
+          "B1": false,
+          "B2": false
+        },
+        "Q25": {
+          "B0": true,
+          "B1": true,
+          "B2": false
+        },
+        "Q26": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q27": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q28": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q29": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q30": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q31": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q32": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q33": {
+          "B0": false,
+          "B1": true,
+          "B2": true
+        },
+        "Q34": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q35": {
+          "B0": false,
+          "B1": true,
+          "B2": true
+        },
+        "Q36": {
+          "B0": true,
+          "B1": false,
+          "B2": true
+        },
+        "Q37": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q38": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q39": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q40": {
+          "B0": true,
+          "B1": true,
+          "B2": false
+        },
+        "M01": {
+          "B0": false,
+          "B1": false,
+          "B2": false
+        },
+        "M02": {
+          "B0": false,
+          "B1": false,
+          "B2": false
+        },
+        "M03": {
+          "B0": false,
+          "B1": false,
+          "B2": false
+        },
+        "M04": {
+          "B0": false,
+          "B1": false,
+          "B2": false
+        },
+        "M05": {
+          "B0": true,
+          "B1": false,
+          "B2": true
+        },
+        "M06": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "M07": {
+          "B0": false,
+          "B1": true,
+          "B2": false
+        },
+        "M08": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "M09": {
+          "B0": false,
+          "B1": true,
+          "B2": true
+        },
+        "M10": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "M11": {
+          "B0": true,
+          "B1": false,
+          "B2": true
+        },
+        "M12": {
+          "B0": false,
+          "B1": true,
+          "B2": false
+        },
+        "M13": {
+          "B0": false,
+          "B1": false,
+          "B2": false
+        },
+        "M14": {
+          "B0": false,
+          "B1": true,
+          "B2": true
+        },
+        "M15": {
+          "B0": false,
+          "B1": true,
+          "B2": false
+        },
+        "M16": {
+          "B0": false,
+          "B1": false,
+          "B2": false
+        },
+        "M17": {
+          "B0": true,
+          "B1": false,
+          "B2": true
+        },
+        "M18": {
+          "B0": true,
+          "B1": false,
+          "B2": false
+        },
+        "M19": {
+          "B0": true,
+          "B1": false,
+          "B2": true
+        },
+        "M20": {
+          "B0": true,
+          "B1": true,
+          "B2": false
+        }
+      }
+    }
+  },
+  "all_rounds_paired": {
+    "n": 60,
+    "delta_pp": -3.3333333333333335,
+    "ci95_pp": [
+      -16.666666666666664,
+      8.333333333333332
+    ]
+  }
+}

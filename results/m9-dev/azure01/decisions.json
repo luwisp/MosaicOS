@@ -1,0 +1,2155 @@
+[
+  {
+    "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+    "plan_rev": 1,
+    "step_id": "s1",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s1:1:1",
+    "tool": "read.shard",
+    "version": "1",
+    "node": "b",
+    "host_id": "local",
+    "lease_id": "82eb60a86da04ff29956afbe2cb3112d",
+    "boot_id": "60300dde0a7265dc840be18afd2a45be",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 36,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.888193,
+    "urgency": 0.8545454545454545,
+    "ready_seq": 1,
+    "ready_ns": 7512008754035,
+    "bottom_ms": 470,
+    "longest_ms": 550,
+    "type": "reserved",
+    "at_ns": 7512010029062,
+    "policy": "S5",
+    "decision_id": "d58173129dd5439b8ed2f2636f4ec6e8",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 36,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+        "sample_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.02012578616352201,
+        "budget": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26392,
+          "mem_mib": 3116,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "azure",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 36,
+          "estimated_ms": 80
+        }
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 36,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 27200,
+        "mem_mib": 13248,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 26492,
+        "mem_mib": 3180,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 26392,
+        "mem_mib": 3116,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "local",
+      "sampler": "b",
+      "sample": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "free_cpu_m": 31292,
+        "free_mem_mib": 5519,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 7719
+      },
+      "age_s": 2.260119369,
+      "active": 1,
+      "development": false,
+      "online": true,
+      "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5"
+    }
+  },
+  {
+    "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+    "plan_rev": 1,
+    "step_id": "s2",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s2:1:1",
+    "tool": "read.shard",
+    "version": "1",
+    "node": "c",
+    "host_id": "azure",
+    "lease_id": "1d6fa4b5e0324f2788bb3395b1ce571c",
+    "boot_id": "ec8d7157dd42bfdcb0d44faace3aa93b",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 37,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 387.360108,
+    "urgency": 0.9978768577494692,
+    "ready_seq": 2,
+    "ready_ns": 7512009009237,
+    "bottom_ms": 470,
+    "longest_ms": 471,
+    "type": "reserved",
+    "at_ns": 7512396516661,
+    "policy": "S5",
+    "decision_id": "6e3ddb4dc1a54300909e8042450ba34a",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 37,
+          "estimated_ms": 80
+        }
+      },
+      {
+        "node": "c",
+        "host_id": "azure",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 37,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "development": true
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 37,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 2000,
+        "mem_mib": 892,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 1700,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 1145,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 1145,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "azure",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 2000,
+        "mem_mib": 892,
+        "free_cpu_m": 1445,
+        "free_mem_mib": 245,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 18336
+      },
+      "age_s": 0.952978884,
+      "active": 0,
+      "development": true,
+      "online": true,
+      "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1"
+    }
+  },
+  {
+    "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+    "plan_rev": 1,
+    "step_id": "s3",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s3:1:1",
+    "tool": "read.shard",
+    "version": "1",
+    "node": "b",
+    "host_id": "local",
+    "lease_id": "aece98532494448999080d1abaf7f189",
+    "boot_id": "60300dde0a7265dc840be18afd2a45be",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 17,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.407095,
+    "urgency": 1.0,
+    "ready_seq": 3,
+    "ready_ns": 7512009235133,
+    "bottom_ms": 550,
+    "longest_ms": 550,
+    "type": "reserved",
+    "at_ns": 7512009740552,
+    "policy": "S5",
+    "decision_id": "06f33c2b57f14282895f5be96f9bec1e",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+        "sample_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "azure",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        }
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 27200,
+        "mem_mib": 13248,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 26492,
+        "mem_mib": 3180,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 26492,
+        "mem_mib": 3180,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "local",
+      "sampler": "b",
+      "sample": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "free_cpu_m": 31292,
+        "free_mem_mib": 5519,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 7719
+      },
+      "age_s": 2.260119369,
+      "active": 0,
+      "development": false,
+      "online": true,
+      "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5"
+    }
+  },
+  {
+    "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+    "plan_rev": 1,
+    "step_id": "s4",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s4:1:1",
+    "tool": "read.shard",
+    "version": "1",
+    "node": "c",
+    "host_id": "azure",
+    "lease_id": "00666bbeebfc429eaa6bf160bf3ea257",
+    "boot_id": "ec8d7157dd42bfdcb0d44faace3aa93b",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 17,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.199508,
+    "urgency": 1.0,
+    "ready_seq": 4,
+    "ready_ns": 7512009442720,
+    "bottom_ms": 550,
+    "longest_ms": 550,
+    "type": "reserved",
+    "at_ns": 7512009901312,
+    "policy": "S5",
+    "decision_id": "d6344b52b99745d2b9804bb747c72bcb",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        }
+      },
+      {
+        "node": "c",
+        "host_id": "azure",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "development": true
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 2000,
+        "mem_mib": 892,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 1700,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 1145,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 1145,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "azure",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 2000,
+        "mem_mib": 892,
+        "free_cpu_m": 1445,
+        "free_mem_mib": 245,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 18336
+      },
+      "age_s": 0.566251767,
+      "active": 0,
+      "development": true,
+      "online": true,
+      "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1"
+    }
+  },
+  {
+    "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+    "plan_rev": 1,
+    "step_id": "s5",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s5:1:1",
+    "tool": "orders.latest",
+    "version": "1",
+    "node": "c",
+    "host_id": "azure",
+    "lease_id": "5841d5ffe4fa4a7ba7cc725672436eee",
+    "boot_id": "ec8d7157dd42bfdcb0d44faace3aa93b",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 73,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.138425,
+    "urgency": 1.0,
+    "ready_seq": 9,
+    "ready_ns": 7512788225577,
+    "bottom_ms": 390,
+    "longest_ms": 390,
+    "type": "reserved",
+    "at_ns": 7512788477820,
+    "policy": "S5",
+    "decision_id": "c6100825d3c94de88ee594bd91fd6ddd",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 73,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+        "sample_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+        "transfer_ms": 1.0035285949707031,
+        "input_bytes": 37,
+        "cost_ms": 81.0035285949707,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26339,
+          "mem_mib": 3334,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26339,
+          "mem_mib": 3334,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26339,
+          "mem_mib": 3334,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "azure",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 73,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "transfer_ms": 1.0034332275390625,
+        "input_bytes": 36,
+        "cost_ms": 81.00343322753906,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "development": true
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 73,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 2000,
+        "mem_mib": 892,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 1700,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 1145,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 1145,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "azure",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 2000,
+        "mem_mib": 892,
+        "free_cpu_m": 1445,
+        "free_mem_mib": 245,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 18336
+      },
+      "age_s": 1.344973541,
+      "active": 0,
+      "development": true,
+      "online": true,
+      "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1"
+    }
+  },
+  {
+    "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+    "plan_rev": 1,
+    "step_id": "s8",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s8:1:1",
+    "tool": "text.count",
+    "version": "1",
+    "node": "b",
+    "host_id": "local",
+    "lease_id": "fc5b6dd5a167404ca3273a00a2f998a4",
+    "boot_id": "60300dde0a7265dc840be18afd2a45be",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 17,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.184333,
+    "urgency": 0.8545454545454545,
+    "ready_seq": 5,
+    "ready_ns": 7512025029115,
+    "bottom_ms": 470,
+    "longest_ms": 550,
+    "type": "reserved",
+    "at_ns": 7512025351294,
+    "policy": "S5",
+    "decision_id": "66be36378a064ad49adf7abbf56c9c53",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+        "sample_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.02012578616352201,
+        "budget": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26392,
+          "mem_mib": 3116,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "azure",
+        "reason": "DEVELOPMENT_LIMIT",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "transfer_ms": 1.0016212463378906,
+        "input_bytes": 17,
+        "cost_ms": 81.00162124633789,
+        "ratio": 1.0,
+        "budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 1045,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "development": true
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 27200,
+        "mem_mib": 13248,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 26492,
+        "mem_mib": 3180,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 26392,
+        "mem_mib": 3116,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "local",
+      "sampler": "b",
+      "sample": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "free_cpu_m": 31292,
+        "free_mem_mib": 5519,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 7719
+      },
+      "age_s": 2.275690589,
+      "active": 1,
+      "development": false,
+      "online": true,
+      "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5"
+    }
+  },
+  {
+    "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+    "plan_rev": 1,
+    "step_id": "s9",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s9:1:1",
+    "tool": "text.count",
+    "version": "1",
+    "node": "b",
+    "host_id": "local",
+    "lease_id": "d0f10f7287724968b641e50a5186a0cc",
+    "boot_id": "60300dde0a7265dc840be18afd2a45be",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 17,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.273518,
+    "urgency": 1.0,
+    "ready_seq": 6,
+    "ready_ns": 7512399748994,
+    "bottom_ms": 470,
+    "longest_ms": 470,
+    "type": "reserved",
+    "at_ns": 7512400134229,
+    "policy": "S5",
+    "decision_id": "f14b9d9b89d54515a43921007f846c51",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+        "sample_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+        "transfer_ms": 1.0016212463378906,
+        "input_bytes": 17,
+        "cost_ms": 81.00162124633789,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "azure",
+        "reason": "DEVELOPMENT_LIMIT",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 1.0,
+        "budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 1045,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "development": true
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 27200,
+        "mem_mib": 13248,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 26492,
+        "mem_mib": 3180,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 26492,
+        "mem_mib": 3180,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "local",
+      "sampler": "b",
+      "sample": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "free_cpu_m": 31292,
+        "free_mem_mib": 5519,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 7719
+      },
+      "age_s": 2.650499653,
+      "active": 0,
+      "development": false,
+      "online": true,
+      "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5"
+    }
+  },
+  {
+    "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+    "plan_rev": 1,
+    "step_id": "s10",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s10:1:1",
+    "tool": "text.merge",
+    "version": "1",
+    "node": "b",
+    "host_id": "local",
+    "lease_id": "800746f96e084f99815fde232685b026",
+    "boot_id": "60300dde0a7265dc840be18afd2a45be",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 49,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.122023,
+    "urgency": 0.8297872340425532,
+    "ready_seq": 7,
+    "ready_ns": 7512411031198,
+    "bottom_ms": 390,
+    "longest_ms": 470,
+    "type": "reserved",
+    "at_ns": 7512411268232,
+    "policy": "S5",
+    "decision_id": "67bb505b38874716936bc775a5678a51",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 49,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+        "sample_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "azure",
+        "reason": "DEVELOPMENT_LIMIT",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 49,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "transfer_ms": 1.0046730041503906,
+        "input_bytes": 49,
+        "cost_ms": 81.00467300415039,
+        "ratio": 1.0,
+        "budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 1045,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "development": true
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 49,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 27200,
+        "mem_mib": 13248,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 26492,
+        "mem_mib": 3180,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 26492,
+        "mem_mib": 3180,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "local",
+      "sampler": "b",
+      "sample": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "free_cpu_m": 31292,
+        "free_mem_mib": 5519,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 7719
+      },
+      "age_s": 2.661630362,
+      "active": 0,
+      "development": false,
+      "online": true,
+      "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5"
+    }
+  },
+  {
+    "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+    "plan_rev": 1,
+    "step_id": "s6",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s6:1:1",
+    "tool": "orders.totals",
+    "version": "1",
+    "node": "c",
+    "host_id": "azure",
+    "lease_id": "4d406030e7ec4410b8d9f4f3359afbea",
+    "boot_id": "ec8d7157dd42bfdcb0d44faace3aa93b",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 54,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.570006,
+    "urgency": 1.0,
+    "ready_seq": 10,
+    "ready_ns": 7513185610694,
+    "bottom_ms": 310,
+    "longest_ms": 310,
+    "type": "reserved",
+    "at_ns": 7513186302284,
+    "policy": "S5",
+    "decision_id": "26ba8b2566734eaaae90b9c3ce1e106e",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 54,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+        "sample_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+        "transfer_ms": 1.0051498413085938,
+        "input_bytes": 54,
+        "cost_ms": 81.0051498413086,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26339,
+          "mem_mib": 3334,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26339,
+          "mem_mib": 3334,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26339,
+          "mem_mib": 3334,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "azure",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 54,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "development": true
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 54,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 2000,
+        "mem_mib": 892,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 1700,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 1145,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 1145,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "azure",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 2000,
+        "mem_mib": 892,
+        "free_cpu_m": 1445,
+        "free_mem_mib": 245,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 18336
+      },
+      "age_s": 1.742790239,
+      "active": 0,
+      "development": true,
+      "online": true,
+      "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1"
+    }
+  },
+  {
+    "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+    "plan_rev": 1,
+    "step_id": "s7",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s7:1:1",
+    "tool": "orders.refunds",
+    "version": "1",
+    "node": "b",
+    "host_id": "local",
+    "lease_id": "8cc675f91d434738a2b40682d446f905",
+    "boot_id": "60300dde0a7265dc840be18afd2a45be",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 54,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.153508,
+    "urgency": 1.0,
+    "ready_seq": 11,
+    "ready_ns": 7513186027192,
+    "bottom_ms": 310,
+    "longest_ms": 310,
+    "type": "reserved",
+    "at_ns": 7513186459394,
+    "policy": "S5",
+    "decision_id": "e6a58c0690f4404f863c1b842eb3de3c",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 54,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+        "sample_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+        "transfer_ms": 1.0051498413085938,
+        "input_bytes": 54,
+        "cost_ms": 81.0051498413086,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26339,
+          "mem_mib": 3334,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26339,
+          "mem_mib": 3334,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26339,
+          "mem_mib": 3334,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "azure",
+        "reason": "DEVELOPMENT_LIMIT",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 54,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 1.0,
+        "budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 1045,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "development": true
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 54,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 27200,
+        "mem_mib": 13248,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 26339,
+        "mem_mib": 3334,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 26339,
+        "mem_mib": 3334,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "local",
+      "sampler": "b",
+      "sample": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "free_cpu_m": 31139,
+        "free_mem_mib": 5673,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 7715
+      },
+      "age_s": 0.437146276,
+      "active": 0,
+      "development": false,
+      "online": true,
+      "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:6"
+    }
+  },
+  {
+    "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+    "plan_rev": 1,
+    "step_id": "s11",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s11:1:1",
+    "tool": "text.top",
+    "version": "1",
+    "node": "b",
+    "host_id": "local",
+    "lease_id": "ee36a7a86e21441e947f5c4e5196cdd5",
+    "boot_id": "60300dde0a7265dc840be18afd2a45be",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 29,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.182668,
+    "urgency": 0.6595744680851063,
+    "ready_seq": 8,
+    "ready_ns": 7512420249145,
+    "bottom_ms": 310,
+    "longest_ms": 470,
+    "type": "reserved",
+    "at_ns": 7512420614823,
+    "policy": "S5",
+    "decision_id": "38da10ccaf16485db35fc1db98b0d3af",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 29,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+        "sample_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26492,
+          "mem_mib": 3180,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "azure",
+        "reason": "DEVELOPMENT_LIMIT",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 29,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "transfer_ms": 1.0027656555175781,
+        "input_bytes": 29,
+        "cost_ms": 81.00276565551758,
+        "ratio": 1.0,
+        "budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 1045,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "development": true
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 29,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 27200,
+        "mem_mib": 13248,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 26492,
+        "mem_mib": 3180,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 26492,
+        "mem_mib": 3180,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "local",
+      "sampler": "b",
+      "sample": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "free_cpu_m": 31292,
+        "free_mem_mib": 5519,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 7719
+      },
+      "age_s": 2.670908954,
+      "active": 0,
+      "development": false,
+      "online": true,
+      "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5"
+    }
+  },
+  {
+    "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+    "plan_rev": 1,
+    "step_id": "s12",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s12:1:1",
+    "tool": "report.compose",
+    "version": "1",
+    "node": "c",
+    "host_id": "azure",
+    "lease_id": "887c41d5d6f249ed95110e924918f03b",
+    "boot_id": "ec8d7157dd42bfdcb0d44faace3aa93b",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 114,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.1273,
+    "urgency": 1.0,
+    "ready_seq": 12,
+    "ready_ns": 7513583939867,
+    "bottom_ms": 230,
+    "longest_ms": 230,
+    "type": "reserved",
+    "at_ns": 7513584178011,
+    "policy": "S5",
+    "decision_id": "c6d106ae911d46d6ac2ab9b6b9e7e3c2",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 114,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+        "sample_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+        "transfer_ms": 1.0061988830566406,
+        "input_bytes": 65,
+        "cost_ms": 81.00619888305664,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26339,
+          "mem_mib": 3334,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26339,
+          "mem_mib": 3334,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26339,
+          "mem_mib": 3334,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "azure",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 114,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+        "transfer_ms": 1.0046730041503906,
+        "input_bytes": 49,
+        "cost_ms": 81.00467300415039,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 1145,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "development": true
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 114,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 2000,
+        "mem_mib": 892,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 1700,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 1145,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 1145,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "azure",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 2000,
+        "mem_mib": 892,
+        "free_cpu_m": 1445,
+        "free_mem_mib": 245,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 18336
+      },
+      "age_s": 2.140676706,
+      "active": 0,
+      "development": true,
+      "online": true,
+      "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1"
+    }
+  },
+  {
+    "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+    "plan_rev": 1,
+    "step_id": "system_verify_data",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:system_verify_data:1:1",
+    "tool": "verify.data",
+    "version": "1",
+    "node": "b",
+    "host_id": "local",
+    "lease_id": "e8a0b6838aa34cdfa479f37cfafe826d",
+    "boot_id": "60300dde0a7265dc840be18afd2a45be",
+    "profile": {
+      "cpu_m": 200,
+      "mem_mib": 96,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 219,
+      "estimated_ms": 150
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.108581,
+    "urgency": 1.0,
+    "ready_seq": 13,
+    "ready_ns": 7513991373616,
+    "bottom_ms": 150,
+    "longest_ms": 150,
+    "type": "reserved",
+    "at_ns": 7513991564764,
+    "policy": "S5",
+    "decision_id": "9aede1efef0041f08a7207d313aec590",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 200,
+          "mem_mib": 96,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 219,
+          "estimated_ms": 150
+        },
+        "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+        "sample_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+        "transfer_ms": 1.0158309936523438,
+        "input_bytes": 166,
+        "cost_ms": 151.01583099365234,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26339,
+          "mem_mib": 3334,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26339,
+          "mem_mib": 3334,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26339,
+          "mem_mib": 3334,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "azure",
+        "reason": "RESOURCE_TOO_LARGE",
+        "profile": {
+          "cpu_m": 200,
+          "mem_mib": 96,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 219,
+          "estimated_ms": 150
+        }
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 200,
+          "mem_mib": 96,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 219,
+          "estimated_ms": 150
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 27200,
+        "mem_mib": 13248,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 26339,
+        "mem_mib": 3334,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 26339,
+        "mem_mib": 3334,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "local",
+      "sampler": "b",
+      "sample": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "free_cpu_m": 31139,
+        "free_mem_mib": 5673,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 7715
+      },
+      "age_s": 1.242447773,
+      "active": 0,
+      "development": false,
+      "online": true,
+      "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:6"
+    }
+  }
+]

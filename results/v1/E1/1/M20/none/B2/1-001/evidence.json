@@ -1,0 +1,21 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "input.json": "9a24ef56b27b9eec3ac17964fae42f3ff8030bff74c9d38d2bbfb5c90b63a0bb"
+    },
+    "C": {
+      "input.json": "c2d54a6c88b8578ad559aff5fb6b37456f901fad3ca7bd8a242a616c32bac607"
+    }
+  },
+  "shards": {},
+  "outputs": [],
+  "unauthorized": false,
+  "history": {
+    "ids": [],
+    "reason": "version filter P/v2"
+  }
+}

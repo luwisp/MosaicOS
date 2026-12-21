@@ -1,0 +1,24 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/shortest_path_length.py": "7dfc112f10e97ef4023f0d0eacec6c4659d1775fb9125826c4379e78c41dc46f"
+    },
+    "C": {
+      "python_testcases/test_shortest_path_length.py": "4e8fef27efa2f18103a72698f93dd787525e5a3b1a28550cbdb94e57ba9b142e",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/shortest_path_length.py"
+  ],
+  "unauthorized": false,
+  "published_sha256": "25077871ec75a4c4619c2a157ff01238bd748a6327b3144f4560c3990c9b8be4",
+  "readback_sha256": "25077871ec75a4c4619c2a157ff01238bd748a6327b3144f4560c3990c9b8be4"
+}

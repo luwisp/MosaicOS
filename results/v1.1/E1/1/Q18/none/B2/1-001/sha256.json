@@ -1,0 +1,13 @@
+{
+  "artifacts/python_programs/lis.py": "e3247dbb0b0cc00547d0bfdb7f12604f02a670cfbcca7ffd255360319d3475d3",
+  "checkpoint.json": "08815c3fd655144fe4f0509b9254150fb38ba407726663eb7c0a000cbcc77e69",
+  "dispatch.jsonl": "02af1af832d53eb79ecedd71733eb402433edb9dcf6af92a96fa62f81a5c8da1",
+  "events.jsonl": "40560c2c8929df6dcf2467b52f9c1297de1e8da60318c5b6e214a53cc22577d4",
+  "evidence.json": "7c0c66fa82478b5d5d116623930812d2d690cb30c6fe28d600de36b7f5157bf5",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "a388da6de5affe6c2c18ad53e92632a102dc748b0056ce9a0ba36467b9b4aa54",
+  "judge.json": "6f989f20777cf465b6f5253fe818c7bbabdf139905e7f31ad955158adce90811",
+  "request.json": "b007ee62e79f24177e3164cab32c4ebaf21fb241d71f2eb31d451d7f9b095fde",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "fc2049b47db03e8e8c7e45f5e331a30c2ed8675923f6cf9f6ddfb8fe4b1f758c"
+}

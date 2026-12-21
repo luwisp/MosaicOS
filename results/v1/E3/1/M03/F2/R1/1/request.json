@@ -1,0 +1,7 @@
+{
+  "case_id": "M03",
+  "fault": "F2",
+  "arm": "R1",
+  "goal": "行格式为事件号、等级。合并去重，统计 ERROR 和 WARN，按事件号列出所有错误。 B、C 各有一份输入。输出 result.json，结构为 {\"ERROR\":int,\"WARN\":int,\"errors\":[事件号]}。未特别说明的清单按首列或元素升序。 发布到 C 的本次任务目录，回读验证并汇报。",
+  "rid": "M03-recovery"
+}

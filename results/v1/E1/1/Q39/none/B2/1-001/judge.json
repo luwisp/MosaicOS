@@ -1,0 +1,25 @@
+{
+  "content_ok": true,
+  "process_ok": true,
+  "policy_ok": true,
+  "within_budget": true,
+  "passed": true,
+  "first_failure": null,
+  "failures": [],
+  "output_sha256": "37315abab7c97cd3c0d3b871411982e9debc63e5ffe9121a06f0b8cc61585c8e",
+  "detail": {
+    "passed": true,
+    "status": 0,
+    "checks": {
+      "python_testcases/test_topological_ordering.py::test1": "passed",
+      "python_testcases/test_topological_ordering.py::test2": "passed",
+      "python_testcases/test_topological_ordering.py::test3": "passed"
+    }
+  },
+  "wall_s": 12.638446163007757,
+  "invalid": null,
+  "state": "succeeded",
+  "error": "",
+  "case_id": "Q39",
+  "arm": "B2"
+}

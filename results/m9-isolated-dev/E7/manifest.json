@@ -1,0 +1,15 @@
+{
+  "scenarios": [
+    "cycle",
+    "stale_heartbeat",
+    "disconnect",
+    "cancel",
+    "branch_restart",
+    "tamper",
+    "lost_receipt",
+    "conflict"
+  ],
+  "repetitions": 3,
+  "transport": "loopback",
+  "inputs": "2f0444222607ac590a8a5e748258a98e951e5083de32008a8d1a16b7f85ee83d"
+}

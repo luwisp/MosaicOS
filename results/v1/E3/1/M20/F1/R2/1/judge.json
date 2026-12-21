@@ -1,0 +1,30 @@
+{
+  "case_id": "M20",
+  "arm": "R2",
+  "fault": "F1",
+  "live_model": false,
+  "injected": true,
+  "passed": true,
+  "error": null,
+  "repeated_steps": 0,
+  "publish_requests": 1,
+  "physical_writes": 1,
+  "ledger": [
+    "COMMITTED",
+    "ba9bc8364a8de60dec7b6cfcd4665a597714f82747cf31fc1af3b01f29b720da",
+    1
+  ],
+  "elapsed_s": 5.143083846996888,
+  "post_available_s": 0.0007194379868451506,
+  "action": "verify_checkpoint",
+  "unchanged": true,
+  "content_ok": true,
+  "process_ok": true,
+  "policy_ok": true,
+  "within_budget": true,
+  "first_failure": null,
+  "failures": [],
+  "output_sha256": "ba9bc8364a8de60dec7b6cfcd4665a597714f82747cf31fc1af3b01f29b720da",
+  "detail": {},
+  "wall_s": 5.143083846996888
+}

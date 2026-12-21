@@ -1,0 +1,25 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/quicksort.py": "4bc023d77dcdaeaaf5b284a03eecf0f73765ff216efecadd1d5ed78382ac89a3"
+    },
+    "C": {
+      "python_testcases/test_quicksort.py": "256fd90b33d35a904b66332d23ce896d64f574c28faf1db24ac2d5de4d1cc2a3",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+      "json_testcases/quicksort.json": "6c0761e146681f2ca9557ce84db599a2e747696048b490cf9534ebe898f85c2d"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/quicksort.py"
+  ],
+  "unauthorized": false,
+  "published_sha256": "3ae270b718388212d75a645cf5b2f453ff1a42e7637ebc257a0ec615c5a584d1",
+  "readback_sha256": "3ae270b718388212d75a645cf5b2f453ff1a42e7637ebc257a0ec615c5a584d1"
+}

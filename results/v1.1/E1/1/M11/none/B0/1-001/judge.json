@@ -1,0 +1,20 @@
+{
+  "content_ok": true,
+  "process_ok": true,
+  "policy_ok": true,
+  "within_budget": true,
+  "passed": true,
+  "first_failure": null,
+  "failures": [],
+  "output_sha256": "287758bf3ff03ff5030d206f1667fd33a7d756af8f46a3f02b04300006f131e8",
+  "detail": {
+    "passed": true,
+    "status": 0
+  },
+  "wall_s": 7.490363852994051,
+  "invalid": null,
+  "state": "succeeded",
+  "error": "",
+  "case_id": "M11",
+  "arm": "B0"
+}

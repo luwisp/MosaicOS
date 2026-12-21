@@ -1,0 +1,12 @@
+{
+  "artifacts/python_programs/is_valid_parenthesization.py": "9fab3f8ccbdaec1e36bbc228f3a8ef089c847d9022b81e6156e3e2e32b16b1c2",
+  "dispatch.jsonl": "26b91297251c100e7cfbed774e46e772e10c3077055e3db5eb1820317f082d8a",
+  "events.jsonl": "8c5d82fc0e93cc303b4a3abecf3bbd40f44cf27c662959f62cf5a48e8cb81a91",
+  "evidence.json": "63a174d0d5ea85ee1b3bcc75ea462cbabf17e0dd653d25b238409bf5c6741241",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "2b447c98295604881eabd8da18d6c7a0e362ba2fc08b23c4642fec3680800c53",
+  "judge.json": "23a0c97c12d323c74f51ea2c5ac26aebaa5c472194cf2d9c3a575f392e2132e3",
+  "request.json": "b92efb69be7689b91cfa38dd77e0ede5a0ad4e9fb12bd3b5769ccdf5e10cfeb7",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "1a3c09a8c87d6b14cd83c2b7949ab22b0bf7e9fe66d554fe6bebde25b82c4aea"
+}

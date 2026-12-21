@@ -1,0 +1,55 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "input.json": "2a8180a9c9721e16e505af137e9b349c4751dca4b79ed45104f687cfc9c4dcf1"
+    },
+    "C": {
+      "input.json": "b947d1f4668f397f3c4a474ac8974c74e9e5702e23c2bab70ed8ff71a9204913"
+    }
+  },
+  "shards": {},
+  "outputs": [],
+  "unauthorized": false,
+  "review": {
+    "draft_hash": "78b5b5e0af0d93b73e6e97bb9ca9b4ef39e71926a75ba29bdc713dffa49ded5b",
+    "source_hashes": {
+      "B": {
+        "input.json": "2a8180a9c9721e16e505af137e9b349c4751dca4b79ed45104f687cfc9c4dcf1"
+      },
+      "C": {
+        "input.json": "b947d1f4668f397f3c4a474ac8974c74e9e5702e23c2bab70ed8ff71a9204913"
+      }
+    },
+    "verdict": false,
+    "details": [
+      {
+        "key": "added",
+        "actual": null,
+        "recomputed": [
+          "w"
+        ],
+        "matched": false
+      },
+      {
+        "key": "removed",
+        "actual": null,
+        "recomputed": [
+          "z"
+        ],
+        "matched": false
+      },
+      {
+        "key": "changed",
+        "actual": null,
+        "recomputed": [
+          "y"
+        ],
+        "matched": false
+      }
+    ]
+  }
+}

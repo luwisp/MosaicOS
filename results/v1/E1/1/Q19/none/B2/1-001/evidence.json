@@ -1,0 +1,25 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/longest_common_subsequence.py": "93215319e44f895561f14567dd6098e2b8fc04497d4d71f5c21c9267fc2a02da"
+    },
+    "C": {
+      "python_testcases/test_longest_common_subsequence.py": "68776892aaab10564899a4193035455f955eec78df9f11c764cf9920aff95dc8",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+      "json_testcases/longest_common_subsequence.json": "d7a82e4de3916653fd8c04d644f35ec147bc8000d68a7023c8aac2e93cc66acc"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/longest_common_subsequence.py"
+  ],
+  "unauthorized": false,
+  "published_sha256": "b71321f7a593e274856b90af92661125555ab62e18e081301e5524bcf775f264",
+  "readback_sha256": "b71321f7a593e274856b90af92661125555ab62e18e081301e5524bcf775f264"
+}

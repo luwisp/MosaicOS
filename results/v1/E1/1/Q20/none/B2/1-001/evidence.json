@@ -1,0 +1,25 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/max_sublist_sum.py": "aab26d9f3984f177adcff110fe72de97e54c5f85ad476c38e49c949a873d85b5"
+    },
+    "C": {
+      "python_testcases/test_max_sublist_sum.py": "a93255549d80e5ae3ac046905c538d8168b02a833ba296188088b93cf2338525",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+      "json_testcases/max_sublist_sum.json": "87970bc353d75cdc34f25d96715f4c4859dca57becd96cf398dd0a475dd819bf"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/max_sublist_sum.py"
+  ],
+  "unauthorized": false,
+  "published_sha256": "89e1351a76ee9f5da3eac8838395afd83bf9589df83b889f3dcc15fe7d11183d",
+  "readback_sha256": "89e1351a76ee9f5da3eac8838395afd83bf9589df83b889f3dcc15fe7d11183d"
+}

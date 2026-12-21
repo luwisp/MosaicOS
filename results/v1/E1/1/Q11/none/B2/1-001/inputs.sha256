@@ -1,0 +1,12 @@
+{
+  "B": {
+    "python_programs/hanoi.py": "edd1ceeb79b556a6d15e3bc21f625c5776b46c10f94a754531d39a6f7e120f9e"
+  },
+  "C": {
+    "python_testcases/test_hanoi.py": "a93f11847b7cc48409035229316cdfd5ee5ca209fb95d2cb9be3aaf419e2fb98",
+    "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+    "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+    "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+    "json_testcases/hanoi.json": "bb65541925c4e4d235a11088df4230b94be9b31e3c3145920fbc147a24e7f95e"
+  }
+}

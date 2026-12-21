@@ -1,0 +1,25 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/kheapsort.py": "0cabf3d462d941ec01f261f2d794d960ab8ba497c42140cedbc3c872f772cea8"
+    },
+    "C": {
+      "python_testcases/test_kheapsort.py": "7751ea3a7611406695c84ed254eddc2afdc17eb3e5962bb9a494b3a307953d7a",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+      "json_testcases/kheapsort.json": "5eba97aecaf8a73fbdddce4f45f96bb8bd1bee151582ac18d79504f49eb22de0"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/kheapsort.py"
+  ],
+  "unauthorized": false,
+  "published_sha256": "8969f68ccd0262e203d95668e863dc76c43abce227b47a2a744d1c6665d89dfa",
+  "readback_sha256": "8969f68ccd0262e203d95668e863dc76c43abce227b47a2a744d1c6665d89dfa"
+}

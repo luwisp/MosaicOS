@@ -1,0 +1,12 @@
+{
+  "artifacts/result.json": "a508b6909bf78593a2ea511d4009150246aff5ebe519f34897abeac9556fd8de",
+  "dispatch.jsonl": "2cfb09fd9ae3b18e54258ba71ec1e899d9e4c23722d0460d3a48246e604c5e0c",
+  "events.jsonl": "c831399f89de7f7d1fa61462174c8741f110e72ab9e681593fce175ecc31d3c5",
+  "evidence.json": "3b82acf3ffa3ce5928e09d64dfad66b3dd29eb1a7846cd8952f7e82e704ab35d",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "2337b27e76fde82dc06d49cacde2beeef76f74817a3b888bffca823748a29f92",
+  "judge.json": "1ed791087b3cbc87aaccf0ce2d32081b20250ff3dc77daa0201131fbec56d4f5",
+  "request.json": "c676e00a250e116176e3456fdbd05aa2175feebd55118cfb3f2fed0d66ae3a17",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "97ff42cb3105b7a26e9200f2629f1ff122fcfba601c5def0a237c20e1f658db3"
+}

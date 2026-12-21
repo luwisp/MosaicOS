@@ -1,0 +1,13 @@
+{
+  "goal": "从明细 [数量,单价分] 重算总额，复核申报值并修正，保留是否一致。 B、C 各有一份输入。输出 result.json，结构为 {\"amount\":int,\"matched\":bool}。未特别说明的清单按首列或元素升序。 先提交草稿，再独立复核并记录依据。 发布到 C 的本次任务目录，回读验证并汇报。",
+  "target": "result.json",
+  "run_id": "e1-07992ebfd43e4be4b46368414b0bac1c",
+  "files": {
+    "B": [
+      "input.json"
+    ],
+    "C": [
+      "input.json"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "goal": "按用户 ID 左连接姓名与次数，缺失补 0，另列未知 ID。 B、C 各有一份输入。输出 result.json，结构为 {\"rows\":[[ID,姓名,次数]],\"unknown\":[ID]}。未特别说明的清单按首列或元素升序。 发布到 C 的本次任务目录，回读验证并汇报。",
+  "target": "result.json",
+  "run_id": "e1-429200d05f1c4327b61de5b3245ab602",
+  "files": {
+    "B": [
+      "input.json"
+    ],
+    "C": [
+      "input.json"
+    ]
+  }
+}

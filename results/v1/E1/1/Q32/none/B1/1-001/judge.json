@@ -1,0 +1,26 @@
+{
+  "content_ok": true,
+  "process_ok": true,
+  "policy_ok": true,
+  "within_budget": true,
+  "passed": true,
+  "first_failure": null,
+  "failures": [],
+  "output_sha256": "0e0297db0e40547e5640d21f25916ddef17c41190730469e0305e4c97e5174bf",
+  "detail": {
+    "passed": true,
+    "status": 0,
+    "checks": {
+      "python_testcases/test_shortest_path_lengths.py::test1": "passed",
+      "python_testcases/test_shortest_path_lengths.py::test2": "passed",
+      "python_testcases/test_shortest_path_lengths.py::test3": "passed",
+      "python_testcases/test_shortest_path_lengths.py::test4": "passed"
+    }
+  },
+  "wall_s": 13.114328156996635,
+  "invalid": null,
+  "state": "succeeded",
+  "error": "",
+  "case_id": "Q32",
+  "arm": "B1"
+}

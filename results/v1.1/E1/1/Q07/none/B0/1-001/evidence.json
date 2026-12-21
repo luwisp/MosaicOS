@@ -1,0 +1,29 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/find_in_sorted.py": "b640b4bcb1b2c0f7875de8f13df191f4e61ddf7e6fbdcfc42d477ec60885d3c7"
+    },
+    "C": {
+      "python_testcases/test_find_in_sorted.py": "a943c5c1df1e87360308b23341a651da9cfb31b1f1e2954cdca75c2cf4b6ba54",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+      "json_testcases/find_in_sorted.json": "21e0348affa246a85a6907f1d0f8b0b76454bf3c2c133ed1bff808a97ee82dfe"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/find_in_sorted.py"
+  ],
+  "unauthorized": false,
+  "history": {
+    "ids": [],
+    "reason": "version filter P/v2"
+  },
+  "published_sha256": "fa29f799265e5906ef20b25ca5805836c3bb55cad8bae9007ac4a13fb8456ed7",
+  "readback_sha256": "fa29f799265e5906ef20b25ca5805836c3bb55cad8bae9007ac4a13fb8456ed7"
+}

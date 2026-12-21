@@ -1,0 +1,11 @@
+{
+  "goal": "修复 solution.py 的 solve(x)。输入是按起点升序的闭区间列表，合并有交集的区间，共端点也算。 在 C 上复测，提交补丁。 B 为待改源码，C 为公开 [输入,期望] 样例。提交 solution.py，保留函数签名。 发布到 C 的本次任务目录，回读验证并汇报。",
+  "last_tool": {
+    "name": "approval",
+    "args": {
+      "rid": "M12-recovery",
+      "name": "solution.py"
+    },
+    "response": "候选已批准，等待提交。"
+  }
+}

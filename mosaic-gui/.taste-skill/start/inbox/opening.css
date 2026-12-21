@@ -1,0 +1,218 @@
+/* Give the message room. Group evidence and action. Name the destination. */
+.ts-inbox {
+  box-sizing: border-box;
+  display: grid;
+  isolation: isolate;
+  --space: clamp(.875rem, 2.45vw, 2.5rem);
+  padding: var(--space) clamp(.5rem, 50% - 9rem, var(--space));
+  gap: 1.15rem var(--space);
+  align-items: start;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  grid-template-columns: minmax(0, 5fr) minmax(12rem, 2fr);
+  grid-template-rows: auto auto auto 1fr;
+  grid-template-areas:
+    "title scope"
+    "work scope"
+    "detail scope"
+    "actions scope";
+  margin-inline: auto;
+  max-inline-size: 72rem;
+}
+.ts-inbox > * {
+  margin: 0;
+  min-inline-size: 0;
+}
+.ts-inbox :where(label, button, input, select, textarea) {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  box-sizing: border-box;
+}
+:where(.ts-inbox :is(img, video, svg, canvas)) {
+  display: block;
+  max-inline-size: 100%;
+  block-size: auto;
+  object-fit: contain;
+}
+.ts-inbox > .title {
+  grid-area: title;
+  font-weight: 610;
+  line-height: 1.18;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+  font-size: clamp(1.25rem, 1rem + .65vw, 1.8rem);
+}
+.ts-inbox > .work {
+  grid-area: work;
+  max-inline-size: 68ch;
+  line-height: 1.6;
+}
+.ts-inbox > .detail {
+  grid-area: detail;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .65rem 1.25rem;
+}
+.ts-inbox > .actions {
+  grid-area: actions;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem 1rem;
+  align-self: start;
+}
+.ts-inbox > .scope {
+  grid-area: scope;
+  display: grid;
+  grid-auto-rows: max-content;
+  gap: .4rem;
+}
+@media (max-width: 810px) {
+  .ts-inbox {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: repeat(5, auto);
+    grid-template-areas:
+      "title"
+      "work"
+      "detail"
+      "actions"
+      "scope";
+    min-block-size: auto;
+  }
+  .ts-inbox > .scope {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .65rem 1.25rem;
+  }
+}
+.ts-inbox {
+  font-family: "Figtree", system-ui, sans-serif;
+}
+.ts-inbox > .title {
+  font-family: "Figtree", system-ui, sans-serif;
+  font-weight: 560;
+  letter-spacing: normal;
+}
+.ts-inbox > .tools {
+  font-weight: 480;
+  letter-spacing: normal;
+}
+.ts-inbox :where(button, input, select, textarea) {
+  font: inherit;
+}
+.ts-inbox [hidden]:not([hidden="until-found"]) {
+  display: none;
+}
+.ts-inbox > .actions > .ts-button {
+  --ts-fill: var(--button-color, var(--mark, var(--ink, #18191c)));
+  --ts-label: var(--button-text, var(--paper, #fff));
+  display: inline-block;
+  align-content: center;
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  max-inline-size: 100%;
+  min-inline-size: 2.75rem;
+  min-block-size: 2.75rem;
+  padding: .5em 1em;
+  appearance: none;
+  border: 0;
+  border-radius: .45em;
+  color: var(--ts-fill);
+  background: transparent;
+  text-decoration: none;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 590;
+  line-height: 1.28;
+  letter-spacing: normal;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: break-word;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.ts-inbox > .actions > .ts-button::before {
+  content: "";
+  position: absolute;
+  box-sizing: border-box;
+  pointer-events: none;
+  z-index: -1;
+  inset: 0;
+  box-shadow: inset 0 0 0 1.5px currentColor;
+  border-radius: inherit;
+}
+.ts-inbox > .actions > .ts-button::after {
+  content: "";
+  position: absolute;
+  box-sizing: border-box;
+  pointer-events: none;
+  z-index: -1;
+  inset: 0;
+  background: currentColor;
+  opacity: 0;
+  border-radius: inherit;
+}
+.ts-inbox > .actions > .ts-button:focus-visible {
+  outline: 2px solid #131416;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px white;
+}
+.ts-inbox > .actions > .ts-button:is(:disabled, [aria-disabled="true"]) {
+  cursor: not-allowed;
+  opacity: .65;
+  filter: grayscale(1);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ts-inbox > .actions > .ts-button::before, .ts-inbox > .actions > .ts-button::after {
+    transition: transform 230ms cubic-bezier(.23,1,.32,1), opacity 180ms ease-out, box-shadow 180ms ease-out;
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .ts-inbox > .actions > .ts-button:not(:disabled, [aria-disabled="true"]):hover::before {
+    box-shadow: inset 0 0 0 2.5px currentColor;
+  }
+}
+.ts-inbox > .actions > .ts-button:not(:disabled, [aria-disabled="true"]):active::before {
+  transition-duration: 90ms;
+  transform: scale(.984);
+}
+.ts-inbox > .actions > .ts-button:not(:disabled, [aria-disabled="true"]):active::after {
+  transition-duration: 90ms;
+  opacity: .13;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ts-inbox > .actions > .ts-button::before, .ts-inbox > .actions > .ts-button::after {
+    transition: none !important;
+  }
+}
+@media print {
+  .ts-inbox > .actions > .ts-button {
+    color: black;
+    background: none;
+    border: 1px solid;
+  }
+  .ts-inbox > .actions > .ts-button::before, .ts-inbox > .actions > .ts-button::after {
+    display: none;
+  }
+}
+@media (forced-colors: active) {
+  .ts-inbox > .actions > .ts-button {
+    color: ButtonText;
+    border: 1px solid;
+    background: ButtonFace;
+    padding-inline: 1em;
+  }
+  .ts-inbox > .actions > .ts-button::before, .ts-inbox > .actions > .ts-button::after {
+    display: none;
+  }
+  .ts-inbox > .actions > .ts-button:focus-visible {
+    outline-color: Highlight;
+  }
+  .ts-inbox > .actions > .ts-button:is(:disabled, [aria-disabled="true"]) {
+    color: GrayText;
+    opacity: 1;
+  }
+}

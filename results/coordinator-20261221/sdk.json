@@ -1,0 +1,127 @@
+{
+  "card": {
+    "additionalInterfaces": null,
+    "capabilities": {
+      "extensions": null,
+      "pushNotifications": null,
+      "stateTransitionHistory": null,
+      "streaming": false
+    },
+    "defaultInputModes": [
+      "application/json",
+      "text/plain"
+    ],
+    "defaultOutputModes": [
+      "application/json"
+    ],
+    "description": "中文报告核对",
+    "documentationUrl": null,
+    "iconUrl": null,
+    "name": "editor",
+    "preferredTransport": "JSONRPC",
+    "protocolVersion": "0.3.0",
+    "provider": null,
+    "security": [
+      {
+        "token": []
+      }
+    ],
+    "securitySchemes": {
+      "token": {
+        "bearerFormat": null,
+        "description": null,
+        "scheme": "bearer",
+        "type": "http"
+      }
+    },
+    "signatures": null,
+    "skills": [
+      {
+        "description": "中文报告核对",
+        "examples": null,
+        "id": "llm",
+        "inputModes": null,
+        "name": "llm",
+        "outputModes": null,
+        "security": null,
+        "tags": [
+          "llm",
+          "report",
+          "summarize",
+          "text",
+          "writing"
+        ]
+      }
+    ],
+    "supportsAuthenticatedExtendedCard": null,
+    "url": "http://127.0.0.1:60881/a2a/c/editor",
+    "version": "0.3.0"
+  },
+  "discovery": "http://127.0.0.1:60881/a2a/c/editor",
+  "advertised": {
+    "artifacts": [
+      {
+        "artifactId": "c-68e5e3313e92dea03a9f052210268526",
+        "description": null,
+        "extensions": null,
+        "metadata": null,
+        "name": null,
+        "parts": [
+          {
+            "data": {
+              "pid": 2950895,
+              "text": "MOSAIC53",
+              "model": "deepseek-flash",
+              "usage": {
+                "prompt_tokens": 47,
+                "completion_tokens": 4,
+                "total_tokens": 51,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                },
+                "prompt_cache_hit_tokens": 0,
+                "prompt_cache_miss_tokens": 47
+              },
+              "level": "L0"
+            },
+            "kind": "data",
+            "metadata": null
+          }
+        ]
+      }
+    ],
+    "contextId": "81ccb2f7fbd244f2b31df9f44b586083",
+    "history": null,
+    "id": "c-68e5e3313e92dea03a9f052210268526",
+    "kind": "task",
+    "metadata": {
+      "source": "mosaic://b/coder#513c68cc655a4a709ab5451110869831",
+      "target": "mosaic://c/editor#5ab51567876e47719907475597a80d35",
+      "hop_count": 1,
+      "blocking": true,
+      "parent_id": null,
+      "turn": 1,
+      "fingerprint": "3477fc14bfe9fd24efa00e33976c86f0c26521d98bd5c11fe3a276269d05bcd4",
+      "started_at": 1797796396.7056386,
+      "enqueued_at": 1797796396.7056386,
+      "dispatched_at": 1797796396.7059932,
+      "timeout_ms": 30000,
+      "priority": 1,
+      "attempt": 1,
+      "initial_priority": 1,
+      "penalty": 0,
+      "usage_ms": 0,
+      "band": 1,
+      "slot": 1,
+      "queue_seq": 4,
+      "age_boost": 0,
+      "effective_priority": 1,
+      "ended_at": 1797796399.1850054
+    },
+    "status": {
+      "message": null,
+      "state": "completed",
+      "timestamp": null
+    }
+  }
+}

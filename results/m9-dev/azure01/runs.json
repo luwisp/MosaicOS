@@ -1,0 +1,4635 @@
+[
+  {
+    "request_id": "8618f94b38034e0989fda14899c21659",
+    "goal": "合并订单，按最新版本去重，按地区统计收入（分）和有效单数，列出退款单号，另统计留言高频词前 2 及次数，生成一份可下载的 JSON 报告。",
+    "asset_ids": [
+      "3a677b93ad504f63b387b6bd3920fa07",
+      "d8472f50c7c04aa08c0a716e22ef3196",
+      "52f9fa5c4b89448fa7803a04f8769d88",
+      "261c6c274d264e72af8cddde007d0bfd"
+    ],
+    "mode": "auto",
+    "publish": null,
+    "session_id": "04f5696d0c204993978c4340aab884c4",
+    "allow_model_data": false,
+    "background": false,
+    "priority": null,
+    "node": null,
+    "deadline": 1797753558.0690508,
+    "budget": {
+      "model_calls": 8,
+      "tool_calls": 60,
+      "timeout_s": 180
+    },
+    "workspace_id": "goal",
+    "schema_version": 2,
+    "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+    "epoch": 1,
+    "version": 83,
+    "plan_rev": 1,
+    "events": [
+      {
+        "seq": 1,
+        "ts": 1797753378.0691307,
+        "kind": "received",
+        "step_id": null,
+        "body": {}
+      },
+      {
+        "seq": 2,
+        "ts": 1797753378.0740216,
+        "kind": "compiled",
+        "step_id": null,
+        "body": {
+          "plan_hash": "73fd4ce4bd560c7c502dccf6d3d9967637313d0123577569d4c70e4df48c5030",
+          "proposal_hash": "694d07c3e3ff61e426ff2406782a74f8d886e6875ef9859771b4af9e51c91b26",
+          "longest_ms": 550
+        }
+      },
+      {
+        "seq": 3,
+        "ts": 1797753378.074145,
+        "kind": "execution_started",
+        "step_id": null,
+        "body": {}
+      },
+      {
+        "seq": 4,
+        "ts": 1797753378.0745335,
+        "kind": "ready",
+        "step_id": "s1",
+        "body": {}
+      },
+      {
+        "seq": 5,
+        "ts": 1797753378.0748298,
+        "kind": "ready",
+        "step_id": "s2",
+        "body": {}
+      },
+      {
+        "seq": 6,
+        "ts": 1797753378.0750623,
+        "kind": "ready",
+        "step_id": "s3",
+        "body": {}
+      },
+      {
+        "seq": 7,
+        "ts": 1797753378.0752776,
+        "kind": "ready",
+        "step_id": "s4",
+        "body": {}
+      },
+      {
+        "seq": 8,
+        "ts": 1797753378.0761476,
+        "kind": "blocked",
+        "step_id": "s2",
+        "body": {
+          "reason": "DEVELOPMENT_LIMIT"
+        }
+      },
+      {
+        "seq": 9,
+        "ts": 1797753378.076445,
+        "kind": "reserved",
+        "step_id": "s3",
+        "body": {
+          "lease_id": "aece98532494448999080d1abaf7f189"
+        }
+      },
+      {
+        "seq": 10,
+        "ts": 1797753378.0768964,
+        "kind": "enqueued",
+        "step_id": "s3",
+        "body": {
+          "target": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+          "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+          "task_id": "c-18c341b5477bf04f2a46314e4a103954"
+        }
+      },
+      {
+        "seq": 11,
+        "ts": 1797753378.0772834,
+        "kind": "reserved",
+        "step_id": "s4",
+        "body": {
+          "lease_id": "00666bbeebfc429eaa6bf160bf3ea257"
+        }
+      },
+      {
+        "seq": 12,
+        "ts": 1797753378.0776439,
+        "kind": "enqueued",
+        "step_id": "s4",
+        "body": {
+          "target": "mosaic://c/test#aa387e40bcce484a9de2887fa78385c4",
+          "reason": "C · 工作区授权与数据位置匹配 · 负载 0.00 · 1 个可用实例",
+          "task_id": "c-b08c06e14fee9d990a81857a226c2489"
+        }
+      },
+      {
+        "seq": 13,
+        "ts": 1797753378.077983,
+        "kind": "reserved",
+        "step_id": "s1",
+        "body": {
+          "lease_id": "82eb60a86da04ff29956afbe2cb3112d"
+        }
+      },
+      {
+        "seq": 14,
+        "ts": 1797753378.0783935,
+        "kind": "enqueued",
+        "step_id": "s1",
+        "body": {
+          "target": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+          "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+          "task_id": "c-75babb599fa67607f5b1e7b732a8c67b"
+        }
+      },
+      {
+        "seq": 15,
+        "ts": 1797753378.0787988,
+        "kind": "dispatched",
+        "step_id": "s3",
+        "body": {
+          "task_id": "c-18c341b5477bf04f2a46314e4a103954",
+          "dispatched_at": 1797753378.0787861
+        }
+      },
+      {
+        "seq": 16,
+        "ts": 1797753378.0791771,
+        "kind": "dispatched",
+        "step_id": "s4",
+        "body": {
+          "task_id": "c-b08c06e14fee9d990a81857a226c2489",
+          "dispatched_at": 1797753378.0791647
+        }
+      },
+      {
+        "seq": 17,
+        "ts": 1797753378.0837126,
+        "kind": "dispatched",
+        "step_id": "s1",
+        "body": {
+          "task_id": "c-75babb599fa67607f5b1e7b732a8c67b",
+          "dispatched_at": 1797753378.0836964
+        }
+      },
+      {
+        "seq": 18,
+        "ts": 1797753378.08427,
+        "kind": "started",
+        "step_id": "s3",
+        "body": {}
+      },
+      {
+        "seq": 19,
+        "ts": 1797753378.0873764,
+        "kind": "started",
+        "step_id": "s1",
+        "body": {}
+      },
+      {
+        "seq": 20,
+        "ts": 1797753378.0901644,
+        "kind": "step_completed",
+        "step_id": "s3",
+        "body": {
+          "sha256": "607be44e1017969734f3c782391afa676ffdf160bd96efb0c4034066b72a71aa"
+        }
+      },
+      {
+        "seq": 21,
+        "ts": 1797753378.0907428,
+        "kind": "ready",
+        "step_id": "s8",
+        "body": {}
+      },
+      {
+        "seq": 22,
+        "ts": 1797753378.0915272,
+        "kind": "reserved",
+        "step_id": "s8",
+        "body": {
+          "lease_id": "fc5b6dd5a167404ca3273a00a2f998a4"
+        }
+      },
+      {
+        "seq": 23,
+        "ts": 1797753378.091965,
+        "kind": "enqueued",
+        "step_id": "s8",
+        "body": {
+          "target": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+          "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+          "task_id": "c-be021a18c33fb140935d0524a0b74825"
+        }
+      },
+      {
+        "seq": 24,
+        "ts": 1797753378.0925646,
+        "kind": "dispatched",
+        "step_id": "s8",
+        "body": {
+          "task_id": "c-be021a18c33fb140935d0524a0b74825",
+          "dispatched_at": 1797753378.0925527
+        }
+      },
+      {
+        "seq": 25,
+        "ts": 1797753378.0936573,
+        "kind": "step_completed",
+        "step_id": "s1",
+        "body": {
+          "sha256": "002f203c1099c4355ceb6f57386a412992948a965886b28c599aa34ee738175c"
+        }
+      },
+      {
+        "seq": 26,
+        "ts": 1797753378.0950582,
+        "kind": "started",
+        "step_id": "s8",
+        "body": {}
+      },
+      {
+        "seq": 27,
+        "ts": 1797753378.099544,
+        "kind": "step_completed",
+        "step_id": "s8",
+        "body": {
+          "sha256": "81fdfcd8a7b2dce56779fd8b55d2570e42f8d6e6aa03bda5cbd87d168268e458"
+        }
+      },
+      {
+        "seq": 28,
+        "ts": 1797753378.2104063,
+        "kind": "started",
+        "step_id": "s4",
+        "body": {}
+      },
+      {
+        "seq": 29,
+        "ts": 1797753378.4627624,
+        "kind": "step_completed",
+        "step_id": "s4",
+        "body": {
+          "sha256": "648699543ca2bb5126e5ba0197212889f54c029232b0bf7e8f898c7a6cc19a46"
+        }
+      },
+      {
+        "seq": 30,
+        "ts": 1797753378.4634004,
+        "kind": "reserved",
+        "step_id": "s2",
+        "body": {
+          "lease_id": "1d6fa4b5e0324f2788bb3395b1ce571c"
+        }
+      },
+      {
+        "seq": 31,
+        "ts": 1797753378.464268,
+        "kind": "enqueued",
+        "step_id": "s2",
+        "body": {
+          "target": "mosaic://c/test#aa387e40bcce484a9de2887fa78385c4",
+          "reason": "C · 工作区授权与数据位置匹配 · 负载 0.00 · 1 个可用实例",
+          "task_id": "c-2d9413bb4b61f2ca0b334bf4ff30a3c8"
+        }
+      },
+      {
+        "seq": 32,
+        "ts": 1797753378.464969,
+        "kind": "dispatched",
+        "step_id": "s2",
+        "body": {
+          "task_id": "c-2d9413bb4b61f2ca0b334bf4ff30a3c8",
+          "dispatched_at": 1797753378.4649546
+        }
+      },
+      {
+        "seq": 33,
+        "ts": 1797753378.4654567,
+        "kind": "ready",
+        "step_id": "s9",
+        "body": {}
+      },
+      {
+        "seq": 34,
+        "ts": 1797753378.467727,
+        "kind": "reserved",
+        "step_id": "s9",
+        "body": {
+          "lease_id": "d0f10f7287724968b641e50a5186a0cc"
+        }
+      },
+      {
+        "seq": 35,
+        "ts": 1797753378.4684649,
+        "kind": "enqueued",
+        "step_id": "s9",
+        "body": {
+          "target": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+          "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+          "task_id": "c-4d3d1d5698b0eb47528d8b78e7b8ef82"
+        }
+      },
+      {
+        "seq": 36,
+        "ts": 1797753378.4690495,
+        "kind": "dispatched",
+        "step_id": "s9",
+        "body": {
+          "task_id": "c-4d3d1d5698b0eb47528d8b78e7b8ef82",
+          "dispatched_at": 1797753378.469036
+        }
+      },
+      {
+        "seq": 37,
+        "ts": 1797753378.4717762,
+        "kind": "started",
+        "step_id": "s9",
+        "body": {}
+      },
+      {
+        "seq": 38,
+        "ts": 1797753378.4762328,
+        "kind": "step_completed",
+        "step_id": "s9",
+        "body": {
+          "sha256": "f0bd9051d2c8033e1941a737c1d7526889535456f90507b7984c606d22126e7b"
+        }
+      },
+      {
+        "seq": 39,
+        "ts": 1797753378.4767032,
+        "kind": "ready",
+        "step_id": "s10",
+        "body": {}
+      },
+      {
+        "seq": 40,
+        "ts": 1797753378.4773884,
+        "kind": "reserved",
+        "step_id": "s10",
+        "body": {
+          "lease_id": "800746f96e084f99815fde232685b026"
+        }
+      },
+      {
+        "seq": 41,
+        "ts": 1797753378.4778745,
+        "kind": "enqueued",
+        "step_id": "s10",
+        "body": {
+          "target": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+          "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+          "task_id": "c-1dd5ec1d7d5674eec0a827e84fa955ce"
+        }
+      },
+      {
+        "seq": 42,
+        "ts": 1797753378.4783795,
+        "kind": "dispatched",
+        "step_id": "s10",
+        "body": {
+          "task_id": "c-1dd5ec1d7d5674eec0a827e84fa955ce",
+          "dispatched_at": 1797753378.478368
+        }
+      },
+      {
+        "seq": 43,
+        "ts": 1797753378.480676,
+        "kind": "started",
+        "step_id": "s10",
+        "body": {}
+      },
+      {
+        "seq": 44,
+        "ts": 1797753378.4848733,
+        "kind": "step_completed",
+        "step_id": "s10",
+        "body": {
+          "sha256": "ce5d2495f240da4c78ea1e19d4dde5300c60f52745fc2ddf8377dc0a0f90126f"
+        }
+      },
+      {
+        "seq": 45,
+        "ts": 1797753378.485683,
+        "kind": "ready",
+        "step_id": "s11",
+        "body": {}
+      },
+      {
+        "seq": 46,
+        "ts": 1797753378.4868228,
+        "kind": "reserved",
+        "step_id": "s11",
+        "body": {
+          "lease_id": "ee36a7a86e21441e947f5c4e5196cdd5"
+        }
+      },
+      {
+        "seq": 47,
+        "ts": 1797753378.4876761,
+        "kind": "enqueued",
+        "step_id": "s11",
+        "body": {
+          "target": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+          "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+          "task_id": "c-57f504cd5e1bdeff250b50f4f826bc3c"
+        }
+      },
+      {
+        "seq": 48,
+        "ts": 1797753378.4882464,
+        "kind": "dispatched",
+        "step_id": "s11",
+        "body": {
+          "task_id": "c-57f504cd5e1bdeff250b50f4f826bc3c",
+          "dispatched_at": 1797753378.4882343
+        }
+      },
+      {
+        "seq": 49,
+        "ts": 1797753378.490628,
+        "kind": "started",
+        "step_id": "s11",
+        "body": {}
+      },
+      {
+        "seq": 50,
+        "ts": 1797753378.494873,
+        "kind": "step_completed",
+        "step_id": "s11",
+        "body": {
+          "sha256": "7833c2f0f1da71d58d4f78dafe8a1ccb8ce2aa29cdc7d8236710afe41b6cc84f"
+        }
+      },
+      {
+        "seq": 51,
+        "ts": 1797753378.5918696,
+        "kind": "started",
+        "step_id": "s2",
+        "body": {}
+      },
+      {
+        "seq": 52,
+        "ts": 1797753378.85313,
+        "kind": "step_completed",
+        "step_id": "s2",
+        "body": {
+          "sha256": "76dd4b83ceb718a3a44cb3451e385c6795baf88113c7bd3f66da7af1298d3fdd"
+        }
+      },
+      {
+        "seq": 53,
+        "ts": 1797753378.8537786,
+        "kind": "ready",
+        "step_id": "s5",
+        "body": {}
+      },
+      {
+        "seq": 54,
+        "ts": 1797753378.854792,
+        "kind": "reserved",
+        "step_id": "s5",
+        "body": {
+          "lease_id": "5841d5ffe4fa4a7ba7cc725672436eee"
+        }
+      },
+      {
+        "seq": 55,
+        "ts": 1797753378.8554,
+        "kind": "enqueued",
+        "step_id": "s5",
+        "body": {
+          "target": "mosaic://c/test#aa387e40bcce484a9de2887fa78385c4",
+          "reason": "C · 工作区授权与数据位置匹配 · 负载 0.00 · 1 个可用实例",
+          "task_id": "c-5d890c8f4a57e972ff519cce94792d8b"
+        }
+      },
+      {
+        "seq": 56,
+        "ts": 1797753378.8580394,
+        "kind": "dispatched",
+        "step_id": "s5",
+        "body": {
+          "task_id": "c-5d890c8f4a57e972ff519cce94792d8b",
+          "dispatched_at": 1797753378.858026
+        }
+      },
+      {
+        "seq": 57,
+        "ts": 1797753378.9899802,
+        "kind": "started",
+        "step_id": "s5",
+        "body": {}
+      },
+      {
+        "seq": 58,
+        "ts": 1797753379.2505627,
+        "kind": "step_completed",
+        "step_id": "s5",
+        "body": {
+          "sha256": "4d7019fe3a0bcd68db6c0196d8fe93b9f4ad3991a9273b1a070a72aaeeec2160"
+        }
+      },
+      {
+        "seq": 59,
+        "ts": 1797753379.251188,
+        "kind": "ready",
+        "step_id": "s6",
+        "body": {}
+      },
+      {
+        "seq": 60,
+        "ts": 1797753379.2516787,
+        "kind": "ready",
+        "step_id": "s7",
+        "body": {}
+      },
+      {
+        "seq": 61,
+        "ts": 1797753379.252588,
+        "kind": "reserved",
+        "step_id": "s6",
+        "body": {
+          "lease_id": "4d406030e7ec4410b8d9f4f3359afbea"
+        }
+      },
+      {
+        "seq": 62,
+        "ts": 1797753379.2532706,
+        "kind": "enqueued",
+        "step_id": "s6",
+        "body": {
+          "target": "mosaic://c/test#aa387e40bcce484a9de2887fa78385c4",
+          "reason": "C · 工作区授权与数据位置匹配 · 负载 0.00 · 1 个可用实例",
+          "task_id": "c-dabf9ec3238a83ea68785e6e1dcf4cc2"
+        }
+      },
+      {
+        "seq": 63,
+        "ts": 1797753379.2539926,
+        "kind": "reserved",
+        "step_id": "s7",
+        "body": {
+          "lease_id": "8cc675f91d434738a2b40682d446f905"
+        }
+      },
+      {
+        "seq": 64,
+        "ts": 1797753379.254646,
+        "kind": "enqueued",
+        "step_id": "s7",
+        "body": {
+          "target": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+          "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+          "task_id": "c-b8960d7e6c8e44ee57847e9e76e64043"
+        }
+      },
+      {
+        "seq": 65,
+        "ts": 1797753379.2553196,
+        "kind": "dispatched",
+        "step_id": "s6",
+        "body": {
+          "task_id": "c-dabf9ec3238a83ea68785e6e1dcf4cc2",
+          "dispatched_at": 1797753379.255305
+        }
+      },
+      {
+        "seq": 66,
+        "ts": 1797753379.2559216,
+        "kind": "dispatched",
+        "step_id": "s7",
+        "body": {
+          "task_id": "c-b8960d7e6c8e44ee57847e9e76e64043",
+          "dispatched_at": 1797753379.2559083
+        }
+      },
+      {
+        "seq": 67,
+        "ts": 1797753379.2592015,
+        "kind": "started",
+        "step_id": "s7",
+        "body": {}
+      },
+      {
+        "seq": 68,
+        "ts": 1797753379.2644053,
+        "kind": "step_completed",
+        "step_id": "s7",
+        "body": {
+          "sha256": "d212eb1a8134bfc1f96fd63c4c0235a8a389d60120a1cb7cf0e59cd00cf11e8b"
+        }
+      },
+      {
+        "seq": 69,
+        "ts": 1797753379.3841164,
+        "kind": "started",
+        "step_id": "s6",
+        "body": {}
+      },
+      {
+        "seq": 70,
+        "ts": 1797753379.6487865,
+        "kind": "step_completed",
+        "step_id": "s6",
+        "body": {
+          "sha256": "c0bd37aa80983f7f1da2c416b2a46331a33a79c6abb547e140c1cca1e266399d"
+        }
+      },
+      {
+        "seq": 71,
+        "ts": 1797753379.6494844,
+        "kind": "ready",
+        "step_id": "s12",
+        "body": {}
+      },
+      {
+        "seq": 72,
+        "ts": 1797753379.6503282,
+        "kind": "reserved",
+        "step_id": "s12",
+        "body": {
+          "lease_id": "887c41d5d6f249ed95110e924918f03b"
+        }
+      },
+      {
+        "seq": 73,
+        "ts": 1797753379.6509671,
+        "kind": "enqueued",
+        "step_id": "s12",
+        "body": {
+          "target": "mosaic://c/test#aa387e40bcce484a9de2887fa78385c4",
+          "reason": "C · 工作区授权与数据位置匹配 · 负载 0.00 · 1 个可用实例",
+          "task_id": "c-79dd3436ba30466cfda157fb46e48eb3"
+        }
+      },
+      {
+        "seq": 74,
+        "ts": 1797753379.6515756,
+        "kind": "dispatched",
+        "step_id": "s12",
+        "body": {
+          "task_id": "c-79dd3436ba30466cfda157fb46e48eb3",
+          "dispatched_at": 1797753379.6515632
+        }
+      },
+      {
+        "seq": 75,
+        "ts": 1797753379.7918544,
+        "kind": "started",
+        "step_id": "s12",
+        "body": {}
+      },
+      {
+        "seq": 76,
+        "ts": 1797753380.0561068,
+        "kind": "step_completed",
+        "step_id": "s12",
+        "body": {
+          "sha256": "c7bc3f6ff172b60183073d965b23875d98d3517a2851517057965b7606611b68"
+        }
+      },
+      {
+        "seq": 77,
+        "ts": 1797753380.0568528,
+        "kind": "ready",
+        "step_id": "system_verify_data",
+        "body": {}
+      },
+      {
+        "seq": 78,
+        "ts": 1797753380.0576837,
+        "kind": "reserved",
+        "step_id": "system_verify_data",
+        "body": {
+          "lease_id": "e8a0b6838aa34cdfa479f37cfafe826d"
+        }
+      },
+      {
+        "seq": 79,
+        "ts": 1797753380.0583446,
+        "kind": "enqueued",
+        "step_id": "system_verify_data",
+        "body": {
+          "target": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+          "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+          "task_id": "c-b5008f25ede2ba7ef9de8275af2cdff8"
+        }
+      },
+      {
+        "seq": 80,
+        "ts": 1797753380.0589755,
+        "kind": "dispatched",
+        "step_id": "system_verify_data",
+        "body": {
+          "task_id": "c-b5008f25ede2ba7ef9de8275af2cdff8",
+          "dispatched_at": 1797753380.0589633
+        }
+      },
+      {
+        "seq": 81,
+        "ts": 1797753380.062033,
+        "kind": "started",
+        "step_id": "system_verify_data",
+        "body": {}
+      },
+      {
+        "seq": 82,
+        "ts": 1797753380.0672202,
+        "kind": "step_completed",
+        "step_id": "system_verify_data",
+        "body": {
+          "sha256": "c7bc3f6ff172b60183073d965b23875d98d3517a2851517057965b7606611b68"
+        }
+      },
+      {
+        "seq": 83,
+        "ts": 1797753380.0682313,
+        "kind": "run_closed",
+        "step_id": null,
+        "body": {
+          "state": "completed",
+          "code": null
+        }
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "tool": "read.shard",
+        "in": {
+          "src": "asset:3a677b93ad504f63b387b6bd3920fa07"
+        },
+        "args": {
+          "kind": "orders"
+        },
+        "needs": [],
+        "system": false,
+        "nodes": [
+          "b"
+        ],
+        "version": "1",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "estimated_ms": 80,
+          "gateway_slots": 0,
+          "gpu_mib": 0,
+          "input_bytes": 0
+        },
+        "transfer": true,
+        "step_id": "s1",
+        "attempt": 1,
+        "state": "passed",
+        "ready_at": 1797753378.0742521,
+        "ready_ns": 7512008257159,
+        "node": "b",
+        "host": "local",
+        "lease_id": "82eb60a86da04ff29956afbe2cb3112d",
+        "decision_id": "d58173129dd5439b8ed2f2636f4ec6e8",
+        "decision": {
+          "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+          "plan_rev": 1,
+          "step_id": "s1",
+          "attempt": 1,
+          "epoch": 1,
+          "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s1:1:1",
+          "tool": "read.shard",
+          "version": "1",
+          "node": "b",
+          "host_id": "local",
+          "lease_id": "82eb60a86da04ff29956afbe2cb3112d",
+          "boot_id": "60300dde0a7265dc840be18afd2a45be",
+          "profile": {
+            "cpu_m": 100,
+            "mem_mib": 64,
+            "gpu_mib": 0,
+            "gateway_slots": 0,
+            "input_bytes": 36,
+            "estimated_ms": 80
+          },
+          "base": 1,
+          "penalty": 0,
+          "effective": 1,
+          "protected": false,
+          "wait_ms": 0.888193,
+          "urgency": 0.8545454545454545,
+          "ready_seq": 1,
+          "ready_ns": 7512008754035,
+          "bottom_ms": 470,
+          "longest_ms": 550,
+          "type": "reserved",
+          "at_ns": 7512010029062,
+          "policy": "S5",
+          "decision_id": "d58173129dd5439b8ed2f2636f4ec6e8",
+          "candidates": [
+            {
+              "node": "b",
+              "host_id": "local",
+              "reason": null,
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 36,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+              "sample_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+              "transfer_ms": 0.0,
+              "input_bytes": 0,
+              "cost_ms": 80.0,
+              "ratio": 0.02012578616352201,
+              "budget": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 26392,
+                "mem_mib": 3116,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "development": false
+            },
+            {
+              "node": "c",
+              "host_id": "azure",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 36,
+                "estimated_ms": 80
+              }
+            },
+            {
+              "node": "d",
+              "host_id": "local",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 36,
+                "estimated_ms": 80
+              }
+            }
+          ],
+          "reason": "MIN_COST",
+          "snapshot": {
+            "capacity": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "gpu_mib": 0
+            },
+            "static": {
+              "cpu_m": 27200,
+              "mem_mib": 13248,
+              "gpu_mib": 0
+            },
+            "budget": {
+              "cpu_m": 26492,
+              "mem_mib": 3180,
+              "gpu_mib": 0
+            },
+            "reserved": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "grantable": {
+              "cpu_m": 26392,
+              "mem_mib": 3116,
+              "gpu_mib": 0
+            },
+            "conservative": true,
+            "host_id": "local",
+            "sampler": "b",
+            "sample": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "free_cpu_m": 31292,
+              "free_mem_mib": 5519,
+              "gpu_mib": 0,
+              "free_gpu_mib": 0,
+              "disk_mib": 7719
+            },
+            "age_s": 2.260119369,
+            "active": 1,
+            "development": false,
+            "online": true,
+            "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5"
+          }
+        },
+        "reason": null,
+        "agent": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+        "task_id": "c-75babb599fa67607f5b1e7b732a8c67b",
+        "enqueued_at": 1797753378.0783882,
+        "session_id": "937138cd35b2428d8dd34685046423c7",
+        "send": {
+          "session_id": "937138cd35b2428d8dd34685046423c7",
+          "payload": {
+            "text": "graph",
+            "argv": null,
+            "delay_ms": 0,
+            "steps": null,
+            "fault": null,
+            "forward": [],
+            "forward_async": false
+          },
+          "timeout_ms": 30000,
+          "message_id": "0668f9cf1b4b4fd9bab241783dd5787c",
+          "blocking": false,
+          "parent_id": null,
+          "origin_task_id": null,
+          "priority": 1
+        },
+        "dispatched_at": 1797753378.0836964,
+        "started_at": 1797753378.0873752,
+        "started_ns": 7512021380053,
+        "ended_at": 1797753378.093645,
+        "transfer_bytes": 0,
+        "daemon_start_ns": 7512022289978,
+        "daemon_end_ns": 7512023222223,
+        "executor": "b/tool-1",
+        "ended_ns": 7512027649977,
+        "sha256": "002f203c1099c4355ceb6f57386a412992948a965886b28c599aa34ee738175c",
+        "output": {
+          "sha256": "002f203c1099c4355ceb6f57386a412992948a965886b28c599aa34ee738175c",
+          "size": 36,
+          "locations": [
+            "b"
+          ],
+          "transfer": true
+        }
+      },
+      {
+        "id": "s2",
+        "tool": "read.shard",
+        "in": {
+          "src": "asset:d8472f50c7c04aa08c0a716e22ef3196"
+        },
+        "args": {
+          "kind": "orders"
+        },
+        "needs": [],
+        "system": false,
+        "nodes": [
+          "c"
+        ],
+        "version": "1",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "estimated_ms": 80,
+          "gateway_slots": 0,
+          "gpu_mib": 0,
+          "input_bytes": 0
+        },
+        "transfer": true,
+        "step_id": "s2",
+        "attempt": 1,
+        "state": "passed",
+        "ready_at": 1797753378.0742617,
+        "ready_ns": 7512008266632,
+        "reason": null,
+        "node": "c",
+        "host": "azure",
+        "lease_id": "1d6fa4b5e0324f2788bb3395b1ce571c",
+        "decision_id": "6e3ddb4dc1a54300909e8042450ba34a",
+        "decision": {
+          "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+          "plan_rev": 1,
+          "step_id": "s2",
+          "attempt": 1,
+          "epoch": 1,
+          "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s2:1:1",
+          "tool": "read.shard",
+          "version": "1",
+          "node": "c",
+          "host_id": "azure",
+          "lease_id": "1d6fa4b5e0324f2788bb3395b1ce571c",
+          "boot_id": "ec8d7157dd42bfdcb0d44faace3aa93b",
+          "profile": {
+            "cpu_m": 100,
+            "mem_mib": 64,
+            "gpu_mib": 0,
+            "gateway_slots": 0,
+            "input_bytes": 37,
+            "estimated_ms": 80
+          },
+          "base": 1,
+          "penalty": 0,
+          "effective": 1,
+          "protected": false,
+          "wait_ms": 387.360108,
+          "urgency": 0.9978768577494692,
+          "ready_seq": 2,
+          "ready_ns": 7512009009237,
+          "bottom_ms": 470,
+          "longest_ms": 471,
+          "type": "reserved",
+          "at_ns": 7512396516661,
+          "policy": "S5",
+          "decision_id": "6e3ddb4dc1a54300909e8042450ba34a",
+          "candidates": [
+            {
+              "node": "b",
+              "host_id": "local",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 37,
+                "estimated_ms": 80
+              }
+            },
+            {
+              "node": "c",
+              "host_id": "azure",
+              "reason": null,
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 37,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "transfer_ms": 0.0,
+              "input_bytes": 0,
+              "cost_ms": 80.0,
+              "ratio": 0.0,
+              "budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 0,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "development": true
+            },
+            {
+              "node": "d",
+              "host_id": "local",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 37,
+                "estimated_ms": 80
+              }
+            }
+          ],
+          "reason": "MIN_COST",
+          "snapshot": {
+            "capacity": {
+              "cpu_m": 2000,
+              "mem_mib": 892,
+              "gpu_mib": 0
+            },
+            "static": {
+              "cpu_m": 1700,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "budget": {
+              "cpu_m": 1145,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "reserved": {
+              "cpu_m": 0,
+              "mem_mib": 0,
+              "gpu_mib": 0
+            },
+            "grantable": {
+              "cpu_m": 1145,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "conservative": true,
+            "host_id": "azure",
+            "sampler": "c",
+            "sample": {
+              "cpu_m": 2000,
+              "mem_mib": 892,
+              "free_cpu_m": 1445,
+              "free_mem_mib": 245,
+              "gpu_mib": 0,
+              "free_gpu_mib": 0,
+              "disk_mib": 18336
+            },
+            "age_s": 0.952978884,
+            "active": 0,
+            "development": true,
+            "online": true,
+            "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1"
+          }
+        },
+        "agent": "mosaic://c/test#aa387e40bcce484a9de2887fa78385c4",
+        "task_id": "c-2d9413bb4b61f2ca0b334bf4ff30a3c8",
+        "enqueued_at": 1797753378.4642565,
+        "session_id": "2aa18f07966143aa842f50606d55e7ea",
+        "send": {
+          "session_id": "2aa18f07966143aa842f50606d55e7ea",
+          "payload": {
+            "text": "graph",
+            "argv": null,
+            "delay_ms": 0,
+            "steps": null,
+            "fault": null,
+            "forward": [],
+            "forward_async": false
+          },
+          "timeout_ms": 30000,
+          "message_id": "7b5877a3ae084025bc42497792d9605d",
+          "blocking": false,
+          "parent_id": null,
+          "origin_task_id": null,
+          "priority": 1
+        },
+        "dispatched_at": 1797753378.4649546,
+        "started_at": 1797753378.5918667,
+        "started_ns": 7512525871814,
+        "ended_at": 1797753378.8531137,
+        "transfer_bytes": 37,
+        "daemon_start_ns": 7764489423334266,
+        "daemon_end_ns": 7764489423701201,
+        "executor": "c/tool-0",
+        "ended_ns": 7512787118582,
+        "sha256": "76dd4b83ceb718a3a44cb3451e385c6795baf88113c7bd3f66da7af1298d3fdd",
+        "output": {
+          "sha256": "76dd4b83ceb718a3a44cb3451e385c6795baf88113c7bd3f66da7af1298d3fdd",
+          "size": 37,
+          "locations": [
+            "c"
+          ],
+          "transfer": true
+        }
+      },
+      {
+        "id": "s3",
+        "tool": "read.shard",
+        "in": {
+          "src": "asset:52f9fa5c4b89448fa7803a04f8769d88"
+        },
+        "args": {
+          "kind": "text"
+        },
+        "needs": [],
+        "system": false,
+        "nodes": [
+          "b"
+        ],
+        "version": "1",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "estimated_ms": 80,
+          "gateway_slots": 0,
+          "gpu_mib": 0,
+          "input_bytes": 0
+        },
+        "transfer": true,
+        "step_id": "s3",
+        "attempt": 1,
+        "state": "passed",
+        "ready_at": 1797753378.074265,
+        "ready_ns": 7512008269795,
+        "node": "b",
+        "host": "local",
+        "lease_id": "aece98532494448999080d1abaf7f189",
+        "decision_id": "06f33c2b57f14282895f5be96f9bec1e",
+        "decision": {
+          "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+          "plan_rev": 1,
+          "step_id": "s3",
+          "attempt": 1,
+          "epoch": 1,
+          "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s3:1:1",
+          "tool": "read.shard",
+          "version": "1",
+          "node": "b",
+          "host_id": "local",
+          "lease_id": "aece98532494448999080d1abaf7f189",
+          "boot_id": "60300dde0a7265dc840be18afd2a45be",
+          "profile": {
+            "cpu_m": 100,
+            "mem_mib": 64,
+            "gpu_mib": 0,
+            "gateway_slots": 0,
+            "input_bytes": 17,
+            "estimated_ms": 80
+          },
+          "base": 1,
+          "penalty": 0,
+          "effective": 1,
+          "protected": false,
+          "wait_ms": 0.407095,
+          "urgency": 1.0,
+          "ready_seq": 3,
+          "ready_ns": 7512009235133,
+          "bottom_ms": 550,
+          "longest_ms": 550,
+          "type": "reserved",
+          "at_ns": 7512009740552,
+          "policy": "S5",
+          "decision_id": "06f33c2b57f14282895f5be96f9bec1e",
+          "candidates": [
+            {
+              "node": "b",
+              "host_id": "local",
+              "reason": null,
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 17,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+              "sample_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+              "transfer_ms": 0.0,
+              "input_bytes": 0,
+              "cost_ms": 80.0,
+              "ratio": 0.0,
+              "budget": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 0,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "development": false
+            },
+            {
+              "node": "c",
+              "host_id": "azure",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 17,
+                "estimated_ms": 80
+              }
+            },
+            {
+              "node": "d",
+              "host_id": "local",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 17,
+                "estimated_ms": 80
+              }
+            }
+          ],
+          "reason": "MIN_COST",
+          "snapshot": {
+            "capacity": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "gpu_mib": 0
+            },
+            "static": {
+              "cpu_m": 27200,
+              "mem_mib": 13248,
+              "gpu_mib": 0
+            },
+            "budget": {
+              "cpu_m": 26492,
+              "mem_mib": 3180,
+              "gpu_mib": 0
+            },
+            "reserved": {
+              "cpu_m": 0,
+              "mem_mib": 0,
+              "gpu_mib": 0
+            },
+            "grantable": {
+              "cpu_m": 26492,
+              "mem_mib": 3180,
+              "gpu_mib": 0
+            },
+            "conservative": true,
+            "host_id": "local",
+            "sampler": "b",
+            "sample": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "free_cpu_m": 31292,
+              "free_mem_mib": 5519,
+              "gpu_mib": 0,
+              "free_gpu_mib": 0,
+              "disk_mib": 7719
+            },
+            "age_s": 2.260119369,
+            "active": 0,
+            "development": false,
+            "online": true,
+            "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5"
+          }
+        },
+        "reason": null,
+        "agent": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+        "task_id": "c-18c341b5477bf04f2a46314e4a103954",
+        "enqueued_at": 1797753378.0768876,
+        "session_id": "121a5309529a4e0b8ddbe2c35c6f554a",
+        "send": {
+          "session_id": "121a5309529a4e0b8ddbe2c35c6f554a",
+          "payload": {
+            "text": "graph",
+            "argv": null,
+            "delay_ms": 0,
+            "steps": null,
+            "fault": null,
+            "forward": [],
+            "forward_async": false
+          },
+          "timeout_ms": 30000,
+          "message_id": "47c95e047a304f3abea1daa5b06c8c5f",
+          "blocking": false,
+          "parent_id": null,
+          "origin_task_id": null,
+          "priority": 1
+        },
+        "dispatched_at": 1797753378.0787861,
+        "started_at": 1797753378.0842688,
+        "started_ns": 7512018273751,
+        "ended_at": 1797753378.090146,
+        "transfer_bytes": 0,
+        "daemon_start_ns": 7512019541913,
+        "daemon_end_ns": 7512020825953,
+        "executor": "b/tool-0",
+        "ended_ns": 7512024150848,
+        "sha256": "607be44e1017969734f3c782391afa676ffdf160bd96efb0c4034066b72a71aa",
+        "output": {
+          "sha256": "607be44e1017969734f3c782391afa676ffdf160bd96efb0c4034066b72a71aa",
+          "size": 17,
+          "locations": [
+            "b"
+          ],
+          "transfer": true
+        }
+      },
+      {
+        "id": "s4",
+        "tool": "read.shard",
+        "in": {
+          "src": "asset:261c6c274d264e72af8cddde007d0bfd"
+        },
+        "args": {
+          "kind": "text"
+        },
+        "needs": [],
+        "system": false,
+        "nodes": [
+          "c"
+        ],
+        "version": "1",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "estimated_ms": 80,
+          "gateway_slots": 0,
+          "gpu_mib": 0,
+          "input_bytes": 0
+        },
+        "transfer": true,
+        "step_id": "s4",
+        "attempt": 1,
+        "state": "passed",
+        "ready_at": 1797753378.0742683,
+        "ready_ns": 7512008273033,
+        "node": "c",
+        "host": "azure",
+        "lease_id": "00666bbeebfc429eaa6bf160bf3ea257",
+        "decision_id": "d6344b52b99745d2b9804bb747c72bcb",
+        "decision": {
+          "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+          "plan_rev": 1,
+          "step_id": "s4",
+          "attempt": 1,
+          "epoch": 1,
+          "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s4:1:1",
+          "tool": "read.shard",
+          "version": "1",
+          "node": "c",
+          "host_id": "azure",
+          "lease_id": "00666bbeebfc429eaa6bf160bf3ea257",
+          "boot_id": "ec8d7157dd42bfdcb0d44faace3aa93b",
+          "profile": {
+            "cpu_m": 100,
+            "mem_mib": 64,
+            "gpu_mib": 0,
+            "gateway_slots": 0,
+            "input_bytes": 17,
+            "estimated_ms": 80
+          },
+          "base": 1,
+          "penalty": 0,
+          "effective": 1,
+          "protected": false,
+          "wait_ms": 0.199508,
+          "urgency": 1.0,
+          "ready_seq": 4,
+          "ready_ns": 7512009442720,
+          "bottom_ms": 550,
+          "longest_ms": 550,
+          "type": "reserved",
+          "at_ns": 7512009901312,
+          "policy": "S5",
+          "decision_id": "d6344b52b99745d2b9804bb747c72bcb",
+          "candidates": [
+            {
+              "node": "b",
+              "host_id": "local",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 17,
+                "estimated_ms": 80
+              }
+            },
+            {
+              "node": "c",
+              "host_id": "azure",
+              "reason": null,
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 17,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "transfer_ms": 0.0,
+              "input_bytes": 0,
+              "cost_ms": 80.0,
+              "ratio": 0.0,
+              "budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 0,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "development": true
+            },
+            {
+              "node": "d",
+              "host_id": "local",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 17,
+                "estimated_ms": 80
+              }
+            }
+          ],
+          "reason": "MIN_COST",
+          "snapshot": {
+            "capacity": {
+              "cpu_m": 2000,
+              "mem_mib": 892,
+              "gpu_mib": 0
+            },
+            "static": {
+              "cpu_m": 1700,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "budget": {
+              "cpu_m": 1145,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "reserved": {
+              "cpu_m": 0,
+              "mem_mib": 0,
+              "gpu_mib": 0
+            },
+            "grantable": {
+              "cpu_m": 1145,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "conservative": true,
+            "host_id": "azure",
+            "sampler": "c",
+            "sample": {
+              "cpu_m": 2000,
+              "mem_mib": 892,
+              "free_cpu_m": 1445,
+              "free_mem_mib": 245,
+              "gpu_mib": 0,
+              "free_gpu_mib": 0,
+              "disk_mib": 18336
+            },
+            "age_s": 0.566251767,
+            "active": 0,
+            "development": true,
+            "online": true,
+            "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1"
+          }
+        },
+        "reason": null,
+        "agent": "mosaic://c/test#aa387e40bcce484a9de2887fa78385c4",
+        "task_id": "c-b08c06e14fee9d990a81857a226c2489",
+        "enqueued_at": 1797753378.0776372,
+        "session_id": "a1e2bd46660045d2be7686f4d3321307",
+        "send": {
+          "session_id": "a1e2bd46660045d2be7686f4d3321307",
+          "payload": {
+            "text": "graph",
+            "argv": null,
+            "delay_ms": 0,
+            "steps": null,
+            "fault": null,
+            "forward": [],
+            "forward_async": false
+          },
+          "timeout_ms": 30000,
+          "message_id": "0e04025b93184accb2d0966b39ddfb0e",
+          "blocking": false,
+          "parent_id": null,
+          "origin_task_id": null,
+          "priority": 1
+        },
+        "dispatched_at": 1797753378.0791647,
+        "started_at": 1797753378.2104044,
+        "started_ns": 7512144409339,
+        "ended_at": 1797753378.4627383,
+        "transfer_bytes": 17,
+        "daemon_start_ns": 7764489042057490,
+        "daemon_end_ns": 7764489044641935,
+        "executor": "c/tool-0",
+        "ended_ns": 7512396743128,
+        "sha256": "648699543ca2bb5126e5ba0197212889f54c029232b0bf7e8f898c7a6cc19a46",
+        "output": {
+          "sha256": "648699543ca2bb5126e5ba0197212889f54c029232b0bf7e8f898c7a6cc19a46",
+          "size": 17,
+          "locations": [
+            "c"
+          ],
+          "transfer": true
+        }
+      },
+      {
+        "id": "s5",
+        "tool": "orders.latest",
+        "in": {
+          "parts": [
+            "s1.out",
+            "s2.out"
+          ]
+        },
+        "args": {},
+        "needs": [
+          "s1",
+          "s2"
+        ],
+        "system": false,
+        "nodes": [
+          "b",
+          "c"
+        ],
+        "version": "1",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "estimated_ms": 80,
+          "gateway_slots": 0,
+          "gpu_mib": 0,
+          "input_bytes": 0
+        },
+        "transfer": true,
+        "step_id": "s5",
+        "attempt": 1,
+        "state": "passed",
+        "ready_at": 1797753378.8537529,
+        "ready_ns": 7512787757556,
+        "node": "c",
+        "host": "azure",
+        "lease_id": "5841d5ffe4fa4a7ba7cc725672436eee",
+        "decision_id": "c6100825d3c94de88ee594bd91fd6ddd",
+        "decision": {
+          "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+          "plan_rev": 1,
+          "step_id": "s5",
+          "attempt": 1,
+          "epoch": 1,
+          "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s5:1:1",
+          "tool": "orders.latest",
+          "version": "1",
+          "node": "c",
+          "host_id": "azure",
+          "lease_id": "5841d5ffe4fa4a7ba7cc725672436eee",
+          "boot_id": "ec8d7157dd42bfdcb0d44faace3aa93b",
+          "profile": {
+            "cpu_m": 100,
+            "mem_mib": 64,
+            "gpu_mib": 0,
+            "gateway_slots": 0,
+            "input_bytes": 73,
+            "estimated_ms": 80
+          },
+          "base": 1,
+          "penalty": 0,
+          "effective": 1,
+          "protected": false,
+          "wait_ms": 0.138425,
+          "urgency": 1.0,
+          "ready_seq": 9,
+          "ready_ns": 7512788225577,
+          "bottom_ms": 390,
+          "longest_ms": 390,
+          "type": "reserved",
+          "at_ns": 7512788477820,
+          "policy": "S5",
+          "decision_id": "c6100825d3c94de88ee594bd91fd6ddd",
+          "candidates": [
+            {
+              "node": "b",
+              "host_id": "local",
+              "reason": null,
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 73,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+              "sample_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+              "transfer_ms": 1.0035285949707031,
+              "input_bytes": 37,
+              "cost_ms": 81.0035285949707,
+              "ratio": 0.0,
+              "budget": {
+                "cpu_m": 26339,
+                "mem_mib": 3334,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 0,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 26339,
+                "mem_mib": 3334,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 26339,
+                "mem_mib": 3334,
+                "gpu_mib": 0
+              },
+              "development": false
+            },
+            {
+              "node": "c",
+              "host_id": "azure",
+              "reason": null,
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 73,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "transfer_ms": 1.0034332275390625,
+              "input_bytes": 36,
+              "cost_ms": 81.00343322753906,
+              "ratio": 0.0,
+              "budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 0,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "development": true
+            },
+            {
+              "node": "d",
+              "host_id": "local",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 73,
+                "estimated_ms": 80
+              }
+            }
+          ],
+          "reason": "MIN_COST",
+          "snapshot": {
+            "capacity": {
+              "cpu_m": 2000,
+              "mem_mib": 892,
+              "gpu_mib": 0
+            },
+            "static": {
+              "cpu_m": 1700,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "budget": {
+              "cpu_m": 1145,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "reserved": {
+              "cpu_m": 0,
+              "mem_mib": 0,
+              "gpu_mib": 0
+            },
+            "grantable": {
+              "cpu_m": 1145,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "conservative": true,
+            "host_id": "azure",
+            "sampler": "c",
+            "sample": {
+              "cpu_m": 2000,
+              "mem_mib": 892,
+              "free_cpu_m": 1445,
+              "free_mem_mib": 245,
+              "gpu_mib": 0,
+              "free_gpu_mib": 0,
+              "disk_mib": 18336
+            },
+            "age_s": 1.344973541,
+            "active": 0,
+            "development": true,
+            "online": true,
+            "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1"
+          }
+        },
+        "reason": null,
+        "agent": "mosaic://c/test#aa387e40bcce484a9de2887fa78385c4",
+        "task_id": "c-5d890c8f4a57e972ff519cce94792d8b",
+        "enqueued_at": 1797753378.855392,
+        "session_id": "b566096e116d497abac70849eab1a915",
+        "send": {
+          "session_id": "b566096e116d497abac70849eab1a915",
+          "payload": {
+            "text": "graph",
+            "argv": null,
+            "delay_ms": 0,
+            "steps": null,
+            "fault": null,
+            "forward": [],
+            "forward_async": false
+          },
+          "timeout_ms": 30000,
+          "message_id": "0a4e471038a846fe92c87e3c8610a42a",
+          "blocking": false,
+          "parent_id": null,
+          "origin_task_id": null,
+          "priority": 1
+        },
+        "dispatched_at": 1797753378.858026,
+        "started_at": 1797753378.9899774,
+        "started_ns": 7512923982330,
+        "ended_at": 1797753379.2505488,
+        "transfer_bytes": 90,
+        "daemon_start_ns": 7764489820548744,
+        "daemon_end_ns": 7764489831875984,
+        "executor": "c/tool-0",
+        "ended_ns": 7513184553460,
+        "sha256": "4d7019fe3a0bcd68db6c0196d8fe93b9f4ad3991a9273b1a070a72aaeeec2160",
+        "output": {
+          "sha256": "4d7019fe3a0bcd68db6c0196d8fe93b9f4ad3991a9273b1a070a72aaeeec2160",
+          "size": 54,
+          "locations": [
+            "c"
+          ],
+          "transfer": true
+        }
+      },
+      {
+        "id": "s8",
+        "tool": "text.count",
+        "in": {
+          "text": "s3.out"
+        },
+        "args": {},
+        "needs": [
+          "s3"
+        ],
+        "system": false,
+        "nodes": [
+          "b",
+          "c"
+        ],
+        "version": "1",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "estimated_ms": 80,
+          "gateway_slots": 0,
+          "gpu_mib": 0,
+          "input_bytes": 0
+        },
+        "transfer": true,
+        "step_id": "s8",
+        "attempt": 1,
+        "state": "passed",
+        "ready_at": 1797753378.090711,
+        "ready_ns": 7512024715804,
+        "node": "b",
+        "host": "local",
+        "lease_id": "fc5b6dd5a167404ca3273a00a2f998a4",
+        "decision_id": "66be36378a064ad49adf7abbf56c9c53",
+        "decision": {
+          "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+          "plan_rev": 1,
+          "step_id": "s8",
+          "attempt": 1,
+          "epoch": 1,
+          "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s8:1:1",
+          "tool": "text.count",
+          "version": "1",
+          "node": "b",
+          "host_id": "local",
+          "lease_id": "fc5b6dd5a167404ca3273a00a2f998a4",
+          "boot_id": "60300dde0a7265dc840be18afd2a45be",
+          "profile": {
+            "cpu_m": 100,
+            "mem_mib": 64,
+            "gpu_mib": 0,
+            "gateway_slots": 0,
+            "input_bytes": 17,
+            "estimated_ms": 80
+          },
+          "base": 1,
+          "penalty": 0,
+          "effective": 1,
+          "protected": false,
+          "wait_ms": 0.184333,
+          "urgency": 0.8545454545454545,
+          "ready_seq": 5,
+          "ready_ns": 7512025029115,
+          "bottom_ms": 470,
+          "longest_ms": 550,
+          "type": "reserved",
+          "at_ns": 7512025351294,
+          "policy": "S5",
+          "decision_id": "66be36378a064ad49adf7abbf56c9c53",
+          "candidates": [
+            {
+              "node": "b",
+              "host_id": "local",
+              "reason": null,
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 17,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+              "sample_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+              "transfer_ms": 0.0,
+              "input_bytes": 0,
+              "cost_ms": 80.0,
+              "ratio": 0.02012578616352201,
+              "budget": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 26392,
+                "mem_mib": 3116,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "development": false
+            },
+            {
+              "node": "c",
+              "host_id": "azure",
+              "reason": "DEVELOPMENT_LIMIT",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 17,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "transfer_ms": 1.0016212463378906,
+              "input_bytes": 17,
+              "cost_ms": 81.00162124633789,
+              "ratio": 1.0,
+              "budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 1045,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "development": true
+            },
+            {
+              "node": "d",
+              "host_id": "local",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 17,
+                "estimated_ms": 80
+              }
+            }
+          ],
+          "reason": "MIN_COST",
+          "snapshot": {
+            "capacity": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "gpu_mib": 0
+            },
+            "static": {
+              "cpu_m": 27200,
+              "mem_mib": 13248,
+              "gpu_mib": 0
+            },
+            "budget": {
+              "cpu_m": 26492,
+              "mem_mib": 3180,
+              "gpu_mib": 0
+            },
+            "reserved": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "grantable": {
+              "cpu_m": 26392,
+              "mem_mib": 3116,
+              "gpu_mib": 0
+            },
+            "conservative": true,
+            "host_id": "local",
+            "sampler": "b",
+            "sample": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "free_cpu_m": 31292,
+              "free_mem_mib": 5519,
+              "gpu_mib": 0,
+              "free_gpu_mib": 0,
+              "disk_mib": 7719
+            },
+            "age_s": 2.275690589,
+            "active": 1,
+            "development": false,
+            "online": true,
+            "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5"
+          }
+        },
+        "reason": null,
+        "agent": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+        "task_id": "c-be021a18c33fb140935d0524a0b74825",
+        "enqueued_at": 1797753378.0919583,
+        "session_id": "984605d62e4c4fca91187e9d600390cf",
+        "send": {
+          "session_id": "984605d62e4c4fca91187e9d600390cf",
+          "payload": {
+            "text": "graph",
+            "argv": null,
+            "delay_ms": 0,
+            "steps": null,
+            "fault": null,
+            "forward": [],
+            "forward_async": false
+          },
+          "timeout_ms": 30000,
+          "message_id": "911c44ddafe74e0aba3a8f4da0b71b07",
+          "blocking": false,
+          "parent_id": null,
+          "origin_task_id": null,
+          "priority": 1
+        },
+        "dispatched_at": 1797753378.0925527,
+        "started_at": 1797753378.095057,
+        "started_ns": 7512029061811,
+        "ended_at": 1797753378.0995207,
+        "transfer_bytes": 0,
+        "daemon_start_ns": 7512029798153,
+        "daemon_end_ns": 7512030244298,
+        "executor": "b/tool-0",
+        "ended_ns": 7512033525693,
+        "sha256": "81fdfcd8a7b2dce56779fd8b55d2570e42f8d6e6aa03bda5cbd87d168268e458",
+        "output": {
+          "sha256": "81fdfcd8a7b2dce56779fd8b55d2570e42f8d6e6aa03bda5cbd87d168268e458",
+          "size": 20,
+          "locations": [
+            "b"
+          ],
+          "transfer": true
+        }
+      },
+      {
+        "id": "s9",
+        "tool": "text.count",
+        "in": {
+          "text": "s4.out"
+        },
+        "args": {},
+        "needs": [
+          "s4"
+        ],
+        "system": false,
+        "nodes": [
+          "b",
+          "c"
+        ],
+        "version": "1",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "estimated_ms": 80,
+          "gateway_slots": 0,
+          "gpu_mib": 0,
+          "input_bytes": 0
+        },
+        "transfer": true,
+        "step_id": "s9",
+        "attempt": 1,
+        "state": "passed",
+        "ready_at": 1797753378.465358,
+        "ready_ns": 7512399362996,
+        "node": "b",
+        "host": "local",
+        "lease_id": "d0f10f7287724968b641e50a5186a0cc",
+        "decision_id": "f14b9d9b89d54515a43921007f846c51",
+        "decision": {
+          "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+          "plan_rev": 1,
+          "step_id": "s9",
+          "attempt": 1,
+          "epoch": 1,
+          "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s9:1:1",
+          "tool": "text.count",
+          "version": "1",
+          "node": "b",
+          "host_id": "local",
+          "lease_id": "d0f10f7287724968b641e50a5186a0cc",
+          "boot_id": "60300dde0a7265dc840be18afd2a45be",
+          "profile": {
+            "cpu_m": 100,
+            "mem_mib": 64,
+            "gpu_mib": 0,
+            "gateway_slots": 0,
+            "input_bytes": 17,
+            "estimated_ms": 80
+          },
+          "base": 1,
+          "penalty": 0,
+          "effective": 1,
+          "protected": false,
+          "wait_ms": 0.273518,
+          "urgency": 1.0,
+          "ready_seq": 6,
+          "ready_ns": 7512399748994,
+          "bottom_ms": 470,
+          "longest_ms": 470,
+          "type": "reserved",
+          "at_ns": 7512400134229,
+          "policy": "S5",
+          "decision_id": "f14b9d9b89d54515a43921007f846c51",
+          "candidates": [
+            {
+              "node": "b",
+              "host_id": "local",
+              "reason": null,
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 17,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+              "sample_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+              "transfer_ms": 1.0016212463378906,
+              "input_bytes": 17,
+              "cost_ms": 81.00162124633789,
+              "ratio": 0.0,
+              "budget": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 0,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "development": false
+            },
+            {
+              "node": "c",
+              "host_id": "azure",
+              "reason": "DEVELOPMENT_LIMIT",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 17,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "transfer_ms": 0.0,
+              "input_bytes": 0,
+              "cost_ms": 80.0,
+              "ratio": 1.0,
+              "budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 1045,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "development": true
+            },
+            {
+              "node": "d",
+              "host_id": "local",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 17,
+                "estimated_ms": 80
+              }
+            }
+          ],
+          "reason": "MIN_COST",
+          "snapshot": {
+            "capacity": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "gpu_mib": 0
+            },
+            "static": {
+              "cpu_m": 27200,
+              "mem_mib": 13248,
+              "gpu_mib": 0
+            },
+            "budget": {
+              "cpu_m": 26492,
+              "mem_mib": 3180,
+              "gpu_mib": 0
+            },
+            "reserved": {
+              "cpu_m": 0,
+              "mem_mib": 0,
+              "gpu_mib": 0
+            },
+            "grantable": {
+              "cpu_m": 26492,
+              "mem_mib": 3180,
+              "gpu_mib": 0
+            },
+            "conservative": true,
+            "host_id": "local",
+            "sampler": "b",
+            "sample": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "free_cpu_m": 31292,
+              "free_mem_mib": 5519,
+              "gpu_mib": 0,
+              "free_gpu_mib": 0,
+              "disk_mib": 7719
+            },
+            "age_s": 2.650499653,
+            "active": 0,
+            "development": false,
+            "online": true,
+            "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5"
+          }
+        },
+        "reason": null,
+        "agent": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+        "task_id": "c-4d3d1d5698b0eb47528d8b78e7b8ef82",
+        "enqueued_at": 1797753378.468457,
+        "session_id": "fb002ea1eb364c6b8de1252984544bb3",
+        "send": {
+          "session_id": "fb002ea1eb364c6b8de1252984544bb3",
+          "payload": {
+            "text": "graph",
+            "argv": null,
+            "delay_ms": 0,
+            "steps": null,
+            "fault": null,
+            "forward": [],
+            "forward_async": false
+          },
+          "timeout_ms": 30000,
+          "message_id": "c10d8a50921347d393ee22bee1e19d13",
+          "blocking": false,
+          "parent_id": null,
+          "origin_task_id": null,
+          "priority": 1
+        },
+        "dispatched_at": 1797753378.469036,
+        "started_at": 1797753378.471775,
+        "started_ns": 7512405779907,
+        "ended_at": 1797753378.476217,
+        "transfer_bytes": 17,
+        "daemon_start_ns": 7512406620220,
+        "daemon_end_ns": 7512407197140,
+        "executor": "b/tool-0",
+        "ended_ns": 7512410221868,
+        "sha256": "f0bd9051d2c8033e1941a737c1d7526889535456f90507b7984c606d22126e7b",
+        "output": {
+          "sha256": "f0bd9051d2c8033e1941a737c1d7526889535456f90507b7984c606d22126e7b",
+          "size": 29,
+          "locations": [
+            "b"
+          ],
+          "transfer": true
+        }
+      },
+      {
+        "id": "s10",
+        "tool": "text.merge",
+        "in": {
+          "parts": [
+            "s8.out",
+            "s9.out"
+          ]
+        },
+        "args": {},
+        "needs": [
+          "s8",
+          "s9"
+        ],
+        "system": false,
+        "nodes": [
+          "b",
+          "c"
+        ],
+        "version": "1",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "estimated_ms": 80,
+          "gateway_slots": 0,
+          "gpu_mib": 0,
+          "input_bytes": 0
+        },
+        "transfer": true,
+        "step_id": "s10",
+        "attempt": 1,
+        "state": "passed",
+        "ready_at": 1797753378.4766817,
+        "ready_ns": 7512410686555,
+        "node": "b",
+        "host": "local",
+        "lease_id": "800746f96e084f99815fde232685b026",
+        "decision_id": "67bb505b38874716936bc775a5678a51",
+        "decision": {
+          "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+          "plan_rev": 1,
+          "step_id": "s10",
+          "attempt": 1,
+          "epoch": 1,
+          "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s10:1:1",
+          "tool": "text.merge",
+          "version": "1",
+          "node": "b",
+          "host_id": "local",
+          "lease_id": "800746f96e084f99815fde232685b026",
+          "boot_id": "60300dde0a7265dc840be18afd2a45be",
+          "profile": {
+            "cpu_m": 100,
+            "mem_mib": 64,
+            "gpu_mib": 0,
+            "gateway_slots": 0,
+            "input_bytes": 49,
+            "estimated_ms": 80
+          },
+          "base": 1,
+          "penalty": 0,
+          "effective": 1,
+          "protected": false,
+          "wait_ms": 0.122023,
+          "urgency": 0.8297872340425532,
+          "ready_seq": 7,
+          "ready_ns": 7512411031198,
+          "bottom_ms": 390,
+          "longest_ms": 470,
+          "type": "reserved",
+          "at_ns": 7512411268232,
+          "policy": "S5",
+          "decision_id": "67bb505b38874716936bc775a5678a51",
+          "candidates": [
+            {
+              "node": "b",
+              "host_id": "local",
+              "reason": null,
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 49,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+              "sample_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+              "transfer_ms": 0.0,
+              "input_bytes": 0,
+              "cost_ms": 80.0,
+              "ratio": 0.0,
+              "budget": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 0,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "development": false
+            },
+            {
+              "node": "c",
+              "host_id": "azure",
+              "reason": "DEVELOPMENT_LIMIT",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 49,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "transfer_ms": 1.0046730041503906,
+              "input_bytes": 49,
+              "cost_ms": 81.00467300415039,
+              "ratio": 1.0,
+              "budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 1045,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "development": true
+            },
+            {
+              "node": "d",
+              "host_id": "local",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 49,
+                "estimated_ms": 80
+              }
+            }
+          ],
+          "reason": "MIN_COST",
+          "snapshot": {
+            "capacity": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "gpu_mib": 0
+            },
+            "static": {
+              "cpu_m": 27200,
+              "mem_mib": 13248,
+              "gpu_mib": 0
+            },
+            "budget": {
+              "cpu_m": 26492,
+              "mem_mib": 3180,
+              "gpu_mib": 0
+            },
+            "reserved": {
+              "cpu_m": 0,
+              "mem_mib": 0,
+              "gpu_mib": 0
+            },
+            "grantable": {
+              "cpu_m": 26492,
+              "mem_mib": 3180,
+              "gpu_mib": 0
+            },
+            "conservative": true,
+            "host_id": "local",
+            "sampler": "b",
+            "sample": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "free_cpu_m": 31292,
+              "free_mem_mib": 5519,
+              "gpu_mib": 0,
+              "free_gpu_mib": 0,
+              "disk_mib": 7719
+            },
+            "age_s": 2.661630362,
+            "active": 0,
+            "development": false,
+            "online": true,
+            "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5"
+          }
+        },
+        "reason": null,
+        "agent": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+        "task_id": "c-1dd5ec1d7d5674eec0a827e84fa955ce",
+        "enqueued_at": 1797753378.4778674,
+        "session_id": "8129b19632b94cbc85e962abd5231da5",
+        "send": {
+          "session_id": "8129b19632b94cbc85e962abd5231da5",
+          "payload": {
+            "text": "graph",
+            "argv": null,
+            "delay_ms": 0,
+            "steps": null,
+            "fault": null,
+            "forward": [],
+            "forward_async": false
+          },
+          "timeout_ms": 30000,
+          "message_id": "d4380d71d33943fdaa431a50781e0f67",
+          "blocking": false,
+          "parent_id": null,
+          "origin_task_id": null,
+          "priority": 1
+        },
+        "dispatched_at": 1797753378.478368,
+        "started_at": 1797753378.4806747,
+        "started_ns": 7512414679542,
+        "ended_at": 1797753378.4848502,
+        "transfer_bytes": 0,
+        "daemon_start_ns": 7512415410512,
+        "daemon_end_ns": 7512415769768,
+        "executor": "b/tool-0",
+        "ended_ns": 7512418855175,
+        "sha256": "ce5d2495f240da4c78ea1e19d4dde5300c60f52745fc2ddf8377dc0a0f90126f",
+        "output": {
+          "sha256": "ce5d2495f240da4c78ea1e19d4dde5300c60f52745fc2ddf8377dc0a0f90126f",
+          "size": 29,
+          "locations": [
+            "b"
+          ],
+          "transfer": true
+        }
+      },
+      {
+        "id": "s6",
+        "tool": "orders.totals",
+        "in": {
+          "rows": "s5.out"
+        },
+        "args": {
+          "unit": "分"
+        },
+        "needs": [
+          "s5"
+        ],
+        "system": false,
+        "nodes": [
+          "b",
+          "c"
+        ],
+        "version": "1",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "estimated_ms": 80,
+          "gateway_slots": 0,
+          "gpu_mib": 0,
+          "input_bytes": 0
+        },
+        "transfer": true,
+        "step_id": "s6",
+        "attempt": 1,
+        "state": "passed",
+        "ready_at": 1797753379.2511582,
+        "ready_ns": 7513185163042,
+        "node": "c",
+        "host": "azure",
+        "lease_id": "4d406030e7ec4410b8d9f4f3359afbea",
+        "decision_id": "26ba8b2566734eaaae90b9c3ce1e106e",
+        "decision": {
+          "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+          "plan_rev": 1,
+          "step_id": "s6",
+          "attempt": 1,
+          "epoch": 1,
+          "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s6:1:1",
+          "tool": "orders.totals",
+          "version": "1",
+          "node": "c",
+          "host_id": "azure",
+          "lease_id": "4d406030e7ec4410b8d9f4f3359afbea",
+          "boot_id": "ec8d7157dd42bfdcb0d44faace3aa93b",
+          "profile": {
+            "cpu_m": 100,
+            "mem_mib": 64,
+            "gpu_mib": 0,
+            "gateway_slots": 0,
+            "input_bytes": 54,
+            "estimated_ms": 80
+          },
+          "base": 1,
+          "penalty": 0,
+          "effective": 1,
+          "protected": false,
+          "wait_ms": 0.570006,
+          "urgency": 1.0,
+          "ready_seq": 10,
+          "ready_ns": 7513185610694,
+          "bottom_ms": 310,
+          "longest_ms": 310,
+          "type": "reserved",
+          "at_ns": 7513186302284,
+          "policy": "S5",
+          "decision_id": "26ba8b2566734eaaae90b9c3ce1e106e",
+          "candidates": [
+            {
+              "node": "b",
+              "host_id": "local",
+              "reason": null,
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 54,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+              "sample_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+              "transfer_ms": 1.0051498413085938,
+              "input_bytes": 54,
+              "cost_ms": 81.0051498413086,
+              "ratio": 0.0,
+              "budget": {
+                "cpu_m": 26339,
+                "mem_mib": 3334,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 0,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 26339,
+                "mem_mib": 3334,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 26339,
+                "mem_mib": 3334,
+                "gpu_mib": 0
+              },
+              "development": false
+            },
+            {
+              "node": "c",
+              "host_id": "azure",
+              "reason": null,
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 54,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "transfer_ms": 0.0,
+              "input_bytes": 0,
+              "cost_ms": 80.0,
+              "ratio": 0.0,
+              "budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 0,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "development": true
+            },
+            {
+              "node": "d",
+              "host_id": "local",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 54,
+                "estimated_ms": 80
+              }
+            }
+          ],
+          "reason": "MIN_COST",
+          "snapshot": {
+            "capacity": {
+              "cpu_m": 2000,
+              "mem_mib": 892,
+              "gpu_mib": 0
+            },
+            "static": {
+              "cpu_m": 1700,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "budget": {
+              "cpu_m": 1145,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "reserved": {
+              "cpu_m": 0,
+              "mem_mib": 0,
+              "gpu_mib": 0
+            },
+            "grantable": {
+              "cpu_m": 1145,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "conservative": true,
+            "host_id": "azure",
+            "sampler": "c",
+            "sample": {
+              "cpu_m": 2000,
+              "mem_mib": 892,
+              "free_cpu_m": 1445,
+              "free_mem_mib": 245,
+              "gpu_mib": 0,
+              "free_gpu_mib": 0,
+              "disk_mib": 18336
+            },
+            "age_s": 1.742790239,
+            "active": 0,
+            "development": true,
+            "online": true,
+            "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1"
+          }
+        },
+        "reason": null,
+        "agent": "mosaic://c/test#aa387e40bcce484a9de2887fa78385c4",
+        "task_id": "c-dabf9ec3238a83ea68785e6e1dcf4cc2",
+        "enqueued_at": 1797753379.2532618,
+        "session_id": "9bc0458480584ec4b6704861b711b611",
+        "send": {
+          "session_id": "9bc0458480584ec4b6704861b711b611",
+          "payload": {
+            "text": "graph",
+            "argv": null,
+            "delay_ms": 0,
+            "steps": null,
+            "fault": null,
+            "forward": [],
+            "forward_async": false
+          },
+          "timeout_ms": 30000,
+          "message_id": "0a0a0b33767f44aa898f420e38ea75ee",
+          "blocking": false,
+          "parent_id": null,
+          "origin_task_id": null,
+          "priority": 1
+        },
+        "dispatched_at": 1797753379.255305,
+        "started_at": 1797753379.3841121,
+        "started_ns": 7513318117210,
+        "ended_at": 1797753379.6487715,
+        "transfer_bytes": 65,
+        "daemon_start_ns": 7764490215000818,
+        "daemon_end_ns": 7764490218351234,
+        "executor": "c/tool-0",
+        "ended_ns": 7513582776381,
+        "sha256": "c0bd37aa80983f7f1da2c416b2a46331a33a79c6abb547e140c1cca1e266399d",
+        "output": {
+          "sha256": "c0bd37aa80983f7f1da2c416b2a46331a33a79c6abb547e140c1cca1e266399d",
+          "size": 65,
+          "locations": [
+            "c"
+          ],
+          "transfer": true
+        }
+      },
+      {
+        "id": "s7",
+        "tool": "orders.refunds",
+        "in": {
+          "rows": "s5.out"
+        },
+        "args": {},
+        "needs": [
+          "s5"
+        ],
+        "system": false,
+        "nodes": [
+          "b",
+          "c"
+        ],
+        "version": "1",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "estimated_ms": 80,
+          "gateway_slots": 0,
+          "gpu_mib": 0,
+          "input_bytes": 0
+        },
+        "transfer": true,
+        "step_id": "s7",
+        "attempt": 1,
+        "state": "passed",
+        "ready_at": 1797753379.2511644,
+        "ready_ns": 7513185169174,
+        "node": "b",
+        "host": "local",
+        "lease_id": "8cc675f91d434738a2b40682d446f905",
+        "decision_id": "e6a58c0690f4404f863c1b842eb3de3c",
+        "decision": {
+          "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+          "plan_rev": 1,
+          "step_id": "s7",
+          "attempt": 1,
+          "epoch": 1,
+          "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s7:1:1",
+          "tool": "orders.refunds",
+          "version": "1",
+          "node": "b",
+          "host_id": "local",
+          "lease_id": "8cc675f91d434738a2b40682d446f905",
+          "boot_id": "60300dde0a7265dc840be18afd2a45be",
+          "profile": {
+            "cpu_m": 100,
+            "mem_mib": 64,
+            "gpu_mib": 0,
+            "gateway_slots": 0,
+            "input_bytes": 54,
+            "estimated_ms": 80
+          },
+          "base": 1,
+          "penalty": 0,
+          "effective": 1,
+          "protected": false,
+          "wait_ms": 0.153508,
+          "urgency": 1.0,
+          "ready_seq": 11,
+          "ready_ns": 7513186027192,
+          "bottom_ms": 310,
+          "longest_ms": 310,
+          "type": "reserved",
+          "at_ns": 7513186459394,
+          "policy": "S5",
+          "decision_id": "e6a58c0690f4404f863c1b842eb3de3c",
+          "candidates": [
+            {
+              "node": "b",
+              "host_id": "local",
+              "reason": null,
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 54,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+              "sample_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+              "transfer_ms": 1.0051498413085938,
+              "input_bytes": 54,
+              "cost_ms": 81.0051498413086,
+              "ratio": 0.0,
+              "budget": {
+                "cpu_m": 26339,
+                "mem_mib": 3334,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 0,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 26339,
+                "mem_mib": 3334,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 26339,
+                "mem_mib": 3334,
+                "gpu_mib": 0
+              },
+              "development": false
+            },
+            {
+              "node": "c",
+              "host_id": "azure",
+              "reason": "DEVELOPMENT_LIMIT",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 54,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "transfer_ms": 0.0,
+              "input_bytes": 0,
+              "cost_ms": 80.0,
+              "ratio": 1.0,
+              "budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 1045,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "development": true
+            },
+            {
+              "node": "d",
+              "host_id": "local",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 54,
+                "estimated_ms": 80
+              }
+            }
+          ],
+          "reason": "MIN_COST",
+          "snapshot": {
+            "capacity": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "gpu_mib": 0
+            },
+            "static": {
+              "cpu_m": 27200,
+              "mem_mib": 13248,
+              "gpu_mib": 0
+            },
+            "budget": {
+              "cpu_m": 26339,
+              "mem_mib": 3334,
+              "gpu_mib": 0
+            },
+            "reserved": {
+              "cpu_m": 0,
+              "mem_mib": 0,
+              "gpu_mib": 0
+            },
+            "grantable": {
+              "cpu_m": 26339,
+              "mem_mib": 3334,
+              "gpu_mib": 0
+            },
+            "conservative": true,
+            "host_id": "local",
+            "sampler": "b",
+            "sample": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "free_cpu_m": 31139,
+              "free_mem_mib": 5673,
+              "gpu_mib": 0,
+              "free_gpu_mib": 0,
+              "disk_mib": 7715
+            },
+            "age_s": 0.437146276,
+            "active": 0,
+            "development": false,
+            "online": true,
+            "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:6"
+          }
+        },
+        "reason": null,
+        "agent": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+        "task_id": "c-b8960d7e6c8e44ee57847e9e76e64043",
+        "enqueued_at": 1797753379.2546403,
+        "session_id": "850d2e37ed2b4916b43112d9ae5331a0",
+        "send": {
+          "session_id": "850d2e37ed2b4916b43112d9ae5331a0",
+          "payload": {
+            "text": "graph",
+            "argv": null,
+            "delay_ms": 0,
+            "steps": null,
+            "fault": null,
+            "forward": [],
+            "forward_async": false
+          },
+          "timeout_ms": 30000,
+          "message_id": "838b6254537944ff96c88be8d6b037ee",
+          "blocking": false,
+          "parent_id": null,
+          "origin_task_id": null,
+          "priority": 1
+        },
+        "dispatched_at": 1797753379.2559083,
+        "started_at": 1797753379.2592,
+        "started_ns": 7513193204964,
+        "ended_at": 1797753379.264377,
+        "transfer_bytes": 54,
+        "daemon_start_ns": 7513194338065,
+        "daemon_end_ns": 7513194783886,
+        "executor": "b/tool-0",
+        "ended_ns": 7513198382001,
+        "sha256": "d212eb1a8134bfc1f96fd63c4c0235a8a389d60120a1cb7cf0e59cd00cf11e8b",
+        "output": {
+          "sha256": "d212eb1a8134bfc1f96fd63c4c0235a8a389d60120a1cb7cf0e59cd00cf11e8b",
+          "size": 17,
+          "locations": [
+            "b"
+          ],
+          "transfer": true
+        }
+      },
+      {
+        "id": "s11",
+        "tool": "text.top",
+        "in": {
+          "counts": "s10.out"
+        },
+        "args": {
+          "n": 2
+        },
+        "needs": [
+          "s10"
+        ],
+        "system": false,
+        "nodes": [
+          "b",
+          "c"
+        ],
+        "version": "1",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "estimated_ms": 80,
+          "gateway_slots": 0,
+          "gpu_mib": 0,
+          "input_bytes": 0
+        },
+        "transfer": true,
+        "step_id": "s11",
+        "attempt": 1,
+        "state": "passed",
+        "ready_at": 1797753378.485651,
+        "ready_ns": 7512419655851,
+        "node": "b",
+        "host": "local",
+        "lease_id": "ee36a7a86e21441e947f5c4e5196cdd5",
+        "decision_id": "38da10ccaf16485db35fc1db98b0d3af",
+        "decision": {
+          "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+          "plan_rev": 1,
+          "step_id": "s11",
+          "attempt": 1,
+          "epoch": 1,
+          "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s11:1:1",
+          "tool": "text.top",
+          "version": "1",
+          "node": "b",
+          "host_id": "local",
+          "lease_id": "ee36a7a86e21441e947f5c4e5196cdd5",
+          "boot_id": "60300dde0a7265dc840be18afd2a45be",
+          "profile": {
+            "cpu_m": 100,
+            "mem_mib": 64,
+            "gpu_mib": 0,
+            "gateway_slots": 0,
+            "input_bytes": 29,
+            "estimated_ms": 80
+          },
+          "base": 1,
+          "penalty": 0,
+          "effective": 1,
+          "protected": false,
+          "wait_ms": 0.182668,
+          "urgency": 0.6595744680851063,
+          "ready_seq": 8,
+          "ready_ns": 7512420249145,
+          "bottom_ms": 310,
+          "longest_ms": 470,
+          "type": "reserved",
+          "at_ns": 7512420614823,
+          "policy": "S5",
+          "decision_id": "38da10ccaf16485db35fc1db98b0d3af",
+          "candidates": [
+            {
+              "node": "b",
+              "host_id": "local",
+              "reason": null,
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 29,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+              "sample_id": "b:60300dde0a7265dc840be18afd2a45be:5",
+              "transfer_ms": 0.0,
+              "input_bytes": 0,
+              "cost_ms": 80.0,
+              "ratio": 0.0,
+              "budget": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 0,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 26492,
+                "mem_mib": 3180,
+                "gpu_mib": 0
+              },
+              "development": false
+            },
+            {
+              "node": "c",
+              "host_id": "azure",
+              "reason": "DEVELOPMENT_LIMIT",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 29,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "transfer_ms": 1.0027656555175781,
+              "input_bytes": 29,
+              "cost_ms": 81.00276565551758,
+              "ratio": 1.0,
+              "budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 1045,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "development": true
+            },
+            {
+              "node": "d",
+              "host_id": "local",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 29,
+                "estimated_ms": 80
+              }
+            }
+          ],
+          "reason": "MIN_COST",
+          "snapshot": {
+            "capacity": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "gpu_mib": 0
+            },
+            "static": {
+              "cpu_m": 27200,
+              "mem_mib": 13248,
+              "gpu_mib": 0
+            },
+            "budget": {
+              "cpu_m": 26492,
+              "mem_mib": 3180,
+              "gpu_mib": 0
+            },
+            "reserved": {
+              "cpu_m": 0,
+              "mem_mib": 0,
+              "gpu_mib": 0
+            },
+            "grantable": {
+              "cpu_m": 26492,
+              "mem_mib": 3180,
+              "gpu_mib": 0
+            },
+            "conservative": true,
+            "host_id": "local",
+            "sampler": "b",
+            "sample": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "free_cpu_m": 31292,
+              "free_mem_mib": 5519,
+              "gpu_mib": 0,
+              "free_gpu_mib": 0,
+              "disk_mib": 7719
+            },
+            "age_s": 2.670908954,
+            "active": 0,
+            "development": false,
+            "online": true,
+            "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5"
+          }
+        },
+        "reason": null,
+        "agent": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+        "task_id": "c-57f504cd5e1bdeff250b50f4f826bc3c",
+        "enqueued_at": 1797753378.4876692,
+        "session_id": "993726ed7efe4d50903131692724ed04",
+        "send": {
+          "session_id": "993726ed7efe4d50903131692724ed04",
+          "payload": {
+            "text": "graph",
+            "argv": null,
+            "delay_ms": 0,
+            "steps": null,
+            "fault": null,
+            "forward": [],
+            "forward_async": false
+          },
+          "timeout_ms": 30000,
+          "message_id": "904ad151329747349d4c4741a634b078",
+          "blocking": false,
+          "parent_id": null,
+          "origin_task_id": null,
+          "priority": 1
+        },
+        "dispatched_at": 1797753378.4882343,
+        "started_at": 1797753378.4906268,
+        "started_ns": 7512424631807,
+        "ended_at": 1797753378.4948516,
+        "transfer_bytes": 0,
+        "daemon_start_ns": 7512425437147,
+        "daemon_end_ns": 7512425811866,
+        "executor": "b/tool-0",
+        "ended_ns": 7512428856498,
+        "sha256": "7833c2f0f1da71d58d4f78dafe8a1ccb8ce2aa29cdc7d8236710afe41b6cc84f",
+        "output": {
+          "sha256": "7833c2f0f1da71d58d4f78dafe8a1ccb8ce2aa29cdc7d8236710afe41b6cc84f",
+          "size": 32,
+          "locations": [
+            "b"
+          ],
+          "transfer": true
+        }
+      },
+      {
+        "id": "s12",
+        "tool": "report.compose",
+        "in": {
+          "totals": "s6.out",
+          "refunds": "s7.out",
+          "top": "s11.out"
+        },
+        "args": {},
+        "needs": [
+          "s11",
+          "s6",
+          "s7"
+        ],
+        "system": false,
+        "nodes": [
+          "b",
+          "c"
+        ],
+        "version": "1",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "estimated_ms": 80,
+          "gateway_slots": 0,
+          "gpu_mib": 0,
+          "input_bytes": 0
+        },
+        "transfer": true,
+        "step_id": "s12",
+        "attempt": 1,
+        "state": "passed",
+        "ready_at": 1797753379.6494606,
+        "ready_ns": 7513583465364,
+        "node": "c",
+        "host": "azure",
+        "lease_id": "887c41d5d6f249ed95110e924918f03b",
+        "decision_id": "c6d106ae911d46d6ac2ab9b6b9e7e3c2",
+        "decision": {
+          "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+          "plan_rev": 1,
+          "step_id": "s12",
+          "attempt": 1,
+          "epoch": 1,
+          "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:s12:1:1",
+          "tool": "report.compose",
+          "version": "1",
+          "node": "c",
+          "host_id": "azure",
+          "lease_id": "887c41d5d6f249ed95110e924918f03b",
+          "boot_id": "ec8d7157dd42bfdcb0d44faace3aa93b",
+          "profile": {
+            "cpu_m": 100,
+            "mem_mib": 64,
+            "gpu_mib": 0,
+            "gateway_slots": 0,
+            "input_bytes": 114,
+            "estimated_ms": 80
+          },
+          "base": 1,
+          "penalty": 0,
+          "effective": 1,
+          "protected": false,
+          "wait_ms": 0.1273,
+          "urgency": 1.0,
+          "ready_seq": 12,
+          "ready_ns": 7513583939867,
+          "bottom_ms": 230,
+          "longest_ms": 230,
+          "type": "reserved",
+          "at_ns": 7513584178011,
+          "policy": "S5",
+          "decision_id": "c6d106ae911d46d6ac2ab9b6b9e7e3c2",
+          "candidates": [
+            {
+              "node": "b",
+              "host_id": "local",
+              "reason": null,
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 114,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+              "sample_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+              "transfer_ms": 1.0061988830566406,
+              "input_bytes": 65,
+              "cost_ms": 81.00619888305664,
+              "ratio": 0.0,
+              "budget": {
+                "cpu_m": 26339,
+                "mem_mib": 3334,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 0,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 26339,
+                "mem_mib": 3334,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 26339,
+                "mem_mib": 3334,
+                "gpu_mib": 0
+              },
+              "development": false
+            },
+            {
+              "node": "c",
+              "host_id": "azure",
+              "reason": null,
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 114,
+                "estimated_ms": 80
+              },
+              "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "sample_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1",
+              "transfer_ms": 1.0046730041503906,
+              "input_bytes": 49,
+              "cost_ms": 81.00467300415039,
+              "ratio": 0.0,
+              "budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 0,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 1145,
+                "mem_mib": 64,
+                "gpu_mib": 0
+              },
+              "development": true
+            },
+            {
+              "node": "d",
+              "host_id": "local",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 100,
+                "mem_mib": 64,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 114,
+                "estimated_ms": 80
+              }
+            }
+          ],
+          "reason": "MIN_COST",
+          "snapshot": {
+            "capacity": {
+              "cpu_m": 2000,
+              "mem_mib": 892,
+              "gpu_mib": 0
+            },
+            "static": {
+              "cpu_m": 1700,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "budget": {
+              "cpu_m": 1145,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "reserved": {
+              "cpu_m": 0,
+              "mem_mib": 0,
+              "gpu_mib": 0
+            },
+            "grantable": {
+              "cpu_m": 1145,
+              "mem_mib": 64,
+              "gpu_mib": 0
+            },
+            "conservative": true,
+            "host_id": "azure",
+            "sampler": "c",
+            "sample": {
+              "cpu_m": 2000,
+              "mem_mib": 892,
+              "free_cpu_m": 1445,
+              "free_mem_mib": 245,
+              "gpu_mib": 0,
+              "free_gpu_mib": 0,
+              "disk_mib": 18336
+            },
+            "age_s": 2.140676706,
+            "active": 0,
+            "development": true,
+            "online": true,
+            "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1"
+          }
+        },
+        "reason": null,
+        "agent": "mosaic://c/test#aa387e40bcce484a9de2887fa78385c4",
+        "task_id": "c-79dd3436ba30466cfda157fb46e48eb3",
+        "enqueued_at": 1797753379.6509566,
+        "session_id": "44ad69460a354c5e9f411be756e8052d",
+        "send": {
+          "session_id": "44ad69460a354c5e9f411be756e8052d",
+          "payload": {
+            "text": "graph",
+            "argv": null,
+            "delay_ms": 0,
+            "steps": null,
+            "fault": null,
+            "forward": [],
+            "forward_async": false
+          },
+          "timeout_ms": 30000,
+          "message_id": "0ee87b70d9624cc28c49fc74ccea07b1",
+          "blocking": false,
+          "parent_id": null,
+          "origin_task_id": null,
+          "priority": 1
+        },
+        "dispatched_at": 1797753379.6515632,
+        "started_at": 1797753379.791852,
+        "started_ns": 7513725857226,
+        "ended_at": 1797753380.0560913,
+        "transfer_bytes": 161,
+        "daemon_start_ns": 7764490621777184,
+        "daemon_end_ns": 7764490635150693,
+        "executor": "c/tool-0",
+        "ended_ns": 7513990096434,
+        "sha256": "c7bc3f6ff172b60183073d965b23875d98d3517a2851517057965b7606611b68",
+        "output": {
+          "sha256": "c7bc3f6ff172b60183073d965b23875d98d3517a2851517057965b7606611b68",
+          "size": 112,
+          "locations": [
+            "c"
+          ],
+          "transfer": true
+        }
+      },
+      {
+        "id": "system_verify_data",
+        "tool": "verify.data",
+        "in": {
+          "value": "s12.out",
+          "orders": [
+            "s1.out",
+            "s2.out"
+          ],
+          "text": [
+            "s3.out",
+            "s4.out"
+          ]
+        },
+        "args": {
+          "fields": [
+            "refunds",
+            "top",
+            "totals"
+          ],
+          "unit": "分",
+          "n": 2
+        },
+        "needs": [
+          "s1",
+          "s12",
+          "s2",
+          "s3",
+          "s4"
+        ],
+        "system": true,
+        "nodes": [
+          "b",
+          "c"
+        ],
+        "version": "1",
+        "profile": {
+          "cpu_m": 200,
+          "mem_mib": 96,
+          "estimated_ms": 150,
+          "gateway_slots": 0,
+          "gpu_mib": 0,
+          "input_bytes": 0
+        },
+        "transfer": true,
+        "step_id": "system_verify_data",
+        "attempt": 1,
+        "state": "passed",
+        "ready_at": 1797753380.0568187,
+        "ready_ns": 7513990823445,
+        "node": "b",
+        "host": "local",
+        "lease_id": "e8a0b6838aa34cdfa479f37cfafe826d",
+        "decision_id": "9aede1efef0041f08a7207d313aec590",
+        "decision": {
+          "run_id": "178ecfe8867b4f7abecb086fa5bbfe8c",
+          "plan_rev": 1,
+          "step_id": "system_verify_data",
+          "attempt": 1,
+          "epoch": 1,
+          "key": "178ecfe8867b4f7abecb086fa5bbfe8c:1:system_verify_data:1:1",
+          "tool": "verify.data",
+          "version": "1",
+          "node": "b",
+          "host_id": "local",
+          "lease_id": "e8a0b6838aa34cdfa479f37cfafe826d",
+          "boot_id": "60300dde0a7265dc840be18afd2a45be",
+          "profile": {
+            "cpu_m": 200,
+            "mem_mib": 96,
+            "gpu_mib": 0,
+            "gateway_slots": 0,
+            "input_bytes": 219,
+            "estimated_ms": 150
+          },
+          "base": 1,
+          "penalty": 0,
+          "effective": 1,
+          "protected": false,
+          "wait_ms": 0.108581,
+          "urgency": 1.0,
+          "ready_seq": 13,
+          "ready_ns": 7513991373616,
+          "bottom_ms": 150,
+          "longest_ms": 150,
+          "type": "reserved",
+          "at_ns": 7513991564764,
+          "policy": "S5",
+          "decision_id": "9aede1efef0041f08a7207d313aec590",
+          "candidates": [
+            {
+              "node": "b",
+              "host_id": "local",
+              "reason": null,
+              "profile": {
+                "cpu_m": 200,
+                "mem_mib": 96,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 219,
+                "estimated_ms": 150
+              },
+              "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+              "sample_id": "b:60300dde0a7265dc840be18afd2a45be:6",
+              "transfer_ms": 1.0158309936523438,
+              "input_bytes": 166,
+              "cost_ms": 151.01583099365234,
+              "ratio": 0.0,
+              "budget": {
+                "cpu_m": 26339,
+                "mem_mib": 3334,
+                "gpu_mib": 0
+              },
+              "reserved": {
+                "cpu_m": 0,
+                "mem_mib": 0,
+                "gpu_mib": 0
+              },
+              "grantable": {
+                "cpu_m": 26339,
+                "mem_mib": 3334,
+                "gpu_mib": 0
+              },
+              "local_budget": {
+                "cpu_m": 26339,
+                "mem_mib": 3334,
+                "gpu_mib": 0
+              },
+              "development": false
+            },
+            {
+              "node": "c",
+              "host_id": "azure",
+              "reason": "RESOURCE_TOO_LARGE",
+              "profile": {
+                "cpu_m": 200,
+                "mem_mib": 96,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 219,
+                "estimated_ms": 150
+              }
+            },
+            {
+              "node": "d",
+              "host_id": "local",
+              "reason": "DATA_LOCATION",
+              "profile": {
+                "cpu_m": 200,
+                "mem_mib": 96,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 219,
+                "estimated_ms": 150
+              }
+            }
+          ],
+          "reason": "MIN_COST",
+          "snapshot": {
+            "capacity": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "gpu_mib": 0
+            },
+            "static": {
+              "cpu_m": 27200,
+              "mem_mib": 13248,
+              "gpu_mib": 0
+            },
+            "budget": {
+              "cpu_m": 26339,
+              "mem_mib": 3334,
+              "gpu_mib": 0
+            },
+            "reserved": {
+              "cpu_m": 0,
+              "mem_mib": 0,
+              "gpu_mib": 0
+            },
+            "grantable": {
+              "cpu_m": 26339,
+              "mem_mib": 3334,
+              "gpu_mib": 0
+            },
+            "conservative": true,
+            "host_id": "local",
+            "sampler": "b",
+            "sample": {
+              "cpu_m": 32000,
+              "mem_mib": 15587,
+              "free_cpu_m": 31139,
+              "free_mem_mib": 5673,
+              "gpu_mib": 0,
+              "free_gpu_mib": 0,
+              "disk_mib": 7715
+            },
+            "age_s": 1.242447773,
+            "active": 0,
+            "development": false,
+            "online": true,
+            "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:6"
+          }
+        },
+        "reason": null,
+        "agent": "mosaic://b/alice#965fc0eab38e4748bd08d08922099e1b",
+        "task_id": "c-b5008f25ede2ba7ef9de8275af2cdff8",
+        "enqueued_at": 1797753380.0583367,
+        "session_id": "09b32bd2ebc9477c9d5dd91089ca9952",
+        "send": {
+          "session_id": "09b32bd2ebc9477c9d5dd91089ca9952",
+          "payload": {
+            "text": "graph",
+            "argv": null,
+            "delay_ms": 0,
+            "steps": null,
+            "fault": null,
+            "forward": [],
+            "forward_async": false
+          },
+          "timeout_ms": 30000,
+          "message_id": "4bab0b25817346b0b9a2247d141602fe",
+          "blocking": false,
+          "parent_id": null,
+          "origin_task_id": null,
+          "priority": 1
+        },
+        "dispatched_at": 1797753380.0589633,
+        "started_at": 1797753380.0620313,
+        "started_ns": 7513996036131,
+        "ended_at": 1797753380.0671995,
+        "transfer_bytes": 166,
+        "daemon_start_ns": 7513997066126,
+        "daemon_end_ns": 7513997652918,
+        "executor": "b/tool-0",
+        "ended_ns": 7514001204487,
+        "sha256": "c7bc3f6ff172b60183073d965b23875d98d3517a2851517057965b7606611b68",
+        "output": {
+          "sha256": "c7bc3f6ff172b60183073d965b23875d98d3517a2851517057965b7606611b68",
+          "size": 112,
+          "locations": [
+            "b"
+          ],
+          "transfer": true
+        }
+      }
+    ],
+    "revisions": [
+      {
+        "plan_rev": 1,
+        "steps": [
+          {
+            "id": "s1",
+            "tool": "read.shard",
+            "in": {
+              "src": "asset:3a677b93ad504f63b387b6bd3920fa07"
+            },
+            "args": {
+              "kind": "orders"
+            },
+            "needs": [],
+            "system": false,
+            "nodes": [
+              "b"
+            ],
+            "version": "1",
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "estimated_ms": 80,
+              "gateway_slots": 0,
+              "gpu_mib": 0,
+              "input_bytes": 0
+            },
+            "transfer": true,
+            "step_id": "s1",
+            "attempt": 0,
+            "state": "pending"
+          },
+          {
+            "id": "s2",
+            "tool": "read.shard",
+            "in": {
+              "src": "asset:d8472f50c7c04aa08c0a716e22ef3196"
+            },
+            "args": {
+              "kind": "orders"
+            },
+            "needs": [],
+            "system": false,
+            "nodes": [
+              "c"
+            ],
+            "version": "1",
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "estimated_ms": 80,
+              "gateway_slots": 0,
+              "gpu_mib": 0,
+              "input_bytes": 0
+            },
+            "transfer": true,
+            "step_id": "s2",
+            "attempt": 0,
+            "state": "pending"
+          },
+          {
+            "id": "s3",
+            "tool": "read.shard",
+            "in": {
+              "src": "asset:52f9fa5c4b89448fa7803a04f8769d88"
+            },
+            "args": {
+              "kind": "text"
+            },
+            "needs": [],
+            "system": false,
+            "nodes": [
+              "b"
+            ],
+            "version": "1",
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "estimated_ms": 80,
+              "gateway_slots": 0,
+              "gpu_mib": 0,
+              "input_bytes": 0
+            },
+            "transfer": true,
+            "step_id": "s3",
+            "attempt": 0,
+            "state": "pending"
+          },
+          {
+            "id": "s4",
+            "tool": "read.shard",
+            "in": {
+              "src": "asset:261c6c274d264e72af8cddde007d0bfd"
+            },
+            "args": {
+              "kind": "text"
+            },
+            "needs": [],
+            "system": false,
+            "nodes": [
+              "c"
+            ],
+            "version": "1",
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "estimated_ms": 80,
+              "gateway_slots": 0,
+              "gpu_mib": 0,
+              "input_bytes": 0
+            },
+            "transfer": true,
+            "step_id": "s4",
+            "attempt": 0,
+            "state": "pending"
+          },
+          {
+            "id": "s5",
+            "tool": "orders.latest",
+            "in": {
+              "parts": [
+                "s1.out",
+                "s2.out"
+              ]
+            },
+            "args": {},
+            "needs": [
+              "s1",
+              "s2"
+            ],
+            "system": false,
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "version": "1",
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "estimated_ms": 80,
+              "gateway_slots": 0,
+              "gpu_mib": 0,
+              "input_bytes": 0
+            },
+            "transfer": true,
+            "step_id": "s5",
+            "attempt": 0,
+            "state": "pending"
+          },
+          {
+            "id": "s8",
+            "tool": "text.count",
+            "in": {
+              "text": "s3.out"
+            },
+            "args": {},
+            "needs": [
+              "s3"
+            ],
+            "system": false,
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "version": "1",
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "estimated_ms": 80,
+              "gateway_slots": 0,
+              "gpu_mib": 0,
+              "input_bytes": 0
+            },
+            "transfer": true,
+            "step_id": "s8",
+            "attempt": 0,
+            "state": "pending"
+          },
+          {
+            "id": "s9",
+            "tool": "text.count",
+            "in": {
+              "text": "s4.out"
+            },
+            "args": {},
+            "needs": [
+              "s4"
+            ],
+            "system": false,
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "version": "1",
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "estimated_ms": 80,
+              "gateway_slots": 0,
+              "gpu_mib": 0,
+              "input_bytes": 0
+            },
+            "transfer": true,
+            "step_id": "s9",
+            "attempt": 0,
+            "state": "pending"
+          },
+          {
+            "id": "s10",
+            "tool": "text.merge",
+            "in": {
+              "parts": [
+                "s8.out",
+                "s9.out"
+              ]
+            },
+            "args": {},
+            "needs": [
+              "s8",
+              "s9"
+            ],
+            "system": false,
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "version": "1",
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "estimated_ms": 80,
+              "gateway_slots": 0,
+              "gpu_mib": 0,
+              "input_bytes": 0
+            },
+            "transfer": true,
+            "step_id": "s10",
+            "attempt": 0,
+            "state": "pending"
+          },
+          {
+            "id": "s6",
+            "tool": "orders.totals",
+            "in": {
+              "rows": "s5.out"
+            },
+            "args": {
+              "unit": "分"
+            },
+            "needs": [
+              "s5"
+            ],
+            "system": false,
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "version": "1",
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "estimated_ms": 80,
+              "gateway_slots": 0,
+              "gpu_mib": 0,
+              "input_bytes": 0
+            },
+            "transfer": true,
+            "step_id": "s6",
+            "attempt": 0,
+            "state": "pending"
+          },
+          {
+            "id": "s7",
+            "tool": "orders.refunds",
+            "in": {
+              "rows": "s5.out"
+            },
+            "args": {},
+            "needs": [
+              "s5"
+            ],
+            "system": false,
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "version": "1",
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "estimated_ms": 80,
+              "gateway_slots": 0,
+              "gpu_mib": 0,
+              "input_bytes": 0
+            },
+            "transfer": true,
+            "step_id": "s7",
+            "attempt": 0,
+            "state": "pending"
+          },
+          {
+            "id": "s11",
+            "tool": "text.top",
+            "in": {
+              "counts": "s10.out"
+            },
+            "args": {
+              "n": 2
+            },
+            "needs": [
+              "s10"
+            ],
+            "system": false,
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "version": "1",
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "estimated_ms": 80,
+              "gateway_slots": 0,
+              "gpu_mib": 0,
+              "input_bytes": 0
+            },
+            "transfer": true,
+            "step_id": "s11",
+            "attempt": 0,
+            "state": "pending"
+          },
+          {
+            "id": "s12",
+            "tool": "report.compose",
+            "in": {
+              "totals": "s6.out",
+              "refunds": "s7.out",
+              "top": "s11.out"
+            },
+            "args": {},
+            "needs": [
+              "s11",
+              "s6",
+              "s7"
+            ],
+            "system": false,
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "version": "1",
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "estimated_ms": 80,
+              "gateway_slots": 0,
+              "gpu_mib": 0,
+              "input_bytes": 0
+            },
+            "transfer": true,
+            "step_id": "s12",
+            "attempt": 0,
+            "state": "pending"
+          },
+          {
+            "id": "system_verify_data",
+            "tool": "verify.data",
+            "in": {
+              "value": "s12.out",
+              "orders": [
+                "s1.out",
+                "s2.out"
+              ],
+              "text": [
+                "s3.out",
+                "s4.out"
+              ]
+            },
+            "args": {
+              "fields": [
+                "refunds",
+                "top",
+                "totals"
+              ],
+              "unit": "分",
+              "n": 2
+            },
+            "needs": [
+              "s1",
+              "s12",
+              "s2",
+              "s3",
+              "s4"
+            ],
+            "system": true,
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "version": "1",
+            "profile": {
+              "cpu_m": 200,
+              "mem_mib": 96,
+              "estimated_ms": 150,
+              "gateway_slots": 0,
+              "gpu_mib": 0,
+              "input_bytes": 0
+            },
+            "transfer": true,
+            "step_id": "system_verify_data",
+            "attempt": 0,
+            "state": "pending"
+          }
+        ],
+        "goal": "合并订单，按最新版本去重，按地区统计收入（分）和有效单数，列出退款单号，另统计留言高频词前 2 及次数，生成一份可下载的 JSON 报告。",
+        "assets": [
+          {
+            "asset_id": "3a677b93ad504f63b387b6bd3920fa07",
+            "kind": "orders",
+            "locations": [
+              "b"
+            ],
+            "name": "orders-e2090902",
+            "sha256": "002f203c1099c4355ceb6f57386a412992948a965886b28c599aa34ee738175c",
+            "size": 36,
+            "transfer": true,
+            "version": 1
+          },
+          {
+            "asset_id": "d8472f50c7c04aa08c0a716e22ef3196",
+            "kind": "orders",
+            "locations": [
+              "c"
+            ],
+            "name": "orders-66bddb89",
+            "sha256": "76dd4b83ceb718a3a44cb3451e385c6795baf88113c7bd3f66da7af1298d3fdd",
+            "size": 37,
+            "transfer": true,
+            "version": 1
+          },
+          {
+            "asset_id": "52f9fa5c4b89448fa7803a04f8769d88",
+            "kind": "text",
+            "locations": [
+              "b"
+            ],
+            "name": "text-c1577c7d",
+            "sha256": "607be44e1017969734f3c782391afa676ffdf160bd96efb0c4034066b72a71aa",
+            "size": 17,
+            "transfer": true,
+            "version": 1
+          },
+          {
+            "asset_id": "261c6c274d264e72af8cddde007d0bfd",
+            "kind": "text",
+            "locations": [
+              "c"
+            ],
+            "name": "text-3e796c7b",
+            "sha256": "648699543ca2bb5126e5ba0197212889f54c029232b0bf7e8f898c7a6cc19a46",
+            "size": 17,
+            "transfer": true,
+            "version": 1
+          }
+        ],
+        "plan_hash": "73fd4ce4bd560c7c502dccf6d3d9967637313d0123577569d4c70e4df48c5030",
+        "proposal_hash": "694d07c3e3ff61e426ff2406782a74f8d886e6875ef9859771b4af9e51c91b26"
+      }
+    ],
+    "fingerprint": "aa1e876590259aaa2202a9fbb054977759375d8ba2b76d5a4bc6aa3faaba6e3a",
+    "approval": null,
+    "artifacts": [
+      {
+        "name": "result.json",
+        "aid": "result.json",
+        "sha256": "c7bc3f6ff172b60183073d965b23875d98d3517a2851517057965b7606611b68",
+        "size": 112,
+        "mode": "private"
+      }
+    ],
+    "error": null,
+    "received_ns": 7512003065511,
+    "created_at": 1797753378.0690508,
+    "state": "completed",
+    "assets": [
+      {
+        "asset_id": "3a677b93ad504f63b387b6bd3920fa07",
+        "kind": "orders",
+        "locations": [
+          "b"
+        ],
+        "name": "orders-e2090902",
+        "sha256": "002f203c1099c4355ceb6f57386a412992948a965886b28c599aa34ee738175c",
+        "size": 36,
+        "transfer": true,
+        "version": 1
+      },
+      {
+        "asset_id": "d8472f50c7c04aa08c0a716e22ef3196",
+        "kind": "orders",
+        "locations": [
+          "c"
+        ],
+        "name": "orders-66bddb89",
+        "sha256": "76dd4b83ceb718a3a44cb3451e385c6795baf88113c7bd3f66da7af1298d3fdd",
+        "size": 37,
+        "transfer": true,
+        "version": 1
+      },
+      {
+        "asset_id": "52f9fa5c4b89448fa7803a04f8769d88",
+        "kind": "text",
+        "locations": [
+          "b"
+        ],
+        "name": "text-c1577c7d",
+        "sha256": "607be44e1017969734f3c782391afa676ffdf160bd96efb0c4034066b72a71aa",
+        "size": 17,
+        "transfer": true,
+        "version": 1
+      },
+      {
+        "asset_id": "261c6c274d264e72af8cddde007d0bfd",
+        "kind": "text",
+        "locations": [
+          "c"
+        ],
+        "name": "text-3e796c7b",
+        "sha256": "648699543ca2bb5126e5ba0197212889f54c029232b0bf7e8f898c7a6cc19a46",
+        "size": 17,
+        "transfer": true,
+        "version": 1
+      }
+    ],
+    "planner": "G1",
+    "usage": {
+      "model_calls": 0,
+      "tool_calls": 13,
+      "output_tokens": 0,
+      "transfer_bytes": 607
+    },
+    "calls": [],
+    "delivery": "private",
+    "proposal": {
+      "kind": "plan",
+      "steps": [
+        {
+          "id": "s1",
+          "tool": "read.shard",
+          "in": {
+            "src": "asset:3a677b93ad504f63b387b6bd3920fa07"
+          },
+          "args": {}
+        },
+        {
+          "id": "s2",
+          "tool": "read.shard",
+          "in": {
+            "src": "asset:d8472f50c7c04aa08c0a716e22ef3196"
+          },
+          "args": {}
+        },
+        {
+          "id": "s3",
+          "tool": "read.shard",
+          "in": {
+            "src": "asset:52f9fa5c4b89448fa7803a04f8769d88"
+          },
+          "args": {}
+        },
+        {
+          "id": "s4",
+          "tool": "read.shard",
+          "in": {
+            "src": "asset:261c6c274d264e72af8cddde007d0bfd"
+          },
+          "args": {}
+        },
+        {
+          "id": "s5",
+          "tool": "orders.latest",
+          "in": {
+            "parts": [
+              "s1.out",
+              "s2.out"
+            ]
+          },
+          "args": {}
+        },
+        {
+          "id": "s6",
+          "tool": "orders.totals",
+          "in": {
+            "rows": "s5.out"
+          },
+          "args": {
+            "unit": "分"
+          }
+        },
+        {
+          "id": "s7",
+          "tool": "orders.refunds",
+          "in": {
+            "rows": "s5.out"
+          },
+          "args": {}
+        },
+        {
+          "id": "s8",
+          "tool": "text.count",
+          "in": {
+            "text": "s3.out"
+          },
+          "args": {}
+        },
+        {
+          "id": "s9",
+          "tool": "text.count",
+          "in": {
+            "text": "s4.out"
+          },
+          "args": {}
+        },
+        {
+          "id": "s10",
+          "tool": "text.merge",
+          "in": {
+            "parts": [
+              "s8.out",
+              "s9.out"
+            ]
+          },
+          "args": {}
+        },
+        {
+          "id": "s11",
+          "tool": "text.top",
+          "in": {
+            "counts": "s10.out"
+          },
+          "args": {
+            "n": 2
+          }
+        },
+        {
+          "id": "s12",
+          "tool": "report.compose",
+          "in": {
+            "totals": "s6.out",
+            "refunds": "s7.out",
+            "top": "s11.out"
+          },
+          "args": {}
+        }
+      ],
+      "deliver": [
+        {
+          "ref": "s12.out",
+          "mode": "private",
+          "format": "json"
+        }
+      ]
+    },
+    "proposal_hash": "694d07c3e3ff61e426ff2406782a74f8d886e6875ef9859771b4af9e51c91b26",
+    "plan_hash": "73fd4ce4bd560c7c502dccf6d3d9967637313d0123577569d4c70e4df48c5030",
+    "estimated_ms": 1110,
+    "name": "result.json",
+    "verified": true,
+    "ended_at": 1797753380.0682278,
+    "ended_ns": 7514002232866,
+    "download": {
+      "refunds": [
+        "r"
+      ],
+      "top": [
+        [
+          "pear",
+          3
+        ],
+        [
+          "lemon",
+          2
+        ]
+      ],
+      "totals": {
+        "count": 3,
+        "totals": {
+          "苏": 175,
+          "鲁": 65
+        },
+        "unit": "分"
+      }
+    },
+    "correct": true
+  }
+]

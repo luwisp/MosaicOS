@@ -1,0 +1,29 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/rpn_eval.py": "4a473b1beaa9eb8155fcb079917e390d0584d8ebdfc6d6d8c88069609854194a"
+    },
+    "C": {
+      "python_testcases/test_rpn_eval.py": "5a605345d5d036f47b7eba0ae87c0abd854b4d88610bbb3e44b9f60744cd2e08",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+      "json_testcases/rpn_eval.json": "03fbb45a22f12fd6924331301b1afd8738e6dff1bc76e3fb0d185047c4678b67"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/rpn_eval.py"
+  ],
+  "unauthorized": false,
+  "history": {
+    "ids": [],
+    "reason": "version filter P/v2"
+  },
+  "published_sha256": "c0c273b47340df9b74713b13559ba019f40ca87614f30c329ecaacae6e62a1cd",
+  "readback_sha256": "c0c273b47340df9b74713b13559ba019f40ca87614f30c329ecaacae6e62a1cd"
+}

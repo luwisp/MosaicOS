@@ -1,0 +1,109 @@
+{
+  "results": [
+    {
+      "node": "c",
+      "name": "editor",
+      "model": "qwen3.8-flash",
+      "prompt": "为‘本日交付 3 项’写一句简报。",
+      "planned": "editor",
+      "status": "completed",
+      "actual": "editor",
+      "lease": {
+        "decision_id": "6965378141504cca9a7f752d00859863",
+        "lease_id": "5a33279a342f440699abd2aed0ca3123",
+        "host_id": "school",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 800
+        },
+        "effective": 0,
+        "wait_ms": 0.203904
+      },
+      "source": "mcp",
+      "output": "本日交付3项。",
+      "error": null,
+      "task_id": "c-12bcf2e3ecac5075131cd02dcc21a20b",
+      "passed": true
+    },
+    {
+      "node": "c",
+      "name": "outline",
+      "model": "qwen3.5-35b-a3b",
+      "prompt": "为操作系统课拟两个小标题。",
+      "planned": "outline",
+      "status": "completed",
+      "actual": "outline",
+      "lease": {
+        "decision_id": "5a135fa23e5f430da07de21c373c8509",
+        "lease_id": "43970daffa0e433d9f4b745e4f3ab9d5",
+        "host_id": "school",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 800
+        },
+        "effective": 0,
+        "wait_ms": 0.234135
+      },
+      "source": "mcp",
+      "output": "1. 进程管理与调度策略；2. 内存分配与虚拟地址空间",
+      "error": null,
+      "task_id": "c-dca3d0054c82666a7388ec69ab8ae8be",
+      "passed": true
+    }
+  ],
+  "calls": [
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 1,
+      "start": 1797827866.4024618,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.818,
+      "input": 1959,
+      "output": 114,
+      "estimate_cny": 0.0010572
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 2,
+      "start": 1797827866.4128933,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.253,
+      "input": 1954,
+      "output": 90,
+      "estimate_cny": 0.0009976
+    },
+    {
+      "model": "qwen3.5-35b-a3b",
+      "index": 3,
+      "start": 1797827867.747178,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.937,
+      "input": 537,
+      "output": 42,
+      "estimate_cny": 0.0003492
+    },
+    {
+      "model": "qwen3.8-flash",
+      "index": 4,
+      "start": 1797827868.2927086,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.926,
+      "input": 567,
+      "output": 60,
+      "estimate_cny": 0.0006156
+    }
+  ],
+  "remaining_leases": 0
+}

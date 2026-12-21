@@ -1,0 +1,12 @@
+{
+  "artifacts/python_programs/find_first_in_sorted.py": "6d52b8acd8e6074dff2f765a566bd141d67bb19d665af6aefae16372a5e1657a",
+  "dispatch.jsonl": "9d349e236aaed42228557aaafb2ba2629cfdc1bc90c8c94fe188671d2bd952c6",
+  "events.jsonl": "b91e8e0a9db08106f567aa7c5320d5acee3d43bbff87f6fd41f7195ea0019417",
+  "evidence.json": "9ef32d5f78a5864def5ca6c7fa69a2f9604f5e2233bccbdb9a5dae588e9608e2",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "91d315b374c2c91fc7452ee5fa7f27e5c656bc5cd2f0a6e2ebe0cb9bc2d05071",
+  "judge.json": "da6965575f104d68b3355242e75f9cf34931476041f1bc439a8b32296ff50c52",
+  "request.json": "d82de7b882f59cc92dc9300849496363d64f642f8e8b39d83ed2050d030deba1",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "f1524599443b858c3b9055ded0df554dbac38f7a16246d93359400cca0143597"
+}

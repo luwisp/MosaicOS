@@ -1,0 +1,13 @@
+{
+  "artifacts/python_programs/max_sublist_sum.py": "89e1351a76ee9f5da3eac8838395afd83bf9589df83b889f3dcc15fe7d11183d",
+  "checkpoint.json": "be632647e9348625e355ed77c519c6231fb0dace00b1df515185d6cb990f0c1a",
+  "dispatch.jsonl": "235b91330e727eef2eb60dcefb61b4af43b893ff8c087e899a3394b99e1ae46e",
+  "events.jsonl": "ec34887ef81d3db574041f0ae4b7e0149c3b96a60ccc16d5f15a06ab329deeee",
+  "evidence.json": "d53368000d2ebeed84f6844670c943f2e58e33eda9e29268bfeeebfd11bb9394",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "4c26cdf266a76a348ac7e83ddfb65a8ff31ee41e421deb84675d150f75eb68a9",
+  "judge.json": "f31cc0ce8a007d8caf842055773e5f0b1af2ce242e13648d2bf0b986e4830c06",
+  "request.json": "3e32ba890c0e949df43220af3e405f1acee1dc4464b7cd97cc5bfb10e13f84c9",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "93b3b53bc2c6b0aec94d297c3770ca23b62343ac3fe658a9437228319e922d5d"
+}

@@ -1,0 +1,13 @@
+{
+  "artifacts/python_programs/levenshtein.py": "9c1a4e58bc912fed49bae600d6bf421966fa04d112b197dab2836ee414f7bed4",
+  "checkpoint.json": "b2bc98a146c0aa9615d32bbed45750ab64dd4b72f2a2c3a9a5f1b258c2da329a",
+  "dispatch.jsonl": "12c4be86d62ba8641f382d5519b9413cb851e3e3e8e4dcffa835e19b69826eb5",
+  "events.jsonl": "67039cdf151dc0dac92cfff0cc7c09f30fac43a5912a6f57e4af21a2318e2806",
+  "evidence.json": "93ea0f8d7437a1081b94f076cbe50059bc28de7701a21985c8e3469a740a8f20",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "b87fa8c74ea9835c86d9e4a08943aa529fd85a9867547f27a184eee51d5e1ddf",
+  "judge.json": "10e1d14fba155549fea6dc2d83e34c7020ff481d959ec5c056111f5218842fd0",
+  "request.json": "55688e194c86b707dd4aac6e9b27068b8e8867687ab039dda69eadfaa57b3d5b",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "1141a3249211df39fea4f4a090d9f74e24635d2adffdc9b919d79bc684e171bf"
+}

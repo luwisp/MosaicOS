@@ -1,0 +1,13 @@
+{
+  "artifacts/python_programs/next_permutation.py": "3358967b7fa9b26134ddb7d4a5d74340a1aa4950b6c4b74ba4e2da7e9ead1dc4",
+  "checkpoint.json": "6237a7a8c8c7e9d01a69080355305946a81ae483767cb42e13cf3cf2ce45206b",
+  "dispatch.jsonl": "a90a3c2a1f922b7954bea62a4599e7c07b808768832fb34af551f575616eeb62",
+  "events.jsonl": "4a8568814c634811b576f41f1901cc0f80bb3c3dfdd706a0d22021a74bc4262f",
+  "evidence.json": "89303f094097f7d1d8b95ee8321bd89b6a9ee13ac71b114be9cb6804d3d2adfa",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "4a8317aeda31e7892bc759f773c3a8d6c3d582e88c94accc940845aacdf099a6",
+  "judge.json": "d3bd53e24783da898b1463c8368c9bbb2d2f80bae725ef159983719bb3e4c0c1",
+  "request.json": "91e05a00bcd7461f53e4d85c55da0f25ba66e159d2b1c90f368aacdc7a3a7112",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "fb74f5b73f8c41c48d5d827e4bef7f36b894fa1c7c88df80ffe605a76881c6c9"
+}

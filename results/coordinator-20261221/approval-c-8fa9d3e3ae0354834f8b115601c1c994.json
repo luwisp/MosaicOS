@@ -1,0 +1,15 @@
+{
+  "approval_id": "b73f0ecf412f8a7d8c20994dadde9388",
+  "task_id": "c-8fa9d3e3ae0354834f8b115601c1c994",
+  "source": "mosaic://c/editor#5ab51567876e47719907475597a80d35",
+  "target": "mosaic://b/coder#513c68cc655a4a709ab5451110869831",
+  "level": "L2",
+  "argv": [
+    "mcp",
+    "complete_step",
+    "{\"handoff_data\": {\"amount\": 695, \"code\": \"4827\"}, \"run_id\": \"coord-887034a67c\", \"step_id\": \"s1\", \"summary\": \"37×19=703，703-8=695，金额为 695。\"}"
+  ],
+  "expires_at": 1797796328.6348124,
+  "type": "approval_needed",
+  "decision": "pending"
+}

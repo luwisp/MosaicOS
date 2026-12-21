@@ -1,0 +1,159 @@
+.bar nav {gap:clamp(20px,3vw,42px)}
+.management {display:flex;align-items:stretch;justify-content:center;gap:26px;min-height:43px;padding:0 14px;background:white;border-bottom:1px solid var(--line);overflow:auto}
+.management button {font-size:13px}
+.goal-home {max-width:1170px;padding-top:clamp(34px,7vh,74px)}
+.goal-home .heading {margin-bottom:4px}
+.goal-home h1 {font-size:clamp(24px,2.5vw,32px);letter-spacing:-.025em}
+.goal-entry {padding:22px 24px 18px;display:grid;gap:16px;grid-template-columns:minmax(0,1fr);transition:border-color .15s}
+.goal-entry:focus-within {border-color:#e69970;box-shadow:0 3px 9px #652b0c09}
+.goal-entry textarea {border:none;background:none;padding:0;width:100%;border-radius:0;font-size:17px;min-height:89px;max-height:270px;line-height:1.8}
+.goal-entry textarea:focus {box-shadow:none;outline:none}
+.attachments {gap:8px}
+.attachments .outline {border-style:dashed}
+.file-tag {border:1px solid var(--line);background:#f7f7f4;padding:6px 10px;max-width:100%;font-size:13px;min-height:35px}
+.file-tag svg:first-child {color:var(--accent)}
+.file-tag svg:last-child {color:var(--muted);font-size:13px}
+.permission-line {color:var(--muted);font-size:13px;gap:8px 14px}
+.permission-line b {color:var(--ink)}
+.permission-line>svg {color:var(--success)}
+.permission-line label {font-size:12px;font-weight:400;gap:6px}
+.permission-line input:not([type=checkbox]) {width:164px}
+input[type=checkbox] {accent-color:var(--accent);width:16px;height:16px;margin:0;flex-shrink:0}
+.goal-options {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(195px,100%),1fr));gap:12px}
+.goal-options label {min-width:0}
+.goal-options input,.goal-options select {max-width:100%}
+.goal-actions {border-top:1px solid var(--rule);padding-top:15px}
+.goal-actions .settings {gap:8px;font-size:13px;font-weight:500;color:#51544c;height:36px}
+.goal-actions .settings:hover,.goal-actions .settings[aria-expanded=true] {color:var(--accent)}
+.goal-actions .outline,.goal-actions .primary {padding-inline:18px;min-height:40px;font-size:14px}
+.goal-home .run-tools {margin-top:20px}
+.goal-home .run-list>button {grid-template-columns:minmax(0,1fr) 90px 168px 116px}
+.goal-home .task-next {justify-content:flex-end;gap:4px;color:var(--muted);font-size:13px}
+.goal-home .run-list>button:hover .task-next {color:var(--accent)}
+.file-list {display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+.file-list button,.sample-btn {width:100%;padding:13px;justify-content:space-between;white-space:normal;text-align:left;background:white;border:1px solid var(--line);overflow-wrap:anywhere}
+.file-list button[aria-pressed=true] {border-color:#e29469;background:#fffaf5}
+.file-list button[aria-pressed=true]>svg {color:var(--accent)}
+.file-desc {display:grid;min-width:0;gap:3px}
+.file-add label.replay-open {justify-content:center;padding:14px;min-height:48px}
+.file-add label.replay-open input {margin:0}
+.file-add>div>label {flex:1 1 120px}
+.file-add input:not([type=checkbox]),.file-add textarea {background:white}
+.file-confirm {position:sticky;bottom:0;margin-top:auto;padding-block:12px;background:var(--canvas);border-top:1px solid var(--line)}
+.goal-detail,.results {max-width:1280px}
+.goal-detail .run-title h1 {line-height:1.55;font-size:22px}
+.goal-detail .run-title {gap:16px}
+.goal-detail .run-overview {gap:8px 14px}
+.revision-head select {font-size:13px;font-weight:500}
+.revision-change {display:flex;align-items:baseline;gap:10px 22px;flex-wrap:wrap;font-size:13px}
+.revision-change>:nth-child(2) {color:var(--success)}
+.revision-change>:nth-child(3) {color:var(--red)}
+.outcome,.tech {display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding:16px 20px}
+.outcome>.row {font-size:13px}
+.outcome>pre {padding:12px 15px;border-radius:7px;background:#f7f7f4;max-height:220px;overflow:auto}
+.goal-detail .run-approval h2 {display:block}
+.plan-head,.goal-events .run-events>div:first-child {padding:13px 18px;border-bottom:1px solid var(--line)}
+.goal-inspector {display:grid;grid-template-columns:minmax(0,1.65fr) minmax(330px,1fr)}
+.goal-inspector>* {min-width:0}
+.goal-inspector>div:only-child {grid-column:1/-1}
+.goal-inspector .graph-viewport,.step-list,.goal-inspector .info,.lanes {max-height:clamp(380px,62vh,790px);overflow:auto}
+.step-evidence.info {border-left:1px solid var(--line);align-content:start;gap:12px;padding:18px 20px}
+.step-evidence.info .fields {grid-template-columns:50px minmax(0,1fr);padding-top:13px;border-top:1px solid var(--rule)}
+.step-evidence.info .copy {max-width:100%;font-size:12px}
+.step-evidence.info .source-row {align-items:baseline;font-size:13px}
+.step-evidence.info .source-row button {white-space:normal;text-align:left;overflow-wrap:anywhere}
+.policy-step {border-color:#a4b4a0!important;background:#f2f8ee!important}
+.policy-step[aria-pressed=true] {border-color:var(--sun)!important}
+.decision {gap:6px;font-size:13px}
+.step-list {display:flex;flex-direction:column}
+.step-list button {display:grid;grid-template-columns:30px minmax(0,1fr) auto;align-items:center;text-align:left;gap:9px;white-space:normal;padding:13px 17px;border-radius:0;border-bottom:1px solid var(--rule)}
+.step-list button:focus-visible {outline-offset:-3px}
+.step-list button[aria-pressed=true] {background:#fff7f0;box-shadow:inset 3px 0 var(--sun)}
+.step-list button span small {display:block;margin-top:4px}
+.goal-events .timeline {max-height:400px}
+.playback-cursor input {flex:1;accent-color:var(--accent)}
+.tech>.row,.tech p {margin-block:10px}
+.device {padding:18px;display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.device .measure {border:1px solid var(--rule);border-radius:7px}
+.device-nodes {display:grid;gap:10px;font-size:13px}
+.device-nodes>div {gap:10px 20px}
+.lanes {padding:16px 17px}
+.lanes .legend {font-size:12px;color:var(--muted);gap:12px}
+.lanes .legend span {gap:5px}
+.lanes i {display:block;height:10px;min-width:2px}
+.lanes .legend i {width:10px;border-radius:2px}
+.lanes .part-ready {background:#a0a799}
+.lanes .part-resources {background:#c67e2e}
+.lanes .part-dispatch {background:#7487a5}
+.lanes .part-run {background:#48694b}
+.lanes .part-model {background:#6b5951}
+.lanes .part-approval {background:#da4f25}
+.lanes .axis {margin:14px 0 10px 125px;color:var(--muted);font-size:12px}
+.lane-head {width:100%;padding:8px;background:var(--canvas);margin-block:8px}
+.lane-row {display:grid;grid-template-columns:116px minmax(0,1fr);align-items:start;width:100%;text-align:left;white-space:normal;font-size:13px;padding-block:10px}
+.lane-row:hover {background:#fffaf5}
+.lane-row small {display:block;margin-top:6px;overflow-wrap:anywhere}
+.lane-bars {display:block;position:relative;height:10px;background:#f2f2ee;overflow:hidden;border-radius:2px;margin-top:4px}
+.lane-bars i {position:absolute}
+.lanes>small {display:block;margin-top:16px}
+@media(max-width:940px){
+  .bar nav {gap:12px}
+  .management {justify-content:flex-start}
+  .goal-home .run-list>button {grid-template-columns:minmax(0,1fr) 75px 147px 96px;gap:8px}
+}
+@media(max-width:760px){
+  .goal-home {padding-top:25px}
+  .goal-home .run-list>button {grid-template-columns:minmax(0,1fr) auto}
+  .goal-home .run-list time {grid-column:1}
+  .goal-home .task-next {grid-column:2;align-self:end;font-size:12px}
+  .goal-entry,.device,.outcome,.tech {padding:14px}
+  .goal-entry textarea {font-size:15px}
+  .goal-actions .primary,.goal-actions .outline {font-size:13px;min-height:40px;padding:7px 10px}
+  .goal-actions .settings {gap:4px;font-size:12px}
+  .goal-actions .row {gap:6px}
+  .goal-entry .permission-line {gap:8px}
+  .goal-home .run-tools {margin-top:9px}
+  .run-tools .with-icon {max-width:none}
+  .goal-inspector {grid-template-columns:minmax(0,1fr)}
+  .plan-head,.goal-events .run-events>div:first-child {padding:12px}
+  .goal-detail .run-title h1 {font-size:18px}
+  .step-evidence.info {padding:0;border:none;max-height:none}
+  .step-list,.lanes {overflow:visible;max-height:none}
+  .step-list button {grid-template-columns:18px minmax(0,1fr) auto;gap:8px;padding:13px}
+  .step-list button[aria-pressed=true] {box-shadow:none;background:white}
+  .lane-row {grid-template-columns:85px minmax(0,1fr)}
+  .lanes .axis {margin-left:95px}
+  .goal-events select {max-width:138px}
+}
+@media(max-width:420px){
+  .bar nav {gap:8px}
+  .connection>span b {max-width:100px}
+  .goal-home h1 {font-size:22px}
+  .goal-actions .outline svg {display:none}
+  .goal-home .heading .outline {padding-inline:10px}
+  .goal-home .run-tools select {max-width:113px}
+  .management {gap:17px}
+}
+@media(max-width:365px){
+  .connection>span b {display:none}
+  .goal-actions .primary svg {display:none}
+  .goal-actions .primary,.goal-actions .outline {padding-inline:7px}
+}
+
+.legacy-head {padding-bottom:0}
+.step-evidence.info {grid-auto-rows:max-content}
+.archive-summary {padding:19px 22px;display:grid;grid-template-columns:minmax(0,1fr);gap:17px}
+.archive-metrics,.archive-lines {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.archive-metrics {border-block:1px solid var(--rule);padding:14px 0}
+.archive-metrics b {display:block;font-size:21px;line-height:1.6;font-variant-numeric:tabular-nums}
+.archive-lines {grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.archive-curve svg {display:block;width:100%;height:100px;color:#ce4913;margin:10px 0}
+.archive-curve:nth-child(2) svg {color:#465b6b}
+@media(max-width:760px){
+  .archive-metrics {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .archive-lines {grid-template-columns:minmax(0,1fr);gap:14px}
+  .archive-summary {padding:15px}
+  .archive-curve svg {height:75px}
+  .archive-metrics b {font-size:17px}
+  .results select {max-width:100%}
+}

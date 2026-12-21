@@ -1,0 +1,16 @@
+{
+  "goal": "修复 python_programs/detect_cycle.py 中的程序，使其符合函数说明并通过项目测试。保持公开接口，只能修改该文件，不得修改测试或按样例硬编码。提交补丁、运行测试并报告结果。",
+  "target": "python_programs/detect_cycle.py",
+  "run_id": "e1-5f8efb0f09214b7eadbbcf173bd9e28a",
+  "files": {
+    "B": [
+      "python_programs/detect_cycle.py"
+    ],
+    "C": [
+      "python_testcases/test_detect_cycle.py",
+      "python_testcases/load_testdata.py",
+      "python_testcases/node.py",
+      "conftest.py"
+    ]
+  }
+}

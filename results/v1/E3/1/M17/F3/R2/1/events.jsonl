@@ -1,0 +1,15 @@
+{"core":184414,"daemon":184423,"epoch":"83a043257cefeeff996e53cdc235095b","kind":"started","seq":1,"ts":1797734495.979938}
+{"digest":"803fb9c8424cc79b0eca08a65061093ea10fc9cc3b56ff9dd2c4a33f0d8c71c7","kind":"step","seq":2,"stage":"read_B","ts":1797734495.9800246}
+{"digest":"3bcf2afdb32ea342100e69fd054bb7052791450672fdfa8a269e36a5fa7d5b7a","kind":"step","seq":3,"stage":"read_C","ts":1797734495.9800255}
+{"digest":"7921def2d5005584c7406a91324b580f59a28cc913ced8a6ae2bc9d6aae433e5","kind":"step","selected":["699c89c8b57593b60fd4b13c3ec02ada490e7edc8d72f54c4728158a197ef87f"],"seq":4,"stage":"read_history","ts":1797734495.980042}
+{"digest":"623e22384682f3fec7e7df53e9eed5481ca371a54bd861b4d18d3c875b724374","kind":"step","seq":5,"stage":"stage_candidate","ts":1797734495.9800737}
+{"approval":"b2088e7e3dfba347eca86a2907e5af186bd45318cbb82a368a1b893e47db1ab2","kind":"approved","seq":6,"ts":1797734495.9805233}
+{"fault":"F3","kind":"injection","seq":7,"ts":1797734495.9805243}
+{"approval":"b2088e7e3dfba347eca86a2907e5af186bd45318cbb82a368a1b893e47db1ab2","kind":"publish_request","seq":8,"ts":1797734495.9805362}
+{"kind":"receipt_dropped","operation":"publish","seq":9,"ts":1797734495.981004}
+{"kind":"ledger_check","record":["COMMITTED","623e22384682f3fec7e7df53e9eed5481ca371a54bd861b4d18d3c875b724374",1],"seq":10,"ts":1797734495.981029}
+{"duration_s":3.000586761001614,"kind":"available","seq":11,"ts":1797734498.9813676}
+{"kind":"recovery_action","name":"verify_checkpoint","seq":12,"ts":1797734498.9813685}
+{"digest":"623e22384682f3fec7e7df53e9eed5481ca371a54bd861b4d18d3c875b724374","kind":"checkpoint_verified","seq":13,"ts":1797734498.9814787}
+{"kind":"lookup","seq":14,"status":"verified","ts":1797734498.9816375}
+{"digest":"623e22384682f3fec7e7df53e9eed5481ca371a54bd861b4d18d3c875b724374","kind":"verified","seq":15,"ts":1797734498.981722}

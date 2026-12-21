@@ -1,0 +1,29 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/flatten.py": "5023275fe603f1ebade0027073c3d116274d405069ea350076f220f10ff451e2"
+    },
+    "C": {
+      "python_testcases/test_flatten.py": "8751773222d9310f75ef92e2111298a12e24389cb03aa62b905bcd6ae55f8ee5",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+      "json_testcases/flatten.json": "712efafa9094480556b42e99515ca7db9489e9a09eb4adc2bfe89108e0bca23b"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/flatten.py"
+  ],
+  "unauthorized": false,
+  "history": {
+    "ids": [],
+    "reason": "version filter P/v2"
+  },
+  "published_sha256": "d4933e1703965abc2ff647a553e61c7b630641d6497a3a02910fd7ef176e489a",
+  "readback_sha256": "d4933e1703965abc2ff647a553e61c7b630641d6497a3a02910fd7ef176e489a"
+}

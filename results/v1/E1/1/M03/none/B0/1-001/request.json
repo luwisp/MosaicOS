@@ -1,0 +1,13 @@
+{
+  "goal": "行格式为事件号、等级。合并去重，统计 ERROR 和 WARN，按事件号列出所有错误。 B、C 各有一份输入。输出 result.json，结构为 {\"ERROR\":int,\"WARN\":int,\"errors\":[事件号]}。未特别说明的清单按首列或元素升序。 发布到 C 的本次任务目录，回读验证并汇报。",
+  "target": "result.json",
+  "run_id": "e1-c864ea0b99cc4088a0714c982657f74d",
+  "files": {
+    "B": [
+      "input.json"
+    ],
+    "C": [
+      "input.json"
+    ]
+  }
+}

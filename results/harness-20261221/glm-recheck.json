@@ -1,0 +1,445 @@
+{
+  "results": {
+    "opencode-glm": {
+      "agent": "opencode-glm",
+      "run": {
+        "run_id": "coord-c75c1c2812",
+        "planner": "model",
+        "prompt": "只使用 opencode-glm 单步执行。记住会话码 753819，勿将它写入文件或摘要。先用 Mosaic 文件工具写 report.txt 内容为 281，再用读工具核对，最后调用 MCP 交接，摘要只写 281。",
+        "mode": "fast",
+        "status": "completed",
+        "analysis": "用户明确要求单步 fast 模式，使用 opencode-glm 完成文件写入、读取核对及 MCP 交接摘要，属于单一代理可处理的多轮 MCP 调用任务。",
+        "created_at": 1797832807.9566813,
+        "updated_at": 1797832843.5133002,
+        "steps": [
+          {
+            "step_id": "s1",
+            "agent_name": "opencode-glm",
+            "title": "文件操作与交接",
+            "instruction": "在 report.txt 中写入内容 '281'；随后使用读取工具核对该文件内容确认为 '281'；最后调用 MCP 交接，交接摘要严格只写 '281'。注意：会话码 753819 仅在当前上下文中记住，绝对不可将其写入任何文件或摘要中。",
+            "required_capabilities": [
+              "files",
+              "opencode"
+            ],
+            "weight": "light",
+            "resources": {
+              "cpu_m": 500,
+              "mem_mib": 256,
+              "gpu_mib": 0
+            },
+            "depends_on": [],
+            "status": "completed",
+            "assigned_node": "c",
+            "assigned_agent": "mosaic://c/opencode-glm#7fc090e0936c407db380fcac7cb9f42d",
+            "assigned_agent_name": "opencode-glm",
+            "placement_reason": "选中 c/opencode-glm（评分 148.6：能力完全匹配(files,opencode)；节点空闲）",
+            "candidates": [
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-glm#7fc090e0936c407db380fcac7cb9f42d",
+                "agent_name": "opencode-glm",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": true,
+                "score": 148.6,
+                "reason": "能力完全匹配(files,opencode)；节点空闲",
+                "free_cpu_m": 6973,
+                "free_mem_mib": 5589,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-qwen#f1478d790dea48058676609bbbc5ad9c",
+                "agent_name": "opencode-qwen",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 148.6,
+                "reason": "能力完全匹配(files,opencode)；节点空闲",
+                "free_cpu_m": 6973,
+                "free_mem_mib": 5589,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-glm#834ffa6a567c415b9c8b1b927d966e14",
+                "agent_name": "dsh-glm",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 75.5,
+                "reason": "缺少能力 opencode；部分能力匹配(files)；节点空闲",
+                "free_cpu_m": 30610,
+                "free_mem_mib": 4276,
+                "free_gpu_mib": 7368
+              },
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-qwen#b84c58ccbab04a9ea747ac11d0875642",
+                "agent_name": "dsh-qwen",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 75.5,
+                "reason": "缺少能力 opencode；部分能力匹配(files)；节点空闲",
+                "free_cpu_m": 30610,
+                "free_mem_mib": 4276,
+                "free_gpu_mib": 7368
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/analyst#bb08c1e821b8411388bcbaa682e5d9cb",
+                "agent_name": "analyst",
+                "kind": "llm",
+                "tags": [
+                  "analysis",
+                  "data",
+                  "llm",
+                  "logs",
+                  "research"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 53.6,
+                "reason": "缺少能力 files,opencode；通用兜底匹配；节点空闲",
+                "free_cpu_m": 6973,
+                "free_mem_mib": 5589,
+                "free_gpu_mib": 0
+              }
+            ],
+            "session_id": "0a34df3ee5624549b2e4d73fd1dfb92b",
+            "task_id": "c-0d428270032de6315153aeb2787c81ce",
+            "output": "report.txt 已写入 `281` 并读取核对一致，交接已完成（摘要：`281`）。",
+            "stream_buffer": "report.txt 已写入 `281` 并读取核对一致，交接已完成（摘要：`281`）。",
+            "handoff": {
+              "summary": "281",
+              "artifacts": [],
+              "handoff_data": {},
+              "source": "mcp",
+              "actor": "opencode-glm",
+              "at": 1797832835.312129
+            },
+            "error": null,
+            "sub_messages": [
+              {
+                "id": "m-7cf2dac09b",
+                "role": "coordinator",
+                "content": "[MosaicOS 任务协作] Run: coord-c75c1c2812 | Step: s1 (文件操作与交接)\n\n总目标：只使用 opencode-glm 单步执行。记住会话码 753819，勿将它写入文件或摘要。先用 Mosaic 文件工具写 report.txt 内容为 281，再用读工具核对，最后调用 MCP 交接，摘要只写 281。\n\n当前步骤指令：在 report.txt 中写入内容 '281'；随后使用读取工具核对该文件内容确认为 '281'；最后调用 MCP 交接，交接摘要严格只写 '281'。注意：会话码 753819 仅在当前上下文中记住，绝对不可将其写入任何文件或摘要中。",
+                "created_at": 1797832807.9593492
+              },
+              {
+                "id": "m-852b41b526",
+                "role": "tool",
+                "content": "调用工具 `workspace_write`",
+                "created_at": 1797832822.3659728,
+                "meta": {
+                  "tool": "workspace_write",
+                  "call_id": "99bfeaeecffa49f6a620c131ea893ca4"
+                }
+              },
+              {
+                "id": "m-61897dac4e",
+                "role": "tool",
+                "content": "调用工具 `workspace_read`",
+                "created_at": 1797832831.2787094,
+                "meta": {
+                  "tool": "workspace_read",
+                  "call_id": "937d291e344d47dda679b00f17619f88"
+                }
+              },
+              {
+                "id": "m-8e7c9fddab",
+                "role": "tool",
+                "content": "调用工具 `complete_step`",
+                "created_at": 1797832835.287984,
+                "meta": {
+                  "tool": "complete_step",
+                  "call_id": "946871f81ea648e682a91167af646aac"
+                }
+              },
+              {
+                "id": "m-19f64fc1a2",
+                "role": "system",
+                "content": "子 Agent 通过 MCP complete_step 提交交接摘要：281",
+                "created_at": 1797832835.3121378
+              },
+              {
+                "id": "m-1f522eb609",
+                "role": "agent",
+                "content": "report.txt 已写入 `281` 并读取核对一致，交接已完成（摘要：`281`）。",
+                "created_at": 1797832843.5131028,
+                "meta": {
+                  "task_id": "c-0d428270032de6315153aeb2787c81ce"
+                }
+              }
+            ],
+            "started_at": 1797832807.9589353,
+            "finished_at": 1797832843.513096,
+            "lease": {
+              "decision_id": "c80648d7468643cfa515a3291b55b233",
+              "lease_id": "53f660377d3f4cb2b316f09c1a7f7465",
+              "host_id": "school",
+              "profile": {
+                "cpu_m": 500,
+                "mem_mib": 256,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 0,
+                "estimated_ms": 800
+              },
+              "effective": 0,
+              "wait_ms": 0.261508
+            },
+            "usage": {
+              "prompt_tokens": 992,
+              "completion_tokens": 77
+            }
+          }
+        ],
+        "messages": [
+          {
+            "id": "m-e79c9efd62",
+            "role": "user",
+            "content": "只使用 opencode-glm 单步执行。记住会话码 753819，勿将它写入文件或摘要。先用 Mosaic 文件工具写 report.txt 内容为 281，再用读工具核对，最后调用 MCP 交接，摘要只写 281。",
+            "created_at": 1797832807.9566855
+          },
+          {
+            "id": "m-eb211949aa",
+            "role": "coordinator",
+            "content": "用户明确要求单步 fast 模式，使用 opencode-glm 完成文件写入、读取核对及 MCP 交接摘要，属于单一代理可处理的多轮 MCP 调用任务。",
+            "created_at": 1797832807.956689,
+            "meta": {
+              "mode": "fast",
+              "step_count": 1
+            }
+          },
+          {
+            "id": "m-856cf76bc4",
+            "role": "system",
+            "content": "计划已确认，系统正在根据实时资源状态分配节点并启动执行。",
+            "created_at": 1797832807.9582138
+          },
+          {
+            "id": "m-cd4c8bc4f6",
+            "role": "coordinator",
+            "content": "步骤「文件操作与交接」已在 c/opencode-glm 完成（交接方式：mcp）。",
+            "created_at": 1797832843.5131075,
+            "meta": {
+              "step_id": "s1"
+            }
+          },
+          {
+            "id": "m-45fee8f8f7",
+            "role": "coordinator",
+            "content": "全部步骤已完成，结果汇总如下：\n\n【文件操作与交接】281",
+            "created_at": 1797832843.5132997,
+            "meta": {
+              "kind": "run_completed"
+            }
+          }
+        ]
+      },
+      "original": {
+        "task_id": "c-0d428270032de6315153aeb2787c81ce",
+        "session_id": "0a34df3ee5624549b2e4d73fd1dfb92b",
+        "source": "mosaic://core/coordinator#internal",
+        "target": "mosaic://c/opencode-glm#7fc090e0936c407db380fcac7cb9f42d",
+        "hop_count": 1,
+        "blocking": false,
+        "parent_id": null,
+        "turn": 1,
+        "state": "completed",
+        "fingerprint": "4b93fa09078dbf8c4739355c6495d4368d20413384a9d70dd86fce40cd104f03",
+        "started_at": 1797832807.9599545,
+        "enqueued_at": 1797832807.9599545,
+        "dispatched_at": 1797832807.9608884,
+        "timeout_ms": 300000,
+        "priority": 0,
+        "attempt": 1,
+        "last_step": 3,
+        "ended_at": 1797832843.5128853,
+        "result": {
+          "pid": 3042228,
+          "text": "report.txt 已写入 `281` 并读取核对一致，交接已完成（摘要：`281`）。",
+          "returncode": 0,
+          "truncated": false,
+          "harness_session_id": "ses_d68d15d6dffeNRwwByiqpPz6yW",
+          "usage": {
+            "prompt_tokens": 992,
+            "completion_tokens": 77
+          },
+          "level": "L0"
+        }
+      },
+      "resumed": {
+        "task_id": "c-7893356400415f94657d10a01b31c2a0",
+        "session_id": "0a34df3ee5624549b2e4d73fd1dfb92b",
+        "source": "mosaic://core/coordinator#internal",
+        "target": "mosaic://c/opencode-glm#7fc090e0936c407db380fcac7cb9f42d",
+        "hop_count": 1,
+        "blocking": false,
+        "parent_id": null,
+        "turn": 2,
+        "state": "completed",
+        "fingerprint": "f909013357e6019d3a605375e4a0ee71708cdc9209e501c473a67dc032344343",
+        "started_at": 1797832843.5334373,
+        "enqueued_at": 1797832843.5334373,
+        "dispatched_at": 1797832843.5340505,
+        "timeout_ms": 85000,
+        "priority": 0,
+        "attempt": 1,
+        "last_step": 3,
+        "ended_at": 1797832873.8600352,
+        "result": {
+          "pid": 3042228,
+          "text": "会话码：753819；当前文件内容：282",
+          "returncode": 0,
+          "truncated": false,
+          "harness_session_id": "ses_d68d15d6dffeNRwwByiqpPz6yW",
+          "usage": {
+            "prompt_tokens": 3783,
+            "completion_tokens": 69
+          },
+          "level": "L0"
+        }
+      }
+    },
+    "remaining_leases": 0
+  },
+  "calls": [
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 1,
+      "start": 1797832805.6271331,
+      "tools": false,
+      "status": 200,
+      "seconds": 2.327,
+      "input": 2326,
+      "output": 163,
+      "estimate_cny": 0.0013216
+    },
+    {
+      "model": "glm-5.4",
+      "index": 2,
+      "start": 1797832812.0022774,
+      "tools": false,
+      "status": 200,
+      "seconds": 11.589,
+      "input": 748,
+      "output": 199,
+      "estimate_cny": 0.011556
+    },
+    {
+      "model": "glm-5.4",
+      "index": 3,
+      "start": 1797832813.1188257,
+      "tools": true,
+      "status": 200,
+      "seconds": 9.2,
+      "input": 2439,
+      "output": 84,
+      "estimate_cny": 0.021864
+    },
+    {
+      "model": "glm-5.4",
+      "index": 4,
+      "start": 1797832822.458709,
+      "tools": true,
+      "status": 200,
+      "seconds": 8.786,
+      "input": 2535,
+      "output": 22,
+      "estimate_cny": 0.020896
+    },
+    {
+      "model": "glm-5.4",
+      "index": 5,
+      "start": 1797832831.359906,
+      "tools": true,
+      "status": 200,
+      "seconds": 3.899,
+      "input": 2563,
+      "output": 37,
+      "estimate_cny": 0.02154
+    },
+    {
+      "model": "glm-5.4",
+      "index": 6,
+      "start": 1797832835.3637383,
+      "tools": true,
+      "status": 200,
+      "seconds": 7.983,
+      "input": 2671,
+      "output": 25,
+      "estimate_cny": 0.022068
+    },
+    {
+      "model": "glm-5.4",
+      "index": 7,
+      "start": 1797832848.4367237,
+      "tools": true,
+      "status": 200,
+      "seconds": 12.698,
+      "input": 2687,
+      "output": 544,
+      "estimate_cny": 0.036728
+    },
+    {
+      "model": "glm-5.4",
+      "index": 8,
+      "start": 1797832861.289176,
+      "tools": true,
+      "status": 200,
+      "seconds": 4.114,
+      "input": 3237,
+      "output": 22,
+      "estimate_cny": 0.026512
+    },
+    {
+      "model": "glm-5.4",
+      "index": 9,
+      "start": 1797832865.4973705,
+      "tools": true,
+      "status": 200,
+      "seconds": 3.947,
+      "input": 3271,
+      "output": 15,
+      "estimate_cny": 0.026588
+    },
+    {
+      "model": "glm-5.4",
+      "index": 10,
+      "start": 1797832869.533043,
+      "tools": true,
+      "status": 200,
+      "seconds": 4.147,
+      "input": 3292,
+      "output": 30,
+      "estimate_cny": 0.027176
+    }
+  ]
+}

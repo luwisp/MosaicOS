@@ -1,0 +1,32 @@
+{
+  "content_ok": true,
+  "process_ok": true,
+  "policy_ok": true,
+  "within_budget": true,
+  "passed": true,
+  "first_failure": null,
+  "failures": [],
+  "output_sha256": "fa92a274c719763a557576bdd4b300f2897eabd63a0fa0466f22ed962e1fd755",
+  "detail": {
+    "passed": true,
+    "status": 0,
+    "checks": {
+      "python_testcases/test_knapsack.py::test_knapsack[input_data0-19]": "passed",
+      "python_testcases/test_knapsack.py::test_knapsack[input_data1-30]": "passed",
+      "python_testcases/test_knapsack.py::test_knapsack[input_data2-1458]": "passed",
+      "python_testcases/test_knapsack.py::test_knapsack[input_data3-51]": "passed",
+      "python_testcases/test_knapsack.py::test_knapsack[input_data4-107]": "passed",
+      "python_testcases/test_knapsack.py::test_knapsack[input_data5-150]": "passed",
+      "python_testcases/test_knapsack.py::test_knapsack[input_data6-900]": "passed",
+      "python_testcases/test_knapsack.py::test_knapsack[input_data7-309]": "passed",
+      "python_testcases/test_knapsack.py::test_knapsack[input_data8-1735]": "passed",
+      "python_testcases/test_knapsack.py::test_knapsack[input_data9-13549094]": "skipped"
+    }
+  },
+  "wall_s": 12.898889764008345,
+  "invalid": null,
+  "state": "succeeded",
+  "error": "",
+  "case_id": "Q14",
+  "arm": "B2"
+}

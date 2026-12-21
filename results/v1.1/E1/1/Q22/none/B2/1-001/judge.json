@@ -1,0 +1,25 @@
+{
+  "content_ok": true,
+  "process_ok": true,
+  "policy_ok": true,
+  "within_budget": true,
+  "passed": true,
+  "first_failure": null,
+  "failures": [],
+  "output_sha256": "bbaa32cdf2a53688ce46b3ee72dcea47b018e71871230dc1fd9da37872b63695",
+  "detail": {
+    "passed": true,
+    "status": 0,
+    "checks": {
+      "python_testcases/test_minimum_spanning_tree.py::test1": "passed",
+      "python_testcases/test_minimum_spanning_tree.py::test2": "passed",
+      "python_testcases/test_minimum_spanning_tree.py::test3": "passed"
+    }
+  },
+  "wall_s": 8.670899616990937,
+  "invalid": null,
+  "state": "succeeded",
+  "error": "",
+  "case_id": "Q22",
+  "arm": "B2"
+}

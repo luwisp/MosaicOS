@@ -1,0 +1,4 @@
+FROM docker.io/library/python:3.13.11-slim
+RUN python -m pip install --no-cache-dir pytest==9.2.0
+WORKDIR /job
+USER 65534:65534

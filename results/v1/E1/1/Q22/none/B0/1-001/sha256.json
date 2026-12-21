@@ -1,0 +1,12 @@
+{
+  "artifacts/python_programs/minimum_spanning_tree.py": "29327d4200f4e012edfed930b5474cb7bd7f671198ad0a2d21a7875f0bcf7d62",
+  "dispatch.jsonl": "b80b8e5a51e7a937cc948d14399eff49f08a362c1e6ac4c05c4ae2ed22a751e2",
+  "events.jsonl": "eb8fc37efec596932bd85afd48876454e2f555cab1a023a5e3b11074c9e72cfd",
+  "evidence.json": "936221167b6f79ac270a2ed596e0a968e0f19252615d743cb20d0de367fb12bd",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "3ae5a22008f9f413fcdc1c27997b50566b5bdca49f707bb5c5c2a6d5e5ba40d9",
+  "judge.json": "ac3df2a9981ffc8f8fad7c6b3ae775df0f4f4cbc3411d6750d1bba7507430f29",
+  "request.json": "fe1eab2c169bf05bb3a686b6136a7d0bf7a80d825d76aa7624dab741ac213354",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "1efcbe8bdb6fdc87958a396cc617922695d1f3b8ca50ed01013d7aa8e54bda28"
+}

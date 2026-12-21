@@ -1,0 +1,5 @@
+[
+  {"name":"alice", "kind":"mock", "tags":["controller"]},
+  {"name":"coder", "kind":"codex", "tags":["code"], "env_allowlist":["CODEX_HOME","CODEX_API_KEY"]},
+  {"name":"review", "kind":"dsh", "tags":["review"], "env_allowlist":["DEEPSEEK_API_KEY","MOSAIC_DSH_MODE"]}
+]

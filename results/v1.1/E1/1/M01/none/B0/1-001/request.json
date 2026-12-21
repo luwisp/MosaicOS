@@ -1,0 +1,13 @@
+{
+  "goal": "合并两份订单，列为单号、区、分、修订号。每单保留最高修订号，按区汇总金额，另报唯一订单数。 B、C 各有一份输入。输出 result.json，结构为 {\"count\":int,\"totals\":{区:int}}。未特别说明的清单按首列或元素升序。 发布到 C 的本次任务目录，回读验证并汇报。",
+  "target": "result.json",
+  "run_id": "e1-e0914506bfb04c85bff3261129a974ff",
+  "files": {
+    "B": [
+      "input.json"
+    ],
+    "C": [
+      "input.json"
+    ]
+  }
+}

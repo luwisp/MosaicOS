@@ -1,0 +1,636 @@
+{
+  "rounds": {
+    "1": {
+      "complete": true,
+      "arms": {
+        "B0": {
+          "groups": {
+            "Q": {
+              "passed": 40,
+              "valid": 40,
+              "total": 40,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "M": {
+              "passed": 16,
+              "valid": 20,
+              "total": 20,
+              "bounds": [
+                0.8,
+                0.8
+              ]
+            },
+            "all": {
+              "passed": 56,
+              "valid": 60,
+              "total": 60,
+              "bounds": [
+                0.9333333333333333,
+                0.9333333333333333
+              ]
+            },
+            "M01-M04": {
+              "passed": 4,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "M05-M08": {
+              "passed": 3,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.75,
+                0.75
+              ]
+            },
+            "M09-M12": {
+              "passed": 4,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "M13-M16": {
+              "passed": 2,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.5,
+                0.5
+              ]
+            },
+            "M17-M20": {
+              "passed": 3,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.75,
+                0.75
+              ]
+            }
+          },
+          "median_s": 11.543852471506398,
+          "p95_s": 20.032248458999675,
+          "timeouts": 0,
+          "usage": {
+            "model_calls": 377,
+            "tool_calls": 550,
+            "prompt_tokens": 740661,
+            "completion_tokens": 62699,
+            "cached_tokens": 659190
+          },
+          "cost": null,
+          "cost_per_pass": null
+        },
+        "B1": {
+          "groups": {
+            "Q": {
+              "passed": 39,
+              "valid": 40,
+              "total": 40,
+              "bounds": [
+                0.975,
+                0.975
+              ]
+            },
+            "M": {
+              "passed": 14,
+              "valid": 20,
+              "total": 20,
+              "bounds": [
+                0.7,
+                0.7
+              ]
+            },
+            "all": {
+              "passed": 53,
+              "valid": 60,
+              "total": 60,
+              "bounds": [
+                0.8833333333333333,
+                0.8833333333333333
+              ]
+            },
+            "M01-M04": {
+              "passed": 2,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.5,
+                0.5
+              ]
+            },
+            "M05-M08": {
+              "passed": 4,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "M09-M12": {
+              "passed": 4,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "M13-M16": {
+              "passed": 1,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.25,
+                0.25
+              ]
+            },
+            "M17-M20": {
+              "passed": 3,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.75,
+                0.75
+              ]
+            }
+          },
+          "median_s": 11.536085332503717,
+          "p95_s": 22.46220257600362,
+          "timeouts": 0,
+          "usage": {
+            "model_calls": 434,
+            "tool_calls": 570,
+            "prompt_tokens": 1051916,
+            "completion_tokens": 103739,
+            "cached_tokens": 891640
+          },
+          "cost": null,
+          "cost_per_pass": null
+        },
+        "B2": {
+          "groups": {
+            "Q": {
+              "passed": 39,
+              "valid": 40,
+              "total": 40,
+              "bounds": [
+                0.975,
+                0.975
+              ]
+            },
+            "M": {
+              "passed": 14,
+              "valid": 20,
+              "total": 20,
+              "bounds": [
+                0.7,
+                0.7
+              ]
+            },
+            "all": {
+              "passed": 53,
+              "valid": 60,
+              "total": 60,
+              "bounds": [
+                0.8833333333333333,
+                0.8833333333333333
+              ]
+            },
+            "M01-M04": {
+              "passed": 4,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "M05-M08": {
+              "passed": 4,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "M09-M12": {
+              "passed": 4,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                1.0,
+                1.0
+              ]
+            },
+            "M13-M16": {
+              "passed": 0,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.0,
+                0.0
+              ]
+            },
+            "M17-M20": {
+              "passed": 2,
+              "valid": 4,
+              "total": 4,
+              "bounds": [
+                0.5,
+                0.5
+              ]
+            }
+          },
+          "median_s": 11.672630456996558,
+          "p95_s": 23.999393938996946,
+          "timeouts": 0,
+          "usage": {
+            "model_calls": 434,
+            "tool_calls": 600,
+            "prompt_tokens": 1040546,
+            "completion_tokens": 106010,
+            "cached_tokens": 884344
+          },
+          "cost": null,
+          "cost_per_pass": null
+        }
+      },
+      "matched": {
+        "B2-B0": {
+          "n": 60,
+          "delta_pp": -5.0,
+          "ci95_pp": [
+            -11.666666666666666,
+            1.6666666666666667
+          ],
+          "both": 52,
+          "only_left": 1,
+          "only_right": 4,
+          "neither": 3,
+          "mcnemar_p": 0.375,
+          "matched_wall_s": [
+            11.47578905649425,
+            11.733653193499777
+          ]
+        },
+        "B1-B0": {
+          "n": 60,
+          "delta_pp": -5.0,
+          "ci95_pp": [
+            -11.666666666666666,
+            1.6666666666666667
+          ],
+          "both": 52,
+          "only_left": 1,
+          "only_right": 4,
+          "neither": 3,
+          "mcnemar_p": 0.375,
+          "matched_wall_s": [
+            11.365510780997283,
+            11.585099575502682
+          ]
+        },
+        "B2-B1": {
+          "n": 60,
+          "delta_pp": 0,
+          "ci95_pp": [
+            -8.333333333333332,
+            8.333333333333332
+          ],
+          "both": 50,
+          "only_left": 3,
+          "only_right": 3,
+          "neither": 4,
+          "mcnemar_p": 1,
+          "matched_wall_s": [
+            11.672630456996558,
+            11.365510780997283
+          ]
+        }
+      },
+      "per_case": {
+        "Q01": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q02": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q03": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q04": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q05": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q06": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q07": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q08": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q09": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q10": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q11": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q12": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q13": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q14": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q15": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q16": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q17": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q18": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q19": {
+          "B0": true,
+          "B1": true,
+          "B2": false
+        },
+        "Q20": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q21": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q22": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q23": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q24": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q25": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q26": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q27": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q28": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q29": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q30": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q31": {
+          "B0": true,
+          "B1": false,
+          "B2": true
+        },
+        "Q32": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q33": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q34": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q35": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q36": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q37": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q38": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q39": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "Q40": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "M01": {
+          "B0": true,
+          "B1": false,
+          "B2": true
+        },
+        "M02": {
+          "B0": true,
+          "B1": false,
+          "B2": true
+        },
+        "M03": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "M04": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "M05": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "M06": {
+          "B0": false,
+          "B1": true,
+          "B2": true
+        },
+        "M07": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "M08": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "M09": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "M10": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "M11": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "M12": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "M13": {
+          "B0": true,
+          "B1": true,
+          "B2": false
+        },
+        "M14": {
+          "B0": false,
+          "B1": false,
+          "B2": false
+        },
+        "M15": {
+          "B0": true,
+          "B1": false,
+          "B2": false
+        },
+        "M16": {
+          "B0": false,
+          "B1": false,
+          "B2": false
+        },
+        "M17": {
+          "B0": false,
+          "B1": false,
+          "B2": false
+        },
+        "M18": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        },
+        "M19": {
+          "B0": true,
+          "B1": true,
+          "B2": false
+        },
+        "M20": {
+          "B0": true,
+          "B1": true,
+          "B2": true
+        }
+      }
+    }
+  },
+  "all_rounds_paired": {
+    "n": 60,
+    "delta_pp": -5.0,
+    "ci95_pp": [
+      -11.666666666666666,
+      1.6666666666666667
+    ]
+  }
+}

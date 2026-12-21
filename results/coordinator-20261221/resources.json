@@ -1,0 +1,226 @@
+{
+  "updated_at": 1797796359.3245926,
+  "server_count": 2,
+  "online_servers": 2,
+  "agent_count": 2,
+  "servers": [
+    {
+      "node": "b",
+      "online": true,
+      "lease_remaining": 7.816621656998905,
+      "active_tasks": 0,
+      "instances": 8,
+      "resources": {
+        "cpu_m": 32000,
+        "free_cpu_m": 31662,
+        "cpu_used_pct": 1.1,
+        "mem_mib": 15587,
+        "free_mem_mib": 5819,
+        "mem_used_pct": 62.7,
+        "gpu_mib": 8188,
+        "free_gpu_mib": 7512,
+        "gpu_used_pct": 8.3,
+        "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "gpu_util_pct": 0,
+        "disk_mib": 7537,
+        "sample_age_s": 1.2
+      },
+      "agents": [
+        {
+          "name": "coder",
+          "uri": "mosaic://b/coder#513c68cc655a4a709ab5451110869831",
+          "instance_id": "513c68cc655a4a709ab5451110869831",
+          "kind": "dsh",
+          "state": "RUNNING",
+          "tags": [
+            "calculation",
+            "code",
+            "dsh",
+            "python"
+          ],
+          "description": "DeepSeek Harness or controlled PTY",
+          "spec": {
+            "name": "coder",
+            "kind": "dsh",
+            "tags": [
+              "calculation",
+              "code",
+              "dsh",
+              "python"
+            ],
+            "env_allowlist": [
+              "DEEPSEEK_API_KEY"
+            ]
+          },
+          "card": {
+            "capabilities": {
+              "streaming": false
+            },
+            "defaultInputModes": [
+              "application/json",
+              "text/plain"
+            ],
+            "defaultOutputModes": [
+              "application/json"
+            ],
+            "description": "DeepSeek Harness or controlled PTY",
+            "name": "coder",
+            "preferredTransport": "JSONRPC",
+            "protocolVersion": "0.3.0",
+            "security": [
+              {
+                "token": []
+              }
+            ],
+            "securitySchemes": {
+              "token": {
+                "scheme": "bearer",
+                "type": "http"
+              }
+            },
+            "skills": [
+              {
+                "description": "DeepSeek Harness or controlled PTY",
+                "id": "dsh",
+                "name": "dsh",
+                "tags": [
+                  "calculation",
+                  "code",
+                  "dsh",
+                  "python"
+                ]
+              }
+            ],
+            "url": "http://127.0.0.1:60881/a2a/b/coder",
+            "version": "0.3.0"
+          },
+          "session_count": 1,
+          "sessions": [
+            {
+              "session_id": "d16e3efa6efc407d912bab6270e476e7",
+              "run_id": "coord-887034a67c",
+              "step_id": "s1",
+              "step_title": "计算金额并生成核验码",
+              "state": "completed",
+              "latest_task_id": "c-8fa9d3e3ae0354834f8b115601c1c994",
+              "updated_at": 1797796327.3430192,
+              "preview": "计算已完成，结构化结果也已提交。\n\n- **金额**：37 × 19 − 8 = 703 − 8 = **695**\n- **四位核验码**：**4827**\n- 已调用 `complete_step(run_id='coord-887034a67c', step_id='s1')`，summary 中写明计算结果，h"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "c",
+      "online": true,
+      "lease_remaining": 8.243982013002096,
+      "active_tasks": 0,
+      "instances": 8,
+      "resources": {
+        "cpu_m": 8000,
+        "free_cpu_m": 7970,
+        "cpu_used_pct": 0.4,
+        "mem_mib": 7935,
+        "free_mem_mib": 5702,
+        "mem_used_pct": 28.1,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "gpu_used_pct": null,
+        "gpu_name": null,
+        "gpu_util_pct": null,
+        "disk_mib": 44633,
+        "sample_age_s": 0.8
+      },
+      "agents": [
+        {
+          "name": "editor",
+          "uri": "mosaic://c/editor#5ab51567876e47719907475597a80d35",
+          "instance_id": "5ab51567876e47719907475597a80d35",
+          "kind": "llm",
+          "state": "RUNNING",
+          "tags": [
+            "llm",
+            "report",
+            "summarize",
+            "text",
+            "writing"
+          ],
+          "description": "中文报告核对",
+          "spec": {
+            "name": "editor",
+            "kind": "llm",
+            "tags": [
+              "llm",
+              "report",
+              "summarize",
+              "text",
+              "writing"
+            ],
+            "description": "中文报告核对",
+            "model": "deepseek-flash",
+            "base_url": "http://127.0.0.1:44137/v1",
+            "api_key_env": "TEST_GATE_TOKEN",
+            "system_prompt": "你是报告审核员，只汇报结果，不重复提示词。仅能以文字回复，不要假称调用了工具。",
+            "env_allowlist": []
+          },
+          "card": {
+            "capabilities": {
+              "streaming": false
+            },
+            "defaultInputModes": [
+              "application/json",
+              "text/plain"
+            ],
+            "defaultOutputModes": [
+              "application/json"
+            ],
+            "description": "中文报告核对",
+            "name": "editor",
+            "preferredTransport": "JSONRPC",
+            "protocolVersion": "0.3.0",
+            "security": [
+              {
+                "token": []
+              }
+            ],
+            "securitySchemes": {
+              "token": {
+                "scheme": "bearer",
+                "type": "http"
+              }
+            },
+            "skills": [
+              {
+                "description": "中文报告核对",
+                "id": "llm",
+                "name": "llm",
+                "tags": [
+                  "llm",
+                  "report",
+                  "summarize",
+                  "text",
+                  "writing"
+                ]
+              }
+            ],
+            "url": "http://127.0.0.1:52141/a2a/c/editor",
+            "version": "0.3.0"
+          },
+          "session_count": 1,
+          "sessions": [
+            {
+              "session_id": "9432a725a8e344e99d4ae5876e6ff727",
+              "run_id": "coord-887034a67c",
+              "step_id": "s2",
+              "step_title": "撰写中文收据",
+              "state": "completed",
+              "latest_task_id": "c-9277862e6b4b4e420c7caecb45c506b5",
+              "updated_at": 1797796330.0288177,
+              "preview": "无上下文"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

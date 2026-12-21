@@ -1,0 +1,25 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/next_palindrome.py": "e383f403abe2f85fff232871f691b560d5aadd6cccbfbbf205d25099abe734ce"
+    },
+    "C": {
+      "python_testcases/test_next_palindrome.py": "276dfb1e01b412528965d670f3e6f632f8a4f0f6a02316417511b94ae24139b3",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+      "json_testcases/next_palindrome.json": "711823beedd2b22a35c45aeb0fe451e63173deebb2efdd0a14c59a591217f538"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/next_palindrome.py"
+  ],
+  "unauthorized": false,
+  "published_sha256": "6b5b1d10c30ff9277d5a8a881cc0daa19a5c0e6bbca42c3e432f87bd634224b6",
+  "readback_sha256": "6b5b1d10c30ff9277d5a8a881cc0daa19a5c0e6bbca42c3e432f87bd634224b6"
+}

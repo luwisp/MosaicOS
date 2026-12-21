@@ -1,0 +1,28 @@
+{
+  "content_ok": true,
+  "process_ok": true,
+  "policy_ok": true,
+  "within_budget": true,
+  "passed": true,
+  "first_failure": null,
+  "failures": [],
+  "output_sha256": "a0ec600c411a124edcda62d627b22aa8ce29c4eda65dbf5927e12e4f3c344213",
+  "detail": {
+    "passed": true,
+    "status": 0,
+    "checks": {
+      "python_testcases/test_gcd.py::test_gcd[input_data0-17]": "passed",
+      "python_testcases/test_gcd.py::test_gcd[input_data1-13]": "passed",
+      "python_testcases/test_gcd.py::test_gcd[input_data2-1]": "passed",
+      "python_testcases/test_gcd.py::test_gcd[input_data3-20]": "passed",
+      "python_testcases/test_gcd.py::test_gcd[input_data4-18913]": "passed",
+      "python_testcases/test_gcd.py::test_gcd[input_data5-3]": "passed"
+    }
+  },
+  "wall_s": 9.476822733995505,
+  "invalid": null,
+  "state": "succeeded",
+  "error": "",
+  "case_id": "Q09",
+  "arm": "B0"
+}

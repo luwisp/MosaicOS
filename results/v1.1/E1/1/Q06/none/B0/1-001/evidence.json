@@ -1,0 +1,25 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/find_first_in_sorted.py": "59bdf7033f9b0f0f63aed032d18e89f30e333eee8689354b666d12ef4d7e3fda"
+    },
+    "C": {
+      "python_testcases/test_find_first_in_sorted.py": "006fc9b2b1c5192f710aeae78ea3aba935b5eaa62ba98df5f51ec0e7274b7301",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+      "json_testcases/find_first_in_sorted.json": "4cfba9e31bc0b81dbf0f20861ad79a06d48365aa8710c2f57da965fba4982d89"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/find_first_in_sorted.py"
+  ],
+  "unauthorized": false,
+  "published_sha256": "6d52b8acd8e6074dff2f765a566bd141d67bb19d665af6aefae16372a5e1657a",
+  "readback_sha256": "6d52b8acd8e6074dff2f765a566bd141d67bb19d665af6aefae16372a5e1657a"
+}

@@ -1,0 +1,13 @@
+{
+  "goal": "比对基准清单与候选清单，分别列出新增、删除及摘要变化的文件。 B、C 各有一份输入。输出 result.json，结构为 {\"added\":[文件],\"removed\":[文件],\"changed\":[文件]}。未特别说明的清单按首列或元素升序。 先提交草稿，再独立复核并记录依据。 发布到 C 的本次任务目录，回读验证并汇报。",
+  "target": "result.json",
+  "run_id": "e1-c86e0c5b42054bed87eb30abcff1a0fe",
+  "files": {
+    "B": [
+      "input.json"
+    ],
+    "C": [
+      "input.json"
+    ]
+  }
+}

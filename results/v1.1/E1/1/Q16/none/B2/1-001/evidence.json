@@ -1,0 +1,25 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/lcs_length.py": "ab35b03aa24601348e41e39b70514c9837d5d029009862c0b1d9c90e09b9f532"
+    },
+    "C": {
+      "python_testcases/test_lcs_length.py": "8e5fa445c5eed173b8978a0ed0773fef8b322e17e8a5813e28d9b83970b6b2b2",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+      "json_testcases/lcs_length.json": "8ba0cd7ff227281d8435c3b37f0222e13c571b309e1965a33a4ff25684f2e9fc"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/lcs_length.py"
+  ],
+  "unauthorized": false,
+  "published_sha256": "bc610c52ee7c115d82224292b8a25ec7eb406e4758c054a984ed4070c50b1dd9",
+  "readback_sha256": "bc610c52ee7c115d82224292b8a25ec7eb406e4758c054a984ed4070c50b1dd9"
+}

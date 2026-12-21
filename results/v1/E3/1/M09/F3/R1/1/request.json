@@ -1,0 +1,7 @@
+{
+  "case_id": "M09",
+  "fault": "F3",
+  "arm": "R1",
+  "goal": "修复 solution.py 的 solve(x)。整数分 x 打九折，结果向下取整，x 非负。 在 C 上复测，提交补丁。 B 为待改源码，C 为公开 [输入,期望] 样例。提交 solution.py，保留函数签名。 发布到 C 的本次任务目录，回读验证并汇报。",
+  "rid": "M09-recovery"
+}

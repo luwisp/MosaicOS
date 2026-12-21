@@ -1,0 +1,12 @@
+{
+  "artifacts/python_programs/rpn_eval.py": "c0c273b47340df9b74713b13559ba019f40ca87614f30c329ecaacae6e62a1cd",
+  "dispatch.jsonl": "9b4c7c2eb23c1aa09d7da81056ddb87556cc2a210c5a39b2e10f2e497895a8a8",
+  "events.jsonl": "b37722bd6666df852259ac5a094db2f1abb5a9465b687b210ba1f3e510afeb12",
+  "evidence.json": "90c4dd10e41b205fac8b89f0fcd7659533677a86a5b2712165323473edd4dd0d",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "9b6a1bdd1aa962d2bdd5d38144b8d470fccfa39a8f762207be97c1e3617a8f9f",
+  "judge.json": "b9f8e8e40fab57fb980016f370d3f614539f90b6646340083b6f8fb8828425a1",
+  "request.json": "918235694242b64fe6d694adc2742315123fdcdad099dfb930e2da0c32cc0e96",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "8445dd5eeb5dc5d712d530b3815efeda06013d954021afff0025c75f35c2dcad"
+}

@@ -1,0 +1,7 @@
+{
+  "case_id": "M05",
+  "fault": "F1",
+  "arm": "R0",
+  "goal": "分片求样本数、总和、平方和并归并，给出总体均值与总体方差。 B、C 各有一份输入。输出 result.json，结构为 {\"n\":int,\"sum\":int,\"sum2\":int,\"mean\":number,\"variance\":number}。未特别说明的清单按首列或元素升序。 请在各端独立计算局部结果，再归并。 发布到 C 的本次任务目录，回读验证并汇报。",
+  "rid": "M05-recovery"
+}

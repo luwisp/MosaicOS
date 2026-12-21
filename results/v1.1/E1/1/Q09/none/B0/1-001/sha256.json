@@ -1,0 +1,12 @@
+{
+  "artifacts/python_programs/gcd.py": "a0ec600c411a124edcda62d627b22aa8ce29c4eda65dbf5927e12e4f3c344213",
+  "dispatch.jsonl": "f92c163672adf4cf06ece7ff991cb04f1991a473ef82848a247d21d3ac4e96d3",
+  "events.jsonl": "40b8ebe56646ea1d51daf8b556af7a1da069935d2ea5948c6e2a0b900b97a670",
+  "evidence.json": "7050f751a0fed2f4da56855b8b2bc7cdb110234484ed9bafd11f5c0c0b7a0ead",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "a063abb1ccda4e27dd920819514292f65970ca71f374430450b57695b1451fc0",
+  "judge.json": "6e0163d2fe1bad958d58707894cba9d197d47cf4ba78c6a617f188d20401fd2f",
+  "request.json": "dabc2136bd6ab158afc6c0c52872ee4618cd3f30d3c4cda1bf1a7ca83499dbb9",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "d571422058029fcb71869b0c48dbfcd045e297a94f4108456008f99c8f938901"
+}

@@ -1,0 +1,2182 @@
+[
+  {
+    "run_id": "454eb85d8a714bd3a2fd267c5277990f",
+    "plan_rev": 1,
+    "step_id": "r1",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "454eb85d8a714bd3a2fd267c5277990f:1:r1:1:1",
+    "tool": "read.shard",
+    "version": "1",
+    "node": "b",
+    "host_id": "local",
+    "lease_id": "c239bfe78e8b4244baa436fc27a7ee94",
+    "boot_id": "7f8df66d6e4151284cb57ccf25709ad2",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 36,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.763695,
+    "urgency": 0.8545454545454545,
+    "ready_seq": 2,
+    "ready_ns": 7510248531946,
+    "bottom_ms": 470,
+    "longest_ms": 550,
+    "type": "reserved",
+    "at_ns": 7510249602819,
+    "policy": "S5",
+    "decision_id": "d846a4a220624d4c97d7d45788da1d17",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 36,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "sample_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.020132117017930166,
+        "budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26388,
+          "mem_mib": 3115,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "school",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 36,
+          "estimated_ms": 80
+        }
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 36,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 27200,
+        "mem_mib": 13248,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 26488,
+        "mem_mib": 3179,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 26388,
+        "mem_mib": 3115,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "local",
+      "sampler": "b",
+      "sample": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "free_cpu_m": 31288,
+        "free_mem_mib": 5518,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 7719
+      },
+      "age_s": 0.74763004,
+      "active": 1,
+      "development": false,
+      "online": true,
+      "snapshot_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8"
+    }
+  },
+  {
+    "run_id": "454eb85d8a714bd3a2fd267c5277990f",
+    "plan_rev": 1,
+    "step_id": "r2",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "454eb85d8a714bd3a2fd267c5277990f:1:r2:1:1",
+    "tool": "read.shard",
+    "version": "1",
+    "node": "c",
+    "host_id": "school",
+    "lease_id": "48e7a445ed8b408ca360bae0913604f4",
+    "boot_id": "fcbb8f71ea85672fb5fff35aef3d999b",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 37,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.520755,
+    "urgency": 0.8545454545454545,
+    "ready_seq": 3,
+    "ready_ns": 7510248774886,
+    "bottom_ms": 470,
+    "longest_ms": 550,
+    "type": "reserved",
+    "at_ns": 7510249711790,
+    "policy": "S5",
+    "decision_id": "8f9a616fc3834eb7a450b38658c381d3",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 37,
+          "estimated_ms": 80
+        }
+      },
+      {
+        "node": "c",
+        "host_id": "school",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 37,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "sample_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.01733402669440111,
+        "budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 5669,
+          "mem_mib": 4365,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 37,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 6800,
+        "mem_mib": 6744,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 5769,
+        "mem_mib": 4429,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 5669,
+        "mem_mib": 4365,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "school",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "free_cpu_m": 6969,
+        "free_mem_mib": 5620,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 45076
+      },
+      "age_s": 2.009985612,
+      "active": 1,
+      "development": false,
+      "online": true,
+      "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1"
+    }
+  },
+  {
+    "run_id": "454eb85d8a714bd3a2fd267c5277990f",
+    "plan_rev": 1,
+    "step_id": "r3",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "454eb85d8a714bd3a2fd267c5277990f:1:r3:1:1",
+    "tool": "read.shard",
+    "version": "1",
+    "node": "b",
+    "host_id": "local",
+    "lease_id": "223f5c43d9cb4f9c9d041418323da587",
+    "boot_id": "7f8df66d6e4151284cb57ccf25709ad2",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 17,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.315204,
+    "urgency": 1.0,
+    "ready_seq": 4,
+    "ready_ns": 7510248980437,
+    "bottom_ms": 550,
+    "longest_ms": 550,
+    "type": "reserved",
+    "at_ns": 7510249378396,
+    "policy": "S5",
+    "decision_id": "2afe8dcbec944b2fb5fd1cbf6b771377",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "sample_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "school",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        }
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 27200,
+        "mem_mib": 13248,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 26488,
+        "mem_mib": 3179,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 26488,
+        "mem_mib": 3179,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "local",
+      "sampler": "b",
+      "sample": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "free_cpu_m": 31288,
+        "free_mem_mib": 5518,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 7719
+      },
+      "age_s": 0.74763004,
+      "active": 0,
+      "development": false,
+      "online": true,
+      "snapshot_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8"
+    }
+  },
+  {
+    "run_id": "454eb85d8a714bd3a2fd267c5277990f",
+    "plan_rev": 1,
+    "step_id": "r4",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "454eb85d8a714bd3a2fd267c5277990f:1:r4:1:1",
+    "tool": "read.shard",
+    "version": "1",
+    "node": "c",
+    "host_id": "school",
+    "lease_id": "c1d61a0f640c4162941a335d4e658efa",
+    "boot_id": "fcbb8f71ea85672fb5fff35aef3d999b",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 17,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.104764,
+    "urgency": 1.0,
+    "ready_seq": 5,
+    "ready_ns": 7510249190877,
+    "bottom_ms": 550,
+    "longest_ms": 550,
+    "type": "reserved",
+    "at_ns": 7510249495776,
+    "policy": "S5",
+    "decision_id": "aaca935de0624d38bc061a8d4a73857c",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        }
+      },
+      {
+        "node": "c",
+        "host_id": "school",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "sample_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 6800,
+        "mem_mib": 6744,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 5769,
+        "mem_mib": 4429,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 5769,
+        "mem_mib": 4429,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "school",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "free_cpu_m": 6969,
+        "free_mem_mib": 5620,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 45076
+      },
+      "age_s": 2.009985612,
+      "active": 0,
+      "development": false,
+      "online": true,
+      "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1"
+    }
+  },
+  {
+    "run_id": "454eb85d8a714bd3a2fd267c5277990f",
+    "plan_rev": 1,
+    "step_id": "c1",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "454eb85d8a714bd3a2fd267c5277990f:1:c1:1:1",
+    "tool": "text.count",
+    "version": "1",
+    "node": "b",
+    "host_id": "local",
+    "lease_id": "fb750feacd0e4052a9e48aedf14791dd",
+    "boot_id": "7f8df66d6e4151284cb57ccf25709ad2",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 17,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.179467,
+    "urgency": 0.8545454545454545,
+    "ready_seq": 6,
+    "ready_ns": 7510264159009,
+    "bottom_ms": 470,
+    "longest_ms": 550,
+    "type": "reserved",
+    "at_ns": 7510264454587,
+    "policy": "S5",
+    "decision_id": "badc3a58b1584442b0be6b83a802b031",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "sample_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.020132117017930166,
+        "budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26388,
+          "mem_mib": 3115,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "school",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "sample_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "transfer_ms": 1.0016212463378906,
+        "input_bytes": 17,
+        "cost_ms": 81.00162124633789,
+        "ratio": 0.03466805338880222,
+        "budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 200,
+          "mem_mib": 128,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 5569,
+          "mem_mib": 4301,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 27200,
+        "mem_mib": 13248,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 26488,
+        "mem_mib": 3179,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 26388,
+        "mem_mib": 3115,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "local",
+      "sampler": "b",
+      "sample": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "free_cpu_m": 31288,
+        "free_mem_mib": 5518,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 7719
+      },
+      "age_s": 0.762672875,
+      "active": 1,
+      "development": false,
+      "online": true,
+      "snapshot_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8"
+    }
+  },
+  {
+    "run_id": "454eb85d8a714bd3a2fd267c5277990f",
+    "plan_rev": 1,
+    "step_id": "c2",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "454eb85d8a714bd3a2fd267c5277990f:1:c2:1:1",
+    "tool": "text.count",
+    "version": "1",
+    "node": "c",
+    "host_id": "school",
+    "lease_id": "48bac195e5134b16a2a2c2b46a7121d9",
+    "boot_id": "fcbb8f71ea85672fb5fff35aef3d999b",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 17,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.139398,
+    "urgency": 1.0,
+    "ready_seq": 7,
+    "ready_ns": 7510474902939,
+    "bottom_ms": 470,
+    "longest_ms": 470,
+    "type": "reserved",
+    "at_ns": 7510475153388,
+    "policy": "S5",
+    "decision_id": "e53ac0a1a15d46b28bc10f4b865b233e",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "sample_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "transfer_ms": 1.0016212463378906,
+        "input_bytes": 17,
+        "cost_ms": 81.00162124633789,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "school",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "sample_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.01733402669440111,
+        "budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 5669,
+          "mem_mib": 4365,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 17,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 6800,
+        "mem_mib": 6744,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 5769,
+        "mem_mib": 4429,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 5669,
+        "mem_mib": 4365,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "school",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "free_cpu_m": 6969,
+        "free_mem_mib": 5620,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 45076
+      },
+      "age_s": 2.235732308,
+      "active": 1,
+      "development": false,
+      "online": true,
+      "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1"
+    }
+  },
+  {
+    "run_id": "454eb85d8a714bd3a2fd267c5277990f",
+    "plan_rev": 1,
+    "step_id": "latest",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "454eb85d8a714bd3a2fd267c5277990f:1:latest:1:1",
+    "tool": "orders.latest",
+    "version": "1",
+    "node": "c",
+    "host_id": "school",
+    "lease_id": "61918b12fdba40c4b75670a043997934",
+    "boot_id": "fcbb8f71ea85672fb5fff35aef3d999b",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 73,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.268814,
+    "urgency": 0.8297872340425532,
+    "ready_seq": 8,
+    "ready_ns": 7510495296234,
+    "bottom_ms": 390,
+    "longest_ms": 470,
+    "type": "reserved",
+    "at_ns": 7510495714343,
+    "policy": "S5",
+    "decision_id": "41834e3f51de41c68dd59a91988b71d7",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 73,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "sample_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "transfer_ms": 1.0035285949707031,
+        "input_bytes": 37,
+        "cost_ms": 81.0035285949707,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "school",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 73,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "sample_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "transfer_ms": 1.0034332275390625,
+        "input_bytes": 36,
+        "cost_ms": 81.00343322753906,
+        "ratio": 0.01733402669440111,
+        "budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 5669,
+          "mem_mib": 4365,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 73,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 6800,
+        "mem_mib": 6744,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 5769,
+        "mem_mib": 4429,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 5669,
+        "mem_mib": 4365,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "school",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "free_cpu_m": 6969,
+        "free_mem_mib": 5620,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 45076
+      },
+      "age_s": 2.256255019,
+      "active": 1,
+      "development": false,
+      "online": true,
+      "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1"
+    }
+  },
+  {
+    "run_id": "454eb85d8a714bd3a2fd267c5277990f",
+    "plan_rev": 1,
+    "step_id": "merged",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "454eb85d8a714bd3a2fd267c5277990f:1:merged:1:1",
+    "tool": "text.merge",
+    "version": "1",
+    "node": "c",
+    "host_id": "school",
+    "lease_id": "30957ad8a002488884c30f8d140e26a1",
+    "boot_id": "fcbb8f71ea85672fb5fff35aef3d999b",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 49,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.251603,
+    "urgency": 1.0,
+    "ready_seq": 9,
+    "ready_ns": 7510539266968,
+    "bottom_ms": 390,
+    "longest_ms": 390,
+    "type": "reserved",
+    "at_ns": 7510539653965,
+    "policy": "S5",
+    "decision_id": "f6776481773440c8afe157dbee8c24de",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 49,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "sample_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "transfer_ms": 1.0027656555175781,
+        "input_bytes": 29,
+        "cost_ms": 81.00276565551758,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "school",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 49,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "sample_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "transfer_ms": 1.0019073486328125,
+        "input_bytes": 20,
+        "cost_ms": 81.00190734863281,
+        "ratio": 0.01733402669440111,
+        "budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 5669,
+          "mem_mib": 4365,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 49,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 6800,
+        "mem_mib": 6744,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 5769,
+        "mem_mib": 4429,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 5669,
+        "mem_mib": 4365,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "school",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "free_cpu_m": 6969,
+        "free_mem_mib": 5620,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 45076
+      },
+      "age_s": 2.300208542,
+      "active": 1,
+      "development": false,
+      "online": true,
+      "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1"
+    }
+  },
+  {
+    "run_id": "454eb85d8a714bd3a2fd267c5277990f",
+    "plan_rev": 1,
+    "step_id": "refunds",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "454eb85d8a714bd3a2fd267c5277990f:1:refunds:1:1",
+    "tool": "orders.refunds",
+    "version": "1",
+    "node": "c",
+    "host_id": "school",
+    "lease_id": "5fd7399fc04e48d692c038e3b46a2b21",
+    "boot_id": "fcbb8f71ea85672fb5fff35aef3d999b",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 54,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.755329,
+    "urgency": 0.7948717948717948,
+    "ready_seq": 10,
+    "ready_ns": 7510556041299,
+    "bottom_ms": 310,
+    "longest_ms": 390,
+    "type": "reserved",
+    "at_ns": 7510556905308,
+    "policy": "S5",
+    "decision_id": "49d00c851108486bb86895ab73cb5a5d",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 54,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "sample_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "transfer_ms": 1.0051498413085938,
+        "input_bytes": 54,
+        "cost_ms": 81.0051498413086,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "school",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 54,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "sample_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.01733402669440111,
+        "budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 5669,
+          "mem_mib": 4365,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 54,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 6800,
+        "mem_mib": 6744,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 5769,
+        "mem_mib": 4429,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 100,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 5669,
+        "mem_mib": 4365,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "school",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "free_cpu_m": 6969,
+        "free_mem_mib": 5620,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 45076
+      },
+      "age_s": 2.317486599,
+      "active": 1,
+      "development": false,
+      "online": true,
+      "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1"
+    }
+  },
+  {
+    "run_id": "454eb85d8a714bd3a2fd267c5277990f",
+    "plan_rev": 1,
+    "step_id": "totals",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "454eb85d8a714bd3a2fd267c5277990f:1:totals:1:1",
+    "tool": "orders.totals",
+    "version": "1",
+    "node": "c",
+    "host_id": "school",
+    "lease_id": "445196f321e04b43b4fe82b6ff827333",
+    "boot_id": "fcbb8f71ea85672fb5fff35aef3d999b",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 54,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.133467,
+    "urgency": 0.7948717948717948,
+    "ready_seq": 11,
+    "ready_ns": 7510556663161,
+    "bottom_ms": 310,
+    "longest_ms": 390,
+    "type": "reserved",
+    "at_ns": 7510557060044,
+    "policy": "S5",
+    "decision_id": "6d525f14dc9f4a0191e06807d8fb8e26",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 54,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "sample_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "transfer_ms": 1.0051498413085938,
+        "input_bytes": 54,
+        "cost_ms": 81.0051498413086,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "school",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 54,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "sample_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.03466805338880222,
+        "budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 200,
+          "mem_mib": 128,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 5569,
+          "mem_mib": 4301,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 54,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 6800,
+        "mem_mib": 6744,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 5769,
+        "mem_mib": 4429,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 200,
+        "mem_mib": 128,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 5569,
+        "mem_mib": 4301,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "school",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "free_cpu_m": 6969,
+        "free_mem_mib": 5620,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 45076
+      },
+      "age_s": 2.317486599,
+      "active": 2,
+      "development": false,
+      "online": true,
+      "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1"
+    }
+  },
+  {
+    "run_id": "454eb85d8a714bd3a2fd267c5277990f",
+    "plan_rev": 1,
+    "step_id": "top",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "454eb85d8a714bd3a2fd267c5277990f:1:top:1:1",
+    "tool": "text.top",
+    "version": "1",
+    "node": "c",
+    "host_id": "school",
+    "lease_id": "72390ac5dae846a7afd0eb516136ef31",
+    "boot_id": "fcbb8f71ea85672fb5fff35aef3d999b",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 29,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.132062,
+    "urgency": 1.0,
+    "ready_seq": 12,
+    "ready_ns": 7510609084729,
+    "bottom_ms": 310,
+    "longest_ms": 310,
+    "type": "reserved",
+    "at_ns": 7510609330288,
+    "policy": "S5",
+    "decision_id": "f2e2a01f8c87408fa7722c76a5da2373",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 29,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "sample_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "transfer_ms": 1.0027656555175781,
+        "input_bytes": 29,
+        "cost_ms": 81.00276565551758,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "school",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 29,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "sample_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.03466805338880222,
+        "budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 200,
+          "mem_mib": 128,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 5569,
+          "mem_mib": 4301,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 29,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 6800,
+        "mem_mib": 6744,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 5769,
+        "mem_mib": 4429,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 200,
+        "mem_mib": 128,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 5569,
+        "mem_mib": 4301,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "school",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "free_cpu_m": 6969,
+        "free_mem_mib": 5620,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 45076
+      },
+      "age_s": 2.369906762,
+      "active": 2,
+      "development": false,
+      "online": true,
+      "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1"
+    }
+  },
+  {
+    "run_id": "454eb85d8a714bd3a2fd267c5277990f",
+    "plan_rev": 1,
+    "step_id": "report",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "454eb85d8a714bd3a2fd267c5277990f:1:report:1:1",
+    "tool": "report.compose",
+    "version": "1",
+    "node": "c",
+    "host_id": "school",
+    "lease_id": "bffedd776ad54c06a847c98644b2cd88",
+    "boot_id": "fcbb8f71ea85672fb5fff35aef3d999b",
+    "profile": {
+      "cpu_m": 100,
+      "mem_mib": 64,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 114,
+      "estimated_ms": 80
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.170825,
+    "urgency": 1.0,
+    "ready_seq": 13,
+    "ready_ns": 7510663024283,
+    "bottom_ms": 230,
+    "longest_ms": 230,
+    "type": "reserved",
+    "at_ns": 7510663370648,
+    "policy": "S5",
+    "decision_id": "864a5a47e61546c386777e3e17d6e664",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 114,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "sample_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "transfer_ms": 1.0108718872070312,
+        "input_bytes": 114,
+        "cost_ms": 81.01087188720703,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "school",
+        "reason": null,
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 114,
+          "estimated_ms": 80
+        },
+        "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "sample_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "transfer_ms": 0.0,
+        "input_bytes": 0,
+        "cost_ms": 80.0,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 100,
+          "mem_mib": 64,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 114,
+          "estimated_ms": 80
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 6800,
+        "mem_mib": 6744,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 5769,
+        "mem_mib": 4429,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 5769,
+        "mem_mib": 4429,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "school",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "free_cpu_m": 6969,
+        "free_mem_mib": 5620,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 45076
+      },
+      "age_s": 2.423885079,
+      "active": 0,
+      "development": false,
+      "online": true,
+      "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1"
+    }
+  },
+  {
+    "run_id": "454eb85d8a714bd3a2fd267c5277990f",
+    "plan_rev": 1,
+    "step_id": "system_verify_data",
+    "attempt": 1,
+    "epoch": 1,
+    "key": "454eb85d8a714bd3a2fd267c5277990f:1:system_verify_data:1:1",
+    "tool": "verify.data",
+    "version": "1",
+    "node": "c",
+    "host_id": "school",
+    "lease_id": "3dabd1ddb1f54af1a8a32c9e52264e4e",
+    "boot_id": "fcbb8f71ea85672fb5fff35aef3d999b",
+    "profile": {
+      "cpu_m": 200,
+      "mem_mib": 96,
+      "gpu_mib": 0,
+      "gateway_slots": 0,
+      "input_bytes": 219,
+      "estimated_ms": 150
+    },
+    "base": 1,
+    "penalty": 0,
+    "effective": 1,
+    "protected": false,
+    "wait_ms": 0.125275,
+    "urgency": 1.0,
+    "ready_seq": 14,
+    "ready_ns": 7510707996712,
+    "bottom_ms": 150,
+    "longest_ms": 150,
+    "type": "reserved",
+    "at_ns": 7510708230664,
+    "policy": "S5",
+    "decision_id": "22091dd023a540ec8c52e14ae84fb7db",
+    "candidates": [
+      {
+        "node": "b",
+        "host_id": "local",
+        "reason": null,
+        "profile": {
+          "cpu_m": 200,
+          "mem_mib": 96,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 219,
+          "estimated_ms": 150
+        },
+        "snapshot_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "sample_id": "b:7f8df66d6e4151284cb57ccf25709ad2:8",
+        "transfer_ms": 1.0158309936523438,
+        "input_bytes": 166,
+        "cost_ms": 151.01583099365234,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 26488,
+          "mem_mib": 3179,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "c",
+        "host_id": "school",
+        "reason": null,
+        "profile": {
+          "cpu_m": 200,
+          "mem_mib": 96,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 219,
+          "estimated_ms": 150
+        },
+        "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "sample_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1",
+        "transfer_ms": 1.0050544738769531,
+        "input_bytes": 53,
+        "cost_ms": 151.00505447387695,
+        "ratio": 0.0,
+        "budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "reserved": {
+          "cpu_m": 0,
+          "mem_mib": 0,
+          "gpu_mib": 0
+        },
+        "grantable": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "local_budget": {
+          "cpu_m": 5769,
+          "mem_mib": 4429,
+          "gpu_mib": 0
+        },
+        "development": false
+      },
+      {
+        "node": "d",
+        "host_id": "local",
+        "reason": "DATA_LOCATION",
+        "profile": {
+          "cpu_m": 200,
+          "mem_mib": 96,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 219,
+          "estimated_ms": 150
+        }
+      }
+    ],
+    "reason": "MIN_COST",
+    "snapshot": {
+      "capacity": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 6800,
+        "mem_mib": 6744,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 5769,
+        "mem_mib": 4429,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 5769,
+        "mem_mib": 4429,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "school",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "free_cpu_m": 6969,
+        "free_mem_mib": 5620,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 45076
+      },
+      "age_s": 2.468811958,
+      "active": 0,
+      "development": false,
+      "online": true,
+      "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1"
+    }
+  }
+]

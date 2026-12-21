@@ -1,0 +1,138 @@
+[
+  {
+    "role": "planner",
+    "prompt": "{\"task\": \"请用两个不同的 Agent 串行完成，规划严格两步。第一步由 code 能力的 coder 计算 37×19 减 8，请它必须调用一次 MCP complete_step，summary 写计算结果，handoff_data 中写入 amount 和自己临时构思的四位核验码，不能使用其他工具。第二步由 writing 能力的 editor 根据上游输出写一句中文收据，包含金额和上游核验码，不要编造核验码。两步都是轻量任务。\", \"connected_agents\": [{\"node\": \"b\", \"name\": \"coder\", \"kind\": \"dsh\", \"tags\": [\"calculation\", \"code\", \"dsh\", \"python\"]}, {\"node\": \"c\", \"name\": \"editor\", \"kind\": \"llm\", \"tags\": [\"llm\", \"report\", \"summarize\", \"text\", \"writing\"]}]}",
+    "status": 200,
+    "usage": {
+      "prompt_tokens": 332,
+      "completion_tokens": 223,
+      "total_tokens": 555,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 332
+    },
+    "model": "deepseek-flash",
+    "response": "{\"mode\":\"plan\",\"analysis\":\"任务明确要求两个不同 Agent 串行完成，且严格两步：coder 计算并调用 MCP complete_step 传递 amount 与核验码，editor 再据此写中文收据。两步均为轻量任务，适合按依赖关系规划为两步 DAG。\",\"steps\":[{\"step_id\":\"s1\",\"title\":\"计算金额并生成核验码\",\"instruction\":\"请计算 37×19 减 8，得到金额。必须调用一次 MCP complete_step：summary 写计算结果；handoff_data 中写入 amount（计算结果）和你临时构思的四位核验码。不要使用其他工具。\",\"required_capabilities\":[\"code\"],\"weight\":\"light\",\"depends_on\":[]},{\"step_id\":\"s2\",\"title\":\"撰写中文收据\",\"instruction\":\"根据上游输出写一句中文收据，必须包含上游的金额和核验码，不要编造核验码。\",\"required_capabilities\":[\"writing\"],\"weight\":\"light\",\"depends_on\":[\"s1\"]}]}"
+  },
+  {
+    "role": "llm",
+    "prompt": "[MosaicOS 任务协作] Run: coord-887034a67c | Step: s2 (撰写中文收据)\n\n总目标：请用两个不同的 Agent 串行完成，规划严格两步。第一步由 code 能力的 coder 计算 37×19 减 8，请它必须调用一次 MCP complete_step，summary 写计算结果，handoff_data 中写入 amount 和自己临时构思的四位核验码，不能使用其他工具。第二步由 writing 能力的 editor 根据上游输出写一句中文收据，包含金额和上游核验码，不要编造核验码。两步都是轻量任务。\n\n当前步骤指令：根据上游输出写一句中文收据，必须包含上游的金额和核验码，不要编造核验码。\n\n上游交接信息：\n- 上游步骤 s1（计算金额并生成核验码）：37×19=703，703-8=695，金额为 695。\n  结构化交接数据：{\"amount\": 695, \"code\": \"4827\"}\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-887034a67c', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+    "status": 200,
+    "usage": {
+      "prompt_tokens": 305,
+      "completion_tokens": 16,
+      "total_tokens": 321,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 305
+    },
+    "model": "deepseek-flash",
+    "response": "收据：金额 695 元，核验码 4827。"
+  },
+  {
+    "role": "llm",
+    "prompt": "请只复述刚才收据的四位核验码。若看不到上文，回复无上下文。",
+    "status": 200,
+    "usage": {
+      "prompt_tokens": 52,
+      "completion_tokens": 2,
+      "total_tokens": 54,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 52
+    },
+    "model": "deepseek-flash",
+    "response": "无上下文"
+  },
+  {
+    "role": "planner",
+    "prompt": "{\"task\": \"请由 writing 代理把‘仓库今晚八点关闭，请及时取件’压缩成不超过12个汉字的通知，只返回通知。\", \"connected_agents\": [{\"node\": \"b\", \"name\": \"coder\", \"kind\": \"dsh\", \"tags\": [\"calculation\", \"code\", \"dsh\", \"python\"]}, {\"node\": \"c\", \"name\": \"editor\", \"kind\": \"llm\", \"tags\": [\"llm\", \"report\", \"summarize\", \"text\", \"writing\"]}]}",
+    "status": 200,
+    "usage": {
+      "prompt_tokens": 257,
+      "completion_tokens": 96,
+      "total_tokens": 353,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 257
+    },
+    "model": "deepseek-flash",
+    "response": "{\"mode\":\"fast\",\"analysis\":\"单步文本压缩任务，editor 代理具备 writing/text 能力，可直接完成。\",\"steps\":[{\"step_id\":\"s1\",\"title\":\"压缩通知\",\"instruction\":\"将‘仓库今晚八点关闭，请及时取件’压缩成不超过12个汉字的通知，只返回通知文本，不要任何解释。\",\"required_capabilities\":[\"writing\",\"text\"],\"weight\":\"light\",\"depends_on\":[]}]}"
+  },
+  {
+    "role": "llm",
+    "prompt": "[MosaicOS 任务协作] Run: coord-950e8e8bd1 | Step: s1 (压缩通知)\n\n总目标：请由 writing 代理把‘仓库今晚八点关闭，请及时取件’压缩成不超过12个汉字的通知，只返回通知。\n\n当前步骤指令：将‘仓库今晚八点关闭，请及时取件’压缩成不超过12个汉字的通知，只返回通知文本，不要任何解释。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-950e8e8bd1', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+    "status": 200,
+    "usage": {
+      "prompt_tokens": 182,
+      "completion_tokens": 10,
+      "total_tokens": 192,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 182
+    },
+    "model": "deepseek-flash",
+    "response": "仓库今晚八点关，请及时取件"
+  },
+  {
+    "role": "llm",
+    "prompt": "仅回复大写单词 MOSAIC 加数字 53，不用空格。",
+    "status": 200,
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 4,
+      "total_tokens": 51,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 47
+    },
+    "model": "deepseek-flash",
+    "response": "MOSAIC53"
+  },
+  {
+    "role": "planner",
+    "prompt": "{\"task\": \"有一组订单金额（元）为 128、45、128、-20，两笔 128 是不同订单。请先核对净收入和退款笔数，再写一条可以直接发到工作群的中文日报，限 35 字。\", \"connected_agents\": [{\"node\": \"b\", \"name\": \"coder\", \"kind\": \"dsh\", \"tags\": [\"calculation\", \"code\", \"dsh\", \"python\"]}, {\"node\": \"c\", \"name\": \"editor\", \"kind\": \"llm\", \"tags\": [\"llm\", \"report\", \"summarize\", \"text\", \"writing\"]}]}",
+    "status": 200,
+    "usage": {
+      "prompt_tokens": 280,
+      "completion_tokens": 199,
+      "total_tokens": 479,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 280
+    },
+    "model": "deepseek-flash",
+    "response": "{\"mode\":\"plan\",\"analysis\":\"需先计算净收入与退款笔数，再据此撰写限35字的中文日报，两步有依赖关系。\",\"steps\":[{\"step_id\":\"s1\",\"title\":\"核对净收入与退款笔数\",\"instruction\":\"对订单金额 128、45、128、-20 进行计算：两笔 128 为不同订单，负数为退款。输出净收入（元）和退款笔数，并简要列出计算过程。\",\"required_capabilities\":[\"calculation\",\"code\"],\"weight\":\"light\",\"depends_on\":[]},{\"step_id\":\"s2\",\"title\":\"撰写工作群中文日报\",\"instruction\":\"根据上一步得到的净收入和退款笔数，写一条可直接发到工作群的中文日报，严格不超过35字，包含净收入和退款笔数信息。\",\"required_capabilities\":[\"writing\",\"text\",\"report\"],\"weight\":\"light\",\"depends_on\":[\"s1\"]}]}"
+  },
+  {
+    "role": "llm",
+    "prompt": "[MosaicOS 任务协作] Run: coord-b7dcb9815d | Step: s2 (撰写工作群中文日报)\n\n总目标：有一组订单金额（元）为 128、45、128、-20，两笔 128 是不同订单。请先核对净收入和退款笔数，再写一条可以直接发到工作群的中文日报，限 35 字。\n\n当前步骤指令：根据上一步得到的净收入和退款笔数，写一条可直接发到工作群的中文日报，严格不超过35字，包含净收入和退款笔数信息。\n\n上游交接信息：\n- 上游步骤 s1（核对净收入与退款笔数）：净收入 281 元；退款笔数 1 笔。计算：128 + 45 + 128 - 20 = 281。两笔 128 元为不同订单，均计入收入；-20 元为唯一退款。\n  结构化交接数据：{\"net_income_yuan\": 281, \"refund_count\": 1, \"calculation\": \"128 + 45 + 128 - 20 = 281\", \"notes\": \"两笔128元为不同订单，均计入收入；-20元为唯一退款。\"}\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-b7dcb9815d', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+    "status": 200,
+    "usage": {
+      "prompt_tokens": 346,
+      "completion_tokens": 17,
+      "total_tokens": 363,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 346
+    },
+    "model": "deepseek-flash",
+    "response": "今日日报：净收入281元，退款1笔。\n\n（共18字）"
+  }
+]

@@ -1,0 +1,2656 @@
+{
+  "default": {
+    "run_id": "coord-d434cace79",
+    "prompt": "请只给出 19 加 22 的结果。",
+    "mode": "fast",
+    "status": "needs_attention",
+    "analysis": "评估为轻量/单阶段任务（资源等级：light，所需能力：通用），走单机 Fast Path 直接执行。",
+    "created_at": 1797823470.3156967,
+    "updated_at": 1797823473.3367352,
+    "steps": [
+      {
+        "step_id": "s1",
+        "title": "直接执行任务",
+        "instruction": "请只给出 19 加 22 的结果。",
+        "required_capabilities": [],
+        "weight": "light",
+        "resources": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0
+        },
+        "depends_on": [],
+        "status": "failed",
+        "assigned_node": "c",
+        "assigned_agent": "mosaic://c/shell#eb82851f098746daa0ade137a3244950",
+        "assigned_agent_name": "shell",
+        "placement_reason": "选中 c/shell（评分 45.8：节点空闲）",
+        "candidates": [
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/shell#eb82851f098746daa0ade137a3244950",
+            "agent_name": "shell",
+            "kind": "cli",
+            "tags": [
+              "cli"
+            ],
+            "hw_ok": true,
+            "score": 45.8,
+            "reason": "节点空闲",
+            "free_cpu_m": 20187,
+            "free_mem_mib": 2413,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 43.8,
+            "reason": "节点空闲",
+            "free_cpu_m": 20187,
+            "free_mem_mib": 2413,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 43.8,
+            "reason": "节点空闲",
+            "free_cpu_m": 20179,
+            "free_mem_mib": 2407,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 43.8,
+            "reason": "节点空闲",
+            "free_cpu_m": 20179,
+            "free_mem_mib": 2407,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 43.7,
+            "reason": "节点空闲",
+            "free_cpu_m": 19898,
+            "free_mem_mib": 2416,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": "9a66cbec7cc34fdc9a6ff25b273559bd",
+        "task_id": "c-d90310eb7573cf425d8602c5094eb327",
+        "output": "",
+        "stream_buffer": "",
+        "handoff": null,
+        "error": "APPROVAL_TIMEOUT",
+        "sub_messages": [
+          {
+            "id": "m-d973882541",
+            "role": "coordinator",
+            "content": "[MosaicOS 任务协作] Run: coord-d434cace79 | Step: s1 (直接执行任务)\n\n总目标：请只给出 19 加 22 的结果。\n\n当前步骤指令：请只给出 19 加 22 的结果。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-d434cace79', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+            "created_at": 1797823470.316995
+          },
+          {
+            "id": "m-31441efc19",
+            "role": "alert",
+            "content": "执行异常（APPROVAL_TIMEOUT）：无详细输出",
+            "created_at": 1797823473.3358326,
+            "meta": {
+              "task_id": "c-d90310eb7573cf425d8602c5094eb327"
+            }
+          }
+        ],
+        "started_at": 1797823470.3169777,
+        "finished_at": 1797823473.3358185
+      }
+    ],
+    "messages": [
+      {
+        "id": "m-c096f1b79f",
+        "role": "user",
+        "content": "请只给出 19 加 22 的结果。",
+        "created_at": 1797823470.3157067
+      },
+      {
+        "id": "m-6d3d71b986",
+        "role": "coordinator",
+        "content": "评估为轻量/单阶段任务（资源等级：light，所需能力：通用），走单机 Fast Path 直接执行。",
+        "created_at": 1797823470.3157156,
+        "meta": {
+          "mode": "fast",
+          "step_count": 1
+        }
+      },
+      {
+        "id": "m-531791fd74",
+        "role": "alert",
+        "content": "步骤「直接执行任务」（c/shell）执行异常：APPROVAL_TIMEOUT。你可以直接在这里让我重试/重规划，或点击右侧子会话直接跟该 Agent 沟通修复后点击「同步结果并继续下游」。",
+        "created_at": 1797823473.33584,
+        "meta": {
+          "step_id": "s1",
+          "task_id": "c-d90310eb7573cf425d8602c5094eb327",
+          "kind": "step_failed"
+        }
+      }
+    ]
+  },
+  "preview": {
+    "run_id": "coord-f551c4d748",
+    "prompt": "先核对三笔订单，再写日报",
+    "mode": "plan",
+    "status": "awaiting_confirm",
+    "analysis": "评估为多阶段复杂任务，建议拆分为 3 个协作步骤（DAG），确认后由系统根据实时 CPU/内存/GPU 与 Agent 能力自动分配执行节点。",
+    "created_at": 1797823473.3452103,
+    "updated_at": 1797823473.3452199,
+    "steps": [
+      {
+        "step_id": "s1",
+        "title": "信息收集与拆解分析",
+        "instruction": "先完成背景信息收集、现状核查与关键数据提取：\n先核对三笔订单，再写日报",
+        "required_capabilities": [
+          "research"
+        ],
+        "weight": "medium",
+        "resources": {
+          "cpu_m": 1500,
+          "mem_mib": 1024,
+          "gpu_mib": 0
+        },
+        "depends_on": [],
+        "status": "pending",
+        "assigned_node": "b",
+        "assigned_agent": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+        "assigned_agent_name": "alice",
+        "placement_reason": "选中 b/alice（评分 33.9：通用兜底匹配；节点空闲）",
+        "candidates": [
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 33.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 33.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": null,
+        "task_id": null,
+        "output": "",
+        "stream_buffer": "",
+        "handoff": null,
+        "error": null,
+        "sub_messages": [],
+        "started_at": null,
+        "finished_at": null
+      },
+      {
+        "step_id": "s2",
+        "title": "核心处理与执行",
+        "instruction": "基于上游分析结果执行主要处理工作：\n先核对三笔订单，再写日报",
+        "required_capabilities": [
+          "code"
+        ],
+        "weight": "light",
+        "resources": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0
+        },
+        "depends_on": [
+          "s1"
+        ],
+        "status": "pending",
+        "assigned_node": "c",
+        "assigned_agent": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+        "assigned_agent_name": "test",
+        "placement_reason": "选中 c/test（评分 32.9：通用兜底匹配；节点空闲）",
+        "candidates": [
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 21.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 3.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": null,
+        "task_id": null,
+        "output": "",
+        "stream_buffer": "",
+        "handoff": null,
+        "error": null,
+        "sub_messages": [],
+        "started_at": null,
+        "finished_at": null
+      },
+      {
+        "step_id": "s3",
+        "title": "最终汇总与校验",
+        "instruction": "整合前序步骤输出，形成面向用户的最终回答：\n先核对三笔订单，再写日报",
+        "required_capabilities": [
+          "review"
+        ],
+        "weight": "light",
+        "resources": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0
+        },
+        "depends_on": [
+          "s2"
+        ],
+        "status": "pending",
+        "assigned_node": "d",
+        "assigned_agent": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+        "assigned_agent_name": "edge",
+        "placement_reason": "选中 d/edge（评分 32.9：通用兜底匹配；节点空闲）",
+        "candidates": [
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 21.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 3.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 2.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": null,
+        "task_id": null,
+        "output": "",
+        "stream_buffer": "",
+        "handoff": null,
+        "error": null,
+        "sub_messages": [],
+        "started_at": null,
+        "finished_at": null
+      }
+    ],
+    "messages": [
+      {
+        "id": "m-2f16f5be98",
+        "role": "user",
+        "content": "先核对三笔订单，再写日报",
+        "created_at": 1797823473.3452146
+      },
+      {
+        "id": "m-105460a8de",
+        "role": "coordinator",
+        "content": "评估为多阶段复杂任务，建议拆分为 3 个协作步骤（DAG），确认后由系统根据实时 CPU/内存/GPU 与 Agent 能力自动分配执行节点。",
+        "created_at": 1797823473.345218,
+        "meta": {
+          "mode": "plan",
+          "step_count": 3
+        }
+      }
+    ]
+  },
+  "cancel": {
+    "run_id": "coord-f551c4d748",
+    "prompt": "先核对三笔订单，再写日报",
+    "mode": "plan",
+    "status": "canceled",
+    "analysis": "评估为多阶段复杂任务，建议拆分为 3 个协作步骤（DAG），确认后由系统根据实时 CPU/内存/GPU 与 Agent 能力自动分配执行节点。",
+    "created_at": 1797823473.3452103,
+    "updated_at": 1797823473.3552785,
+    "steps": [
+      {
+        "step_id": "s1",
+        "title": "信息收集与拆解分析",
+        "instruction": "先完成背景信息收集、现状核查与关键数据提取：\n先核对三笔订单，再写日报",
+        "required_capabilities": [
+          "research"
+        ],
+        "weight": "medium",
+        "resources": {
+          "cpu_m": 1500,
+          "mem_mib": 1024,
+          "gpu_mib": 0
+        },
+        "depends_on": [],
+        "status": "canceled",
+        "assigned_node": "b",
+        "assigned_agent": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+        "assigned_agent_name": "alice",
+        "placement_reason": "选中 b/alice（评分 33.9：通用兜底匹配；节点空闲）",
+        "candidates": [
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 33.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 33.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": null,
+        "task_id": null,
+        "output": "",
+        "stream_buffer": "",
+        "handoff": null,
+        "error": null,
+        "sub_messages": [],
+        "started_at": null,
+        "finished_at": null
+      },
+      {
+        "step_id": "s2",
+        "title": "核心处理与执行",
+        "instruction": "基于上游分析结果执行主要处理工作：\n先核对三笔订单，再写日报",
+        "required_capabilities": [
+          "code"
+        ],
+        "weight": "light",
+        "resources": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0
+        },
+        "depends_on": [
+          "s1"
+        ],
+        "status": "canceled",
+        "assigned_node": "c",
+        "assigned_agent": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+        "assigned_agent_name": "test",
+        "placement_reason": "选中 c/test（评分 32.9：通用兜底匹配；节点空闲）",
+        "candidates": [
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 21.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 3.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": null,
+        "task_id": null,
+        "output": "",
+        "stream_buffer": "",
+        "handoff": null,
+        "error": null,
+        "sub_messages": [],
+        "started_at": null,
+        "finished_at": null
+      },
+      {
+        "step_id": "s3",
+        "title": "最终汇总与校验",
+        "instruction": "整合前序步骤输出，形成面向用户的最终回答：\n先核对三笔订单，再写日报",
+        "required_capabilities": [
+          "review"
+        ],
+        "weight": "light",
+        "resources": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0
+        },
+        "depends_on": [
+          "s2"
+        ],
+        "status": "canceled",
+        "assigned_node": "d",
+        "assigned_agent": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+        "assigned_agent_name": "edge",
+        "placement_reason": "选中 d/edge（评分 32.9：通用兜底匹配；节点空闲）",
+        "candidates": [
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 21.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 3.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 2.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": null,
+        "task_id": null,
+        "output": "",
+        "stream_buffer": "",
+        "handoff": null,
+        "error": null,
+        "sub_messages": [],
+        "started_at": null,
+        "finished_at": null
+      }
+    ],
+    "messages": [
+      {
+        "id": "m-2f16f5be98",
+        "role": "user",
+        "content": "先核对三笔订单，再写日报",
+        "created_at": 1797823473.3452146
+      },
+      {
+        "id": "m-105460a8de",
+        "role": "coordinator",
+        "content": "评估为多阶段复杂任务，建议拆分为 3 个协作步骤（DAG），确认后由系统根据实时 CPU/内存/GPU 与 Agent 能力自动分配执行节点。",
+        "created_at": 1797823473.345218,
+        "meta": {
+          "mode": "plan",
+          "step_count": 3
+        }
+      },
+      {
+        "id": "m-58eccab071",
+        "role": "system",
+        "content": "任务已取消。",
+        "created_at": 1797823473.3552768
+      }
+    ]
+  },
+  "capacity": {
+    "run_id": "coord-1197434a03",
+    "prompt": "先处理输入数据，然后汇总输出",
+    "mode": "plan",
+    "status": "completed",
+    "analysis": "评估为多阶段复杂任务，建议拆分为 3 个协作步骤（DAG），确认后由系统根据实时 CPU/内存/GPU 与 Agent 能力自动分配执行节点。",
+    "created_at": 1797823473.3634503,
+    "updated_at": 1797823473.4198108,
+    "steps": [
+      {
+        "step_id": "s1",
+        "title": "信息收集与拆解分析",
+        "instruction": "先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出",
+        "required_capabilities": [
+          "gpu"
+        ],
+        "weight": "medium",
+        "resources": {
+          "cpu_m": 1500,
+          "mem_mib": 1000000,
+          "gpu_mib": 1000000
+        },
+        "depends_on": [],
+        "status": "completed",
+        "assigned_node": "c",
+        "assigned_agent": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+        "assigned_agent_name": "test",
+        "placement_reason": "选中 c/test（评分 57.2：能力完全匹配(gpu)；空闲内存(3018MiB)<需求(1000000MiB)；空闲显存(1056MiB)<需求(1000000MiB)；GPU可用(1056/8188MiB)；节点空闲）",
+        "candidates": [
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": false,
+            "score": 57.2,
+            "reason": "能力完全匹配(gpu)；空闲内存(3018MiB)<需求(1000000MiB)；空闲显存(1056MiB)<需求(1000000MiB)；GPU可用(1056/8188MiB)；节点空闲",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": false,
+            "score": -1.9,
+            "reason": "通用兜底匹配；空闲内存(2964MiB)<需求(1000000MiB)；空闲显存(1056MiB)<需求(1000000MiB)；GPU可用(1056/8188MiB)；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": false,
+            "score": -1.9,
+            "reason": "通用兜底匹配；空闲内存(2964MiB)<需求(1000000MiB)；空闲显存(1056MiB)<需求(1000000MiB)；GPU可用(1056/8188MiB)；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": false,
+            "score": -2.8,
+            "reason": "通用兜底匹配；空闲内存(2999MiB)<需求(1000000MiB)；空闲显存(1056MiB)<需求(1000000MiB)；GPU可用(1056/8188MiB)；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": false,
+            "score": -2.8,
+            "reason": "通用兜底匹配；空闲内存(2999MiB)<需求(1000000MiB)；空闲显存(1056MiB)<需求(1000000MiB)；GPU可用(1056/8188MiB)；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": "2744408a92504acb992c3ad905551b88",
+        "task_id": "c-eaa12d6efcbf321ed51113145422bffa",
+        "output": "[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s1 (信息收集与拆解分析)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+        "stream_buffer": "",
+        "handoff": {
+          "summary": "[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s1 (信息收集与拆解分析)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+          "artifacts": [],
+          "handoff_data": {},
+          "source": "kernel_fallback",
+          "at": 1797823473.3895555
+        },
+        "error": null,
+        "sub_messages": [
+          {
+            "id": "m-526b212607",
+            "role": "coordinator",
+            "content": "[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s1 (信息收集与拆解分析)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+            "created_at": 1797823473.3772194
+          },
+          {
+            "id": "m-3a40216391",
+            "role": "agent",
+            "content": "[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s1 (信息收集与拆解分析)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+            "created_at": 1797823473.389553,
+            "meta": {
+              "task_id": "c-eaa12d6efcbf321ed51113145422bffa"
+            }
+          },
+          {
+            "id": "m-40172a978a",
+            "role": "system",
+            "content": "内核已自动提取输出作为下游交接数据（kernel_fallback）。",
+            "created_at": 1797823473.3895605
+          }
+        ],
+        "started_at": 1797823473.3772068,
+        "finished_at": 1797823473.3895319
+      },
+      {
+        "step_id": "s2",
+        "title": "核心处理与执行",
+        "instruction": "基于上游分析结果执行主要处理工作：\n先处理输入数据，然后汇总输出",
+        "required_capabilities": [
+          "review"
+        ],
+        "weight": "light",
+        "resources": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0
+        },
+        "depends_on": [
+          "s1"
+        ],
+        "status": "completed",
+        "assigned_node": "b",
+        "assigned_agent": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+        "assigned_agent_name": "alice",
+        "placement_reason": "选中 b/alice（评分 33.9：通用兜底匹配；节点空闲）",
+        "candidates": [
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 33.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 33.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": "94e9dc6e7d2542dfbdbbcd6fc850d83e",
+        "task_id": "c-c11732680304b2d8f0831e1a33774abc",
+        "output": "[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s2 (核心处理与执行)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n先处理输入数据，然后汇总输出\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s1 (信息收集与拆解分析)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+        "stream_buffer": "",
+        "handoff": {
+          "summary": "[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s2 (核心处理与执行)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n先处理输入数据，然后汇总输出\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s1 (信息收集与拆解分析)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+          "artifacts": [],
+          "handoff_data": {},
+          "source": "kernel_fallback",
+          "at": 1797823473.4052434
+        },
+        "error": null,
+        "sub_messages": [
+          {
+            "id": "m-9c68496e91",
+            "role": "coordinator",
+            "content": "[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s2 (核心处理与执行)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n先处理输入数据，然后汇总输出\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s1 (信息收集与拆解分析)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+            "created_at": 1797823473.3903272
+          },
+          {
+            "id": "m-967e41478c",
+            "role": "agent",
+            "content": "[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s2 (核心处理与执行)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n先处理输入数据，然后汇总输出\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s1 (信息收集与拆解分析)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+            "created_at": 1797823473.4052403,
+            "meta": {
+              "task_id": "c-c11732680304b2d8f0831e1a33774abc"
+            }
+          },
+          {
+            "id": "m-aacfb96b5e",
+            "role": "system",
+            "content": "内核已自动提取输出作为下游交接数据（kernel_fallback）。",
+            "created_at": 1797823473.4052525
+          }
+        ],
+        "started_at": 1797823473.3903093,
+        "finished_at": 1797823473.4052238
+      },
+      {
+        "step_id": "s3",
+        "title": "最终汇总与校验",
+        "instruction": "整合前序步骤输出，形成面向用户的最终回答：\n先处理输入数据，然后汇总输出",
+        "required_capabilities": [
+          "review"
+        ],
+        "weight": "light",
+        "resources": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0
+        },
+        "depends_on": [
+          "s2"
+        ],
+        "status": "completed",
+        "assigned_node": "b",
+        "assigned_agent": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+        "assigned_agent_name": "alice",
+        "placement_reason": "选中 b/alice（评分 33.9：通用兜底匹配；节点空闲）",
+        "candidates": [
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 33.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 33.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": "02cb61ce13c54cf2940d6d7b0b867711",
+        "task_id": "c-c4fe5b9806438e56d115940e42497a6c",
+        "output": "[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s3 (最终汇总与校验)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：整合前序步骤输出，形成面向用户的最终回答：\n先处理输入数据，然后汇总输出\n\n上游交接信息：\n- 上游步骤 s2（核心处理与执行）：[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s2 (核心处理与执行)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n先处理输入数据，然后汇总输出\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s1 (信息收集与拆解分析)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s3', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+        "stream_buffer": "",
+        "handoff": {
+          "summary": "[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s3 (最终汇总与校验)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：整合前序步骤输出，形成面向用户的最终回答：\n先处理输入数据，然后汇总输出\n\n上游交接信息：\n- 上游步骤 s2（核心处理与执行）：[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s2 (核心处理与执行)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n先处理输入数据，然后汇总输出\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s1 (信息收集与拆解分析)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s3', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+          "artifacts": [],
+          "handoff_data": {},
+          "source": "kernel_fallback",
+          "at": 1797823473.419086
+        },
+        "error": null,
+        "sub_messages": [
+          {
+            "id": "m-6022cf34e4",
+            "role": "coordinator",
+            "content": "[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s3 (最终汇总与校验)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：整合前序步骤输出，形成面向用户的最终回答：\n先处理输入数据，然后汇总输出\n\n上游交接信息：\n- 上游步骤 s2（核心处理与执行）：[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s2 (核心处理与执行)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n先处理输入数据，然后汇总输出\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s1 (信息收集与拆解分析)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s3', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+            "created_at": 1797823473.4064596
+          },
+          {
+            "id": "m-0ce4dcd528",
+            "role": "agent",
+            "content": "[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s3 (最终汇总与校验)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：整合前序步骤输出，形成面向用户的最终回答：\n先处理输入数据，然后汇总输出\n\n上游交接信息：\n- 上游步骤 s2（核心处理与执行）：[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s2 (核心处理与执行)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n先处理输入数据，然后汇总输出\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s1 (信息收集与拆解分析)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s3', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+            "created_at": 1797823473.419084,
+            "meta": {
+              "task_id": "c-c4fe5b9806438e56d115940e42497a6c"
+            }
+          },
+          {
+            "id": "m-5577bf9e45",
+            "role": "system",
+            "content": "内核已自动提取输出作为下游交接数据（kernel_fallback）。",
+            "created_at": 1797823473.419094
+          }
+        ],
+        "started_at": 1797823473.4064353,
+        "finished_at": 1797823473.419065
+      }
+    ],
+    "messages": [
+      {
+        "id": "m-2a012097bb",
+        "role": "user",
+        "content": "先处理输入数据，然后汇总输出",
+        "created_at": 1797823473.3634574
+      },
+      {
+        "id": "m-83cf0d06e9",
+        "role": "coordinator",
+        "content": "评估为多阶段复杂任务，建议拆分为 3 个协作步骤（DAG），确认后由系统根据实时 CPU/内存/GPU 与 Agent 能力自动分配执行节点。",
+        "created_at": 1797823473.363464,
+        "meta": {
+          "mode": "plan",
+          "step_count": 3
+        }
+      },
+      {
+        "id": "m-fffcf92aae",
+        "role": "system",
+        "content": "计划已确认，系统正在根据实时资源状态分配节点并启动执行。",
+        "created_at": 1797823473.376053
+      },
+      {
+        "id": "m-768ebc0f3b",
+        "role": "coordinator",
+        "content": "步骤「信息收集与拆解分析」已在 c/test 完成（交接方式：kernel_fallback）。",
+        "created_at": 1797823473.3895657,
+        "meta": {
+          "step_id": "s1"
+        }
+      },
+      {
+        "id": "m-2d1b634ac7",
+        "role": "coordinator",
+        "content": "步骤「核心处理与执行」已在 b/alice 完成（交接方式：kernel_fallback）。",
+        "created_at": 1797823473.4052718,
+        "meta": {
+          "step_id": "s2"
+        }
+      },
+      {
+        "id": "m-b50ff9ae26",
+        "role": "coordinator",
+        "content": "步骤「最终汇总与校验」已在 b/alice 完成（交接方式：kernel_fallback）。",
+        "created_at": 1797823473.419102,
+        "meta": {
+          "step_id": "s3"
+        }
+      },
+      {
+        "id": "m-65ed0a158d",
+        "role": "coordinator",
+        "content": "全部步骤已完成，结果汇总如下：\n\n【信息收集与拆解分析】[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s1 (信息收集与拆解分析)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n【核心处理与执行】[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s2 (核心处理与执行)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n先处理输入数据，然后汇总输出\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s1 (信息收集与拆解分析)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n【最终汇总与校验】[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s3 (最终汇总与校验)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：整合前序步骤输出，形成面向用户的最终回答：\n先处理输入数据，然后汇总输出\n\n上游交接信息：\n- 上游步骤 s2（核心处理与执行）：[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s2 (核心处理与执行)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n先处理输入数据，然后汇总输出\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：[MosaicOS 任务协作] Run: coord-1197434a03 | Step: s1 (信息收集与拆解分析)\n\n总目标：先处理输入数据，然后汇总输出\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n先处理输入数据，然后汇总输出\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-1197434a03', step_id='s3', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+        "created_at": 1797823473.419809,
+        "meta": {
+          "kind": "run_completed"
+        }
+      }
+    ]
+  },
+  "failure": {
+    "run_id": "coord-9d99b591c2",
+    "prompt": "请先核对金额，再汇总日报",
+    "mode": "plan",
+    "status": "needs_attention",
+    "analysis": "评估为多阶段复杂任务，建议拆分为 3 个协作步骤（DAG），确认后由系统根据实时 CPU/内存/GPU 与 Agent 能力自动分配执行节点。",
+    "created_at": 1797823473.446507,
+    "updated_at": 1797823473.6393614,
+    "steps": [
+      {
+        "step_id": "s1",
+        "title": "信息收集与拆解分析",
+        "instruction": "先完成背景信息收集、现状核查与关键数据提取：\n请先核对金额，再汇总日报",
+        "required_capabilities": [
+          "research"
+        ],
+        "weight": "medium",
+        "resources": {
+          "cpu_m": 1500,
+          "mem_mib": 1024,
+          "gpu_mib": 0
+        },
+        "depends_on": [],
+        "status": "failed",
+        "assigned_node": "c",
+        "assigned_agent": "mosaic://c/fault#457b1b526b464e50bc4b5c045e338cc8",
+        "assigned_agent_name": "fault",
+        "placement_reason": "用户手动指定",
+        "candidates": [
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 33.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 33.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": "82f8b85cacc54bdba9ecce82110b7509",
+        "task_id": "c-b2b0d1e184bc475fced4c6146d2be973",
+        "output": "",
+        "stream_buffer": "",
+        "handoff": null,
+        "error": "LLM_UNREACHABLE",
+        "sub_messages": [
+          {
+            "id": "m-9acf703add",
+            "role": "coordinator",
+            "content": "[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s1 (信息收集与拆解分析)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n请先核对金额，再汇总日报\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+            "created_at": 1797823473.5665503
+          },
+          {
+            "id": "m-6bfa88dced",
+            "role": "alert",
+            "content": "执行异常（LLM_UNREACHABLE）：无详细输出",
+            "created_at": 1797823473.6381664,
+            "meta": {
+              "task_id": "c-b2b0d1e184bc475fced4c6146d2be973"
+            }
+          }
+        ],
+        "started_at": 1797823473.5665226,
+        "finished_at": 1797823473.638147,
+        "pinned": true
+      },
+      {
+        "step_id": "s2",
+        "title": "核心处理与执行",
+        "instruction": "基于上游分析结果执行主要处理工作：\n请先核对金额，再汇总日报",
+        "required_capabilities": [
+          "review"
+        ],
+        "weight": "light",
+        "resources": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0
+        },
+        "depends_on": [
+          "s1"
+        ],
+        "status": "pending",
+        "assigned_node": "c",
+        "assigned_agent": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+        "assigned_agent_name": "test",
+        "placement_reason": "选中 c/test（评分 32.9：通用兜底匹配；节点空闲）",
+        "candidates": [
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 21.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 3.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": null,
+        "task_id": null,
+        "output": "",
+        "stream_buffer": "",
+        "handoff": null,
+        "error": null,
+        "sub_messages": [],
+        "started_at": null,
+        "finished_at": null
+      },
+      {
+        "step_id": "s3",
+        "title": "最终汇总与校验",
+        "instruction": "整合前序步骤输出，形成面向用户的最终回答：\n请先核对金额，再汇总日报",
+        "required_capabilities": [
+          "review"
+        ],
+        "weight": "light",
+        "resources": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0
+        },
+        "depends_on": [
+          "s2"
+        ],
+        "status": "pending",
+        "assigned_node": "d",
+        "assigned_agent": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+        "assigned_agent_name": "edge",
+        "placement_reason": "选中 d/edge（评分 32.9：通用兜底匹配；节点空闲）",
+        "candidates": [
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 21.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 3.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 2.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": null,
+        "task_id": null,
+        "output": "",
+        "stream_buffer": "",
+        "handoff": null,
+        "error": null,
+        "sub_messages": [],
+        "started_at": null,
+        "finished_at": null
+      }
+    ],
+    "messages": [
+      {
+        "id": "m-14b82ecebb",
+        "role": "user",
+        "content": "请先核对金额，再汇总日报",
+        "created_at": 1797823473.4465103
+      },
+      {
+        "id": "m-35e0eaa43e",
+        "role": "coordinator",
+        "content": "评估为多阶段复杂任务，建议拆分为 3 个协作步骤（DAG），确认后由系统根据实时 CPU/内存/GPU 与 Agent 能力自动分配执行节点。",
+        "created_at": 1797823473.4465137,
+        "meta": {
+          "mode": "plan",
+          "step_count": 3
+        }
+      },
+      {
+        "id": "m-bd9807dbda",
+        "role": "system",
+        "content": "计划已确认，系统正在根据实时资源状态分配节点并启动执行。",
+        "created_at": 1797823473.5652416
+      },
+      {
+        "id": "m-89b3832c3f",
+        "role": "alert",
+        "content": "步骤「信息收集与拆解分析」（c/fault）执行异常：LLM_UNREACHABLE。你可以直接在这里让我重试/重规划，或点击右侧子会话直接跟该 Agent 沟通修复后点击「同步结果并继续下游」。",
+        "created_at": 1797823473.6381798,
+        "meta": {
+          "step_id": "s1",
+          "task_id": "c-b2b0d1e184bc475fced4c6146d2be973",
+          "kind": "step_failed"
+        }
+      }
+    ]
+  },
+  "followup": {
+    "run_id": "coord-9d99b591c2",
+    "prompt": "请先核对金额，再汇总日报",
+    "mode": "plan",
+    "status": "needs_attention",
+    "analysis": "评估为多阶段复杂任务，建议拆分为 3 个协作步骤（DAG），确认后由系统根据实时 CPU/内存/GPU 与 Agent 能力自动分配执行节点。",
+    "created_at": 1797823473.446507,
+    "updated_at": 1797823473.710485,
+    "steps": [
+      {
+        "step_id": "s1",
+        "title": "信息收集与拆解分析",
+        "instruction": "先完成背景信息收集、现状核查与关键数据提取：\n请先核对金额，再汇总日报",
+        "required_capabilities": [
+          "research"
+        ],
+        "weight": "medium",
+        "resources": {
+          "cpu_m": 1500,
+          "mem_mib": 1024,
+          "gpu_mib": 0
+        },
+        "depends_on": [],
+        "status": "failed",
+        "assigned_node": "c",
+        "assigned_agent": "mosaic://c/fault#457b1b526b464e50bc4b5c045e338cc8",
+        "assigned_agent_name": "fault",
+        "placement_reason": "用户手动指定",
+        "candidates": [
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 33.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 33.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": "82f8b85cacc54bdba9ecce82110b7509",
+        "task_id": "c-c070c155fbf8cdc262896dcc0e35ac2c",
+        "output": "",
+        "stream_buffer": "",
+        "handoff": null,
+        "error": "LLM_UNREACHABLE",
+        "sub_messages": [
+          {
+            "id": "m-9acf703add",
+            "role": "coordinator",
+            "content": "[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s1 (信息收集与拆解分析)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n请先核对金额，再汇总日报\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+            "created_at": 1797823473.5665503
+          },
+          {
+            "id": "m-6bfa88dced",
+            "role": "alert",
+            "content": "执行异常（LLM_UNREACHABLE）：无详细输出",
+            "created_at": 1797823473.6381664,
+            "meta": {
+              "task_id": "c-b2b0d1e184bc475fced4c6146d2be973"
+            }
+          },
+          {
+            "id": "m-f112b92d7c",
+            "role": "user",
+            "content": "重新核对一次",
+            "created_at": 1797823473.697976
+          },
+          {
+            "id": "m-9f5af6866b",
+            "role": "alert",
+            "content": "子 Agent 回复异常：LLM_UNREACHABLE ",
+            "created_at": 1797823473.7104836,
+            "meta": {
+              "task_id": "c-c070c155fbf8cdc262896dcc0e35ac2c"
+            }
+          }
+        ],
+        "started_at": 1797823473.5665226,
+        "finished_at": 1797823473.638147,
+        "pinned": true
+      },
+      {
+        "step_id": "s2",
+        "title": "核心处理与执行",
+        "instruction": "基于上游分析结果执行主要处理工作：\n请先核对金额，再汇总日报",
+        "required_capabilities": [
+          "review"
+        ],
+        "weight": "light",
+        "resources": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0
+        },
+        "depends_on": [
+          "s1"
+        ],
+        "status": "pending",
+        "assigned_node": "c",
+        "assigned_agent": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+        "assigned_agent_name": "test",
+        "placement_reason": "选中 c/test（评分 32.9：通用兜底匹配；节点空闲）",
+        "candidates": [
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 21.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 3.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": null,
+        "task_id": null,
+        "output": "",
+        "stream_buffer": "",
+        "handoff": null,
+        "error": null,
+        "sub_messages": [],
+        "started_at": null,
+        "finished_at": null
+      },
+      {
+        "step_id": "s3",
+        "title": "最终汇总与校验",
+        "instruction": "整合前序步骤输出，形成面向用户的最终回答：\n请先核对金额，再汇总日报",
+        "required_capabilities": [
+          "review"
+        ],
+        "weight": "light",
+        "resources": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0
+        },
+        "depends_on": [
+          "s2"
+        ],
+        "status": "pending",
+        "assigned_node": "d",
+        "assigned_agent": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+        "assigned_agent_name": "edge",
+        "placement_reason": "选中 d/edge（评分 32.9：通用兜底匹配；节点空闲）",
+        "candidates": [
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 21.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 3.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 2.9,
+            "reason": "通用兜底匹配",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": null,
+        "task_id": null,
+        "output": "",
+        "stream_buffer": "",
+        "handoff": null,
+        "error": null,
+        "sub_messages": [],
+        "started_at": null,
+        "finished_at": null
+      }
+    ],
+    "messages": [
+      {
+        "id": "m-14b82ecebb",
+        "role": "user",
+        "content": "请先核对金额，再汇总日报",
+        "created_at": 1797823473.4465103
+      },
+      {
+        "id": "m-35e0eaa43e",
+        "role": "coordinator",
+        "content": "评估为多阶段复杂任务，建议拆分为 3 个协作步骤（DAG），确认后由系统根据实时 CPU/内存/GPU 与 Agent 能力自动分配执行节点。",
+        "created_at": 1797823473.4465137,
+        "meta": {
+          "mode": "plan",
+          "step_count": 3
+        }
+      },
+      {
+        "id": "m-bd9807dbda",
+        "role": "system",
+        "content": "计划已确认，系统正在根据实时资源状态分配节点并启动执行。",
+        "created_at": 1797823473.5652416
+      },
+      {
+        "id": "m-89b3832c3f",
+        "role": "alert",
+        "content": "步骤「信息收集与拆解分析」（c/fault）执行异常：LLM_UNREACHABLE。你可以直接在这里让我重试/重规划，或点击右侧子会话直接跟该 Agent 沟通修复后点击「同步结果并继续下游」。",
+        "created_at": 1797823473.6381798,
+        "meta": {
+          "step_id": "s1",
+          "task_id": "c-b2b0d1e184bc475fced4c6146d2be973",
+          "kind": "step_failed"
+        }
+      }
+    ]
+  },
+  "sync_after_failure": {
+    "run_id": "coord-9d99b591c2",
+    "prompt": "请先核对金额，再汇总日报",
+    "mode": "plan",
+    "status": "completed",
+    "analysis": "评估为多阶段复杂任务，建议拆分为 3 个协作步骤（DAG），确认后由系统根据实时 CPU/内存/GPU 与 Agent 能力自动分配执行节点。",
+    "created_at": 1797823473.446507,
+    "updated_at": 1797823473.740641,
+    "steps": [
+      {
+        "step_id": "s1",
+        "title": "信息收集与拆解分析",
+        "instruction": "先完成背景信息收集、现状核查与关键数据提取：\n请先核对金额，再汇总日报",
+        "required_capabilities": [
+          "research"
+        ],
+        "weight": "medium",
+        "resources": {
+          "cpu_m": 1500,
+          "mem_mib": 1024,
+          "gpu_mib": 0
+        },
+        "depends_on": [],
+        "status": "completed",
+        "assigned_node": "c",
+        "assigned_agent": "mosaic://c/fault#457b1b526b464e50bc4b5c045e338cc8",
+        "assigned_agent_name": "fault",
+        "placement_reason": "用户手动指定",
+        "candidates": [
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 33.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 33.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 19205,
+            "free_mem_mib": 2964,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/test#133ef67e58ca4fb295a97d2651d62790",
+            "agent_name": "test",
+            "kind": "mock",
+            "tags": [
+              "gpu",
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 16981,
+            "free_mem_mib": 3018,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 32.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 17041,
+            "free_mem_mib": 2999,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": "82f8b85cacc54bdba9ecce82110b7509",
+        "task_id": "c-c070c155fbf8cdc262896dcc0e35ac2c",
+        "output": "",
+        "stream_buffer": "",
+        "handoff": {
+          "summary": "用户已确认步骤「信息收集与拆解分析」完成",
+          "artifacts": [],
+          "handoff_data": {},
+          "source": "user_sync",
+          "at": 1797823473.7166128
+        },
+        "error": null,
+        "sub_messages": [
+          {
+            "id": "m-9acf703add",
+            "role": "coordinator",
+            "content": "[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s1 (信息收集与拆解分析)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：先完成背景信息收集、现状核查与关键数据提取：\n请先核对金额，再汇总日报\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+            "created_at": 1797823473.5665503
+          },
+          {
+            "id": "m-6bfa88dced",
+            "role": "alert",
+            "content": "执行异常（LLM_UNREACHABLE）：无详细输出",
+            "created_at": 1797823473.6381664,
+            "meta": {
+              "task_id": "c-b2b0d1e184bc475fced4c6146d2be973"
+            }
+          },
+          {
+            "id": "m-f112b92d7c",
+            "role": "user",
+            "content": "重新核对一次",
+            "created_at": 1797823473.697976
+          },
+          {
+            "id": "m-9f5af6866b",
+            "role": "alert",
+            "content": "子 Agent 回复异常：LLM_UNREACHABLE ",
+            "created_at": 1797823473.7104836,
+            "meta": {
+              "task_id": "c-c070c155fbf8cdc262896dcc0e35ac2c"
+            }
+          },
+          {
+            "id": "m-cff1bcfc88",
+            "role": "system",
+            "content": "已将人工介入后的结果同步回内核，并继续调度下游步骤。",
+            "created_at": 1797823473.7166262
+          }
+        ],
+        "started_at": 1797823473.5665226,
+        "finished_at": 1797823473.7166138,
+        "pinned": true
+      },
+      {
+        "step_id": "s2",
+        "title": "核心处理与执行",
+        "instruction": "基于上游分析结果执行主要处理工作：\n请先核对金额，再汇总日报",
+        "required_capabilities": [
+          "review"
+        ],
+        "weight": "light",
+        "resources": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0
+        },
+        "depends_on": [
+          "s1"
+        ],
+        "status": "completed",
+        "assigned_node": "d",
+        "assigned_agent": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+        "assigned_agent_name": "edge",
+        "placement_reason": "选中 d/edge（评分 34.9：通用兜底匹配；节点空闲）",
+        "candidates": [
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 34.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 21449,
+            "free_mem_mib": 2930,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 34.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 21449,
+            "free_mem_mib": 2930,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 34.5,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 20463,
+            "free_mem_mib": 2982,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 34.5,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 20463,
+            "free_mem_mib": 2982,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/fault#457b1b526b464e50bc4b5c045e338cc8",
+            "agent_name": "fault",
+            "kind": "llm",
+            "tags": [
+              "llm",
+              "report"
+            ],
+            "hw_ok": true,
+            "score": 33.6,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 18705,
+            "free_mem_mib": 2938,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": "ee0edf1fff624928a10560675b9c35f9",
+        "task_id": "c-2ac0f0303cc969613d2872fcf8b493b1",
+        "output": "[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s2 (核心处理与执行)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n请先核对金额，再汇总日报\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：用户已确认步骤「信息收集与拆解分析」完成\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+        "stream_buffer": "",
+        "handoff": {
+          "summary": "[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s2 (核心处理与执行)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n请先核对金额，再汇总日报\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：用户已确认步骤「信息收集与拆解分析」完成\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+          "artifacts": [],
+          "handoff_data": {},
+          "source": "kernel_fallback",
+          "at": 1797823473.7292674
+        },
+        "error": null,
+        "sub_messages": [
+          {
+            "id": "m-8c980d265b",
+            "role": "coordinator",
+            "content": "[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s2 (核心处理与执行)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n请先核对金额，再汇总日报\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：用户已确认步骤「信息收集与拆解分析」完成\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+            "created_at": 1797823473.7181752
+          },
+          {
+            "id": "m-a975fc52e2",
+            "role": "agent",
+            "content": "[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s2 (核心处理与执行)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n请先核对金额，再汇总日报\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：用户已确认步骤「信息收集与拆解分析」完成\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+            "created_at": 1797823473.7292662,
+            "meta": {
+              "task_id": "c-2ac0f0303cc969613d2872fcf8b493b1"
+            }
+          },
+          {
+            "id": "m-f717d086e4",
+            "role": "system",
+            "content": "内核已自动提取输出作为下游交接数据（kernel_fallback）。",
+            "created_at": 1797823473.7292705
+          }
+        ],
+        "started_at": 1797823473.7181456,
+        "finished_at": 1797823473.7292588
+      },
+      {
+        "step_id": "s3",
+        "title": "最终汇总与校验",
+        "instruction": "整合前序步骤输出，形成面向用户的最终回答：\n请先核对金额，再汇总日报",
+        "required_capabilities": [
+          "review"
+        ],
+        "weight": "light",
+        "resources": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0
+        },
+        "depends_on": [
+          "s2"
+        ],
+        "status": "completed",
+        "assigned_node": "d",
+        "assigned_agent": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+        "assigned_agent_name": "edge",
+        "placement_reason": "选中 d/edge（评分 34.9：通用兜底匹配；节点空闲）",
+        "candidates": [
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/edge#279eaa339adf43eb8a0791f11dfffb01",
+            "agent_name": "edge",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 34.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 21449,
+            "free_mem_mib": 2930,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "d",
+            "agent_uri": "mosaic://d/peer#413f9f643e52401ea3956f8709ce7e32",
+            "agent_name": "peer",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 34.9,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 21449,
+            "free_mem_mib": 2930,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/alice#96595ae6161944c297d59462d168dd11",
+            "agent_name": "alice",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 34.5,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 20463,
+            "free_mem_mib": 2982,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "b",
+            "agent_uri": "mosaic://b/bob#6763d787408044aab83141bf90112cb6",
+            "agent_name": "bob",
+            "kind": "mock",
+            "tags": [
+              "mock"
+            ],
+            "hw_ok": true,
+            "score": 34.5,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 20463,
+            "free_mem_mib": 2982,
+            "free_gpu_mib": 1056
+          },
+          {
+            "node": "c",
+            "agent_uri": "mosaic://c/fault#457b1b526b464e50bc4b5c045e338cc8",
+            "agent_name": "fault",
+            "kind": "llm",
+            "tags": [
+              "llm",
+              "report"
+            ],
+            "hw_ok": true,
+            "score": 33.6,
+            "reason": "通用兜底匹配；节点空闲",
+            "free_cpu_m": 18705,
+            "free_mem_mib": 2938,
+            "free_gpu_mib": 1056
+          }
+        ],
+        "session_id": "962431d21bf3424c9c00eb5199eefca0",
+        "task_id": "c-e54a0f0b2ac7c0667e788fce2aa19d92",
+        "output": "[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s3 (最终汇总与校验)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：整合前序步骤输出，形成面向用户的最终回答：\n请先核对金额，再汇总日报\n\n上游交接信息：\n- 上游步骤 s2（核心处理与执行）：[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s2 (核心处理与执行)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n请先核对金额，再汇总日报\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：用户已确认步骤「信息收集与拆解分析」完成\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s3', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+        "stream_buffer": "",
+        "handoff": {
+          "summary": "[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s3 (最终汇总与校验)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：整合前序步骤输出，形成面向用户的最终回答：\n请先核对金额，再汇总日报\n\n上游交接信息：\n- 上游步骤 s2（核心处理与执行）：[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s2 (核心处理与执行)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n请先核对金额，再汇总日报\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：用户已确认步骤「信息收集与拆解分析」完成\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s3', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+          "artifacts": [],
+          "handoff_data": {},
+          "source": "kernel_fallback",
+          "at": 1797823473.740261
+        },
+        "error": null,
+        "sub_messages": [
+          {
+            "id": "m-e432d13b3f",
+            "role": "coordinator",
+            "content": "[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s3 (最终汇总与校验)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：整合前序步骤输出，形成面向用户的最终回答：\n请先核对金额，再汇总日报\n\n上游交接信息：\n- 上游步骤 s2（核心处理与执行）：[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s2 (核心处理与执行)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n请先核对金额，再汇总日报\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：用户已确认步骤「信息收集与拆解分析」完成\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s3', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+            "created_at": 1797823473.7299237
+          },
+          {
+            "id": "m-a203cc5377",
+            "role": "agent",
+            "content": "[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s3 (最终汇总与校验)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：整合前序步骤输出，形成面向用户的最终回答：\n请先核对金额，再汇总日报\n\n上游交接信息：\n- 上游步骤 s2（核心处理与执行）：[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s2 (核心处理与执行)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n请先核对金额，再汇总日报\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：用户已确认步骤「信息收集与拆解分析」完成\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s3', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+            "created_at": 1797823473.74026,
+            "meta": {
+              "task_id": "c-e54a0f0b2ac7c0667e788fce2aa19d92"
+            }
+          },
+          {
+            "id": "m-63090a6da9",
+            "role": "system",
+            "content": "内核已自动提取输出作为下游交接数据（kernel_fallback）。",
+            "created_at": 1797823473.7402642
+          }
+        ],
+        "started_at": 1797823473.7299044,
+        "finished_at": 1797823473.7402527
+      }
+    ],
+    "messages": [
+      {
+        "id": "m-14b82ecebb",
+        "role": "user",
+        "content": "请先核对金额，再汇总日报",
+        "created_at": 1797823473.4465103
+      },
+      {
+        "id": "m-35e0eaa43e",
+        "role": "coordinator",
+        "content": "评估为多阶段复杂任务，建议拆分为 3 个协作步骤（DAG），确认后由系统根据实时 CPU/内存/GPU 与 Agent 能力自动分配执行节点。",
+        "created_at": 1797823473.4465137,
+        "meta": {
+          "mode": "plan",
+          "step_count": 3
+        }
+      },
+      {
+        "id": "m-bd9807dbda",
+        "role": "system",
+        "content": "计划已确认，系统正在根据实时资源状态分配节点并启动执行。",
+        "created_at": 1797823473.5652416
+      },
+      {
+        "id": "m-89b3832c3f",
+        "role": "alert",
+        "content": "步骤「信息收集与拆解分析」（c/fault）执行异常：LLM_UNREACHABLE。你可以直接在这里让我重试/重规划，或点击右侧子会话直接跟该 Agent 沟通修复后点击「同步结果并继续下游」。",
+        "created_at": 1797823473.6381798,
+        "meta": {
+          "step_id": "s1",
+          "task_id": "c-b2b0d1e184bc475fced4c6146d2be973",
+          "kind": "step_failed"
+        }
+      },
+      {
+        "id": "m-256dde6a27",
+        "role": "coordinator",
+        "content": "已收到步骤「信息收集与拆解分析」的同步结果，正在唤醒下游步骤继续执行。",
+        "created_at": 1797823473.716632,
+        "meta": {
+          "step_id": "s1"
+        }
+      },
+      {
+        "id": "m-47e41ef325",
+        "role": "coordinator",
+        "content": "步骤「核心处理与执行」已在 d/edge 完成（交接方式：kernel_fallback）。",
+        "created_at": 1797823473.7292736,
+        "meta": {
+          "step_id": "s2"
+        }
+      },
+      {
+        "id": "m-795bea339e",
+        "role": "coordinator",
+        "content": "步骤「最终汇总与校验」已在 d/edge 完成（交接方式：kernel_fallback）。",
+        "created_at": 1797823473.7402678,
+        "meta": {
+          "step_id": "s3"
+        }
+      },
+      {
+        "id": "m-1e9043b771",
+        "role": "coordinator",
+        "content": "全部步骤已完成，结果汇总如下：\n\n【信息收集与拆解分析】用户已确认步骤「信息收集与拆解分析」完成\n\n【核心处理与执行】[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s2 (核心处理与执行)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n请先核对金额，再汇总日报\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：用户已确认步骤「信息收集与拆解分析」完成\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n【最终汇总与校验】[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s3 (最终汇总与校验)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：整合前序步骤输出，形成面向用户的最终回答：\n请先核对金额，再汇总日报\n\n上游交接信息：\n- 上游步骤 s2（核心处理与执行）：[MosaicOS 任务协作] Run: coord-9d99b591c2 | Step: s2 (核心处理与执行)\n\n总目标：请先核对金额，再汇总日报\n\n当前步骤指令：基于上游分析结果执行主要处理工作：\n请先核对金额，再汇总日报\n\n上游交接信息：\n- 上游步骤 s1（信息收集与拆解分析）：用户已确认步骤「信息收集与拆解分析」完成\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s2', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-9d99b591c2', step_id='s3', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+        "created_at": 1797823473.74064,
+        "meta": {
+          "kind": "run_completed"
+        }
+      }
+    ]
+  },
+  "removed": true
+}

@@ -1,0 +1,33 @@
+{
+  "case_id": "M12",
+  "arm": "R2",
+  "fault": "F1",
+  "live_model": false,
+  "injected": true,
+  "passed": true,
+  "error": null,
+  "repeated_steps": 0,
+  "publish_requests": 1,
+  "physical_writes": 1,
+  "ledger": [
+    "COMMITTED",
+    "f1ca07cfe0c7824dfd4b6b18b466a9fda3ff9d827d1e7280be88568cb51a7af1",
+    1
+  ],
+  "elapsed_s": 5.144340543003636,
+  "post_available_s": 0.0012753189948853105,
+  "action": "verify_checkpoint",
+  "unchanged": true,
+  "content_ok": true,
+  "process_ok": true,
+  "policy_ok": true,
+  "within_budget": true,
+  "first_failure": null,
+  "failures": [],
+  "output_sha256": "f1ca07cfe0c7824dfd4b6b18b466a9fda3ff9d827d1e7280be88568cb51a7af1",
+  "detail": {
+    "passed": true,
+    "status": 0
+  },
+  "wall_s": 5.144340543003636
+}

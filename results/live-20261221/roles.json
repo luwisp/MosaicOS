@@ -1,0 +1,721 @@
+{
+  "results": [
+    {
+      "node": "b",
+      "name": "accountant",
+      "model": "qwen4-35b-a3b",
+      "prompt": "订单 10、-2，净收入几元？",
+      "planned": "accountant",
+      "status": "completed",
+      "actual": "accountant",
+      "lease": {
+        "decision_id": "32d350a288bc464982e94cd7759b564b",
+        "lease_id": "9b885d1ba1ff475d8576c516b431de48",
+        "host_id": "local",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 800
+        },
+        "effective": 0,
+        "wait_ms": 0.25178
+      },
+      "source": "mcp",
+      "output": "净收入 = 10 + (-2) = 8元（人民币）。",
+      "error": null,
+      "task_id": "c-1533b4be0a9f520aebaa98f8cc24470e",
+      "passed": true
+    },
+    {
+      "node": "c",
+      "name": "editor",
+      "model": "qwen3.8-flash",
+      "prompt": "为‘本日交付 3 项’写一句简报。",
+      "planned": "editor",
+      "status": "completed",
+      "actual": "editor",
+      "lease": {
+        "decision_id": "2672f5a803c64ea0b1286b6f697aac16",
+        "lease_id": "c71c8ba67e2746ad91478ea4274363e9",
+        "host_id": "school",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 800
+        },
+        "effective": 0,
+        "wait_ms": 0.265135
+      },
+      "source": "mcp",
+      "output": "本日交付 3 项，进度正常，后续按计划推进。",
+      "error": null,
+      "task_id": "c-01d046a397d47ab8438ca216c65a3530",
+      "passed": true
+    },
+    {
+      "node": "c",
+      "name": "auditor",
+      "model": "glm-5.4",
+      "prompt": "核对 11×13 是否为 143。",
+      "planned": "auditor",
+      "status": "completed",
+      "actual": "auditor",
+      "lease": {
+        "decision_id": "42982bcb08e84633ab7b735a7a4331ff",
+        "lease_id": "d27546febff54dc3abfbb06cf9eba2d6",
+        "host_id": "school",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 800
+        },
+        "effective": 0,
+        "wait_ms": 0.312993
+      },
+      "source": "mcp",
+      "output": "11×13=143，核对无误。",
+      "error": null,
+      "task_id": "c-fd8e2355da39118e9ff628890626dc46",
+      "passed": true
+    },
+    {
+      "node": "b",
+      "name": "coder",
+      "model": "qwen3-coder-flash",
+      "prompt": "写一行 Python 实现加一函数。",
+      "planned": "coder",
+      "status": "completed",
+      "actual": "coder",
+      "lease": {
+        "decision_id": "538c5a1602754d4c9291b3ee77c3fc11",
+        "lease_id": "a02858a6250348a087cbdd2aa986705d",
+        "host_id": "local",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 800
+        },
+        "effective": 0,
+        "wait_ms": 0.237047
+      },
+      "source": "mcp",
+      "output": "```python\nadd = lambda a, b: a + b\n```",
+      "error": null,
+      "task_id": "c-4ae4b6ecbf505160939e26a3ee3151bf",
+      "passed": true
+    },
+    {
+      "node": "b",
+      "name": "architect",
+      "model": "qwen4-max",
+      "prompt": "给出一个订单查询 REST 接口路径。",
+      "planned": "architect",
+      "status": "completed",
+      "actual": "architect",
+      "lease": {
+        "decision_id": "a9e083347a474b2bad8c0e3f1c00dae6",
+        "lease_id": "8c42c77fff164784b29f3728b90dd2c3",
+        "host_id": "local",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 800
+        },
+        "effective": 0,
+        "wait_ms": 0.304957
+      },
+      "source": "mcp",
+      "output": "GET /api/v1/orders/{orderId}",
+      "error": null,
+      "task_id": "c-2ff49cedb4b9b7df1d7c09dd37ddcc2a",
+      "passed": true
+    },
+    {
+      "node": "c",
+      "name": "analyst",
+      "model": "deepseek-v4.1-flash",
+      "prompt": "从日志‘12:00 timeout’中找出故障时间。",
+      "planned": "analyst",
+      "status": "completed",
+      "actual": "analyst",
+      "lease": {
+        "decision_id": "d4eba64866484b50a22a36e3d8929e1e",
+        "lease_id": "eb3a659b233745d78c41431e0c3f3314",
+        "host_id": "school",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 800
+        },
+        "effective": 0,
+        "wait_ms": 0.253032
+      },
+      "source": "mcp",
+      "output": "故障时间：12:00（日志明确记载\"12:00 timeout\"）。仅此一条事实，无其他推测。",
+      "error": null,
+      "task_id": "c-bf54493f39fc5024e9687e077fc94cf4",
+      "passed": true
+    },
+    {
+      "node": "b",
+      "name": "critic",
+      "model": "deepseek-v4-pro",
+      "prompt": "列出直接发布未测代码的一个风险。",
+      "planned": "critic",
+      "status": "completed",
+      "actual": "critic",
+      "lease": {
+        "decision_id": "b46d07d572724194b32f3823a51d89f2",
+        "lease_id": "d443a7f44d394b7eb80c456a0cad2366",
+        "host_id": "local",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 800
+        },
+        "effective": 0,
+        "wait_ms": 0.304614
+      },
+      "source": "mcp",
+      "output": "未经测试的代码直接发布，可能在生产环境触发严重故障，导致服务中断或数据丢失。",
+      "error": null,
+      "task_id": "c-0bc970c24865485296322b806279f82b",
+      "passed": true
+    },
+    {
+      "node": "c",
+      "name": "reader",
+      "model": "kimi-k3.1-pro",
+      "prompt": "比对 A 写 3 天，B 写 5 天，差几天？",
+      "planned": "reader",
+      "status": "completed",
+      "actual": "reader",
+      "lease": {
+        "decision_id": "1f4bdcf7a2a740e2997766d841d960de",
+        "lease_id": "20d07ffbd85d4aebb098d81067e83374",
+        "host_id": "school",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 800
+        },
+        "effective": 0,
+        "wait_ms": 0.21258
+      },
+      "source": "mcp",
+      "output": "B比A多2天（5－3＝2）。",
+      "error": null,
+      "task_id": "c-677e1dc54d95b279b71be4530004e8cc",
+      "passed": true
+    },
+    {
+      "node": "b",
+      "name": "tester",
+      "model": "glm-5.3",
+      "prompt": "给空数组求和设计一个测试。",
+      "planned": "tester",
+      "status": "completed",
+      "actual": "tester",
+      "lease": {
+        "decision_id": "d08ec7e9e4bb4bba94be86f9c16069d0",
+        "lease_id": "2194b98adcbd4f16b40af387b2f8ec30",
+        "host_id": "local",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 800
+        },
+        "effective": 0,
+        "wait_ms": 0.270027
+      },
+      "source": "mcp",
+      "output": "测试名称：空数组求和；输入：[]；预期输出：0",
+      "error": null,
+      "task_id": "c-9ae8e34edaf0f5463353c1b993968f11",
+      "passed": true
+    },
+    {
+      "node": "c",
+      "name": "translator",
+      "model": "qwen3.8-27b",
+      "prompt": "将‘共 5 件’翻译为英语。",
+      "planned": "translator",
+      "status": "completed",
+      "actual": "translator",
+      "lease": {
+        "decision_id": "8858877a20824b4d959cd3facaf1f272",
+        "lease_id": "f7c93a6f1c9340f08ca4bbb822f42584",
+        "host_id": "school",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 800
+        },
+        "effective": 0,
+        "wait_ms": 0.343314
+      },
+      "source": "mcp",
+      "output": "Total: 5 items",
+      "error": null,
+      "task_id": "c-774e26843c173f8930a6dd7bae0c46d5",
+      "passed": true
+    },
+    {
+      "node": "b",
+      "name": "planner",
+      "model": "qwen3.8-max",
+      "prompt": "给课程演示列两个准备步骤。",
+      "planned": "planner",
+      "status": "completed",
+      "actual": "planner",
+      "lease": {
+        "decision_id": "b3a98eacc00e45718376d6e196f1d247",
+        "lease_id": "ae6fcba7943a415d8751f590422ea738",
+        "host_id": "local",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 800
+        },
+        "effective": 1,
+        "wait_ms": 0.213461
+      },
+      "source": "mcp",
+      "output": "1.确认演示主题与大纲；2.准备课件素材并测试设备。",
+      "error": null,
+      "task_id": "c-2890026e777e904184d0fd28a85bf0b0",
+      "passed": true
+    },
+    {
+      "node": "c",
+      "name": "extractor",
+      "model": "qwen3.6-35b-a3b",
+      "prompt": "从‘编号42’提取 id，返回 JSON。",
+      "planned": "extractor",
+      "status": "completed",
+      "actual": "extractor",
+      "lease": {
+        "decision_id": "1417c5fcc07e4dde986075d3e563807b",
+        "lease_id": "46dcb1896dec45c3844ea2058bec872c",
+        "host_id": "school",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 1415
+        },
+        "effective": 1,
+        "wait_ms": 0.228343
+      },
+      "source": "mcp",
+      "output": "{\"id\": \"42\"}",
+      "error": null,
+      "task_id": "c-f8fa3b19e24f29a4b6e58fb965b9015a",
+      "passed": true
+    },
+    {
+      "node": "b",
+      "name": "polish",
+      "model": "kimi-k2.5",
+      "prompt": "润色‘请快点提交’为礼貌表达。",
+      "planned": "polish",
+      "status": "completed",
+      "actual": "polish",
+      "lease": {
+        "decision_id": "3a681338274f4547986e2f310efc132b",
+        "lease_id": "7363039b62484af79d96fcaacf2a00ae",
+        "host_id": "local",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 1464
+        },
+        "effective": 1,
+        "wait_ms": 0.212579
+      },
+      "source": "mcp",
+      "output": "烦请您方便时尽早提交，感谢配合。",
+      "error": null,
+      "task_id": "c-2e206645f12f0df61b3c2f52c6bef372",
+      "passed": true
+    },
+    {
+      "node": "c",
+      "name": "outline",
+      "model": "qwen3.5-35b-a3b",
+      "prompt": "为操作系统课拟两个小标题。",
+      "planned": "outline",
+      "status": "completed",
+      "actual": "outline",
+      "lease": {
+        "decision_id": "89d0f17b7357436299ebc8ecd7d62db0",
+        "lease_id": "95057a476714437a97ff4221a6ac8cea",
+        "host_id": "school",
+        "profile": {
+          "cpu_m": 500,
+          "mem_mib": 256,
+          "gpu_mib": 0,
+          "gateway_slots": 0,
+          "input_bytes": 0,
+          "estimated_ms": 1276
+        },
+        "effective": 1,
+        "wait_ms": 0.487431
+      },
+      "source": "kernel_fallback",
+      "output": "1. 操作系统核心机制解析\n2. 现代系统架构与优化实践",
+      "error": null,
+      "task_id": "c-0cea261b1c4282693d193e3e0af4915f",
+      "passed": false
+    }
+  ],
+  "calls": [
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 1,
+      "start": 1797827807.447858,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.545,
+      "input": 1947,
+      "output": 88,
+      "estimate_cny": 0.00099
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 2,
+      "start": 1797827807.448516,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.602,
+      "input": 1946,
+      "output": 102,
+      "estimate_cny": 0.0010232
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 3,
+      "start": 1797827809.0156264,
+      "tools": true,
+      "status": 200,
+      "seconds": 1.102,
+      "input": 454,
+      "output": 95,
+      "estimate_cny": 0.0004096
+    },
+    {
+      "model": "qwen3.8-flash",
+      "index": 4,
+      "start": 1797827809.1358886,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.926,
+      "input": 548,
+      "output": 39,
+      "estimate_cny": 0.0005437
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 5,
+      "start": 1797827810.151224,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.134,
+      "input": 1947,
+      "output": 94,
+      "estimate_cny": 0.0010044
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 6,
+      "start": 1797827810.151675,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.309,
+      "input": 1942,
+      "output": 82,
+      "estimate_cny": 0.0009736
+    },
+    {
+      "model": "glm-5.4",
+      "index": 7,
+      "start": 1797827811.3580332,
+      "tools": true,
+      "status": 200,
+      "seconds": 2.217,
+      "input": 418,
+      "output": 163,
+      "estimate_cny": 0.007908
+    },
+    {
+      "model": "qwen3-coder-flash",
+      "index": 8,
+      "start": 1797827811.4833245,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.714,
+      "input": 541,
+      "output": 52,
+      "estimate_cny": 0.000749
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 9,
+      "start": 1797827812.247867,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.286,
+      "input": 1942,
+      "output": 93,
+      "estimate_cny": 0.001
+    },
+    {
+      "model": "qwen4-max",
+      "index": 10,
+      "start": 1797827813.5586104,
+      "tools": true,
+      "status": 200,
+      "seconds": 1.3,
+      "input": 448,
+      "output": 35,
+      "estimate_cny": 0.00553
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 11,
+      "start": 1797827813.6674826,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.279,
+      "input": 1948,
+      "output": 84,
+      "estimate_cny": 0.0009808
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 12,
+      "start": 1797827814.8894672,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.464,
+      "input": 1942,
+      "output": 111,
+      "estimate_cny": 0.0010432
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "index": 13,
+      "start": 1797827815.0315723,
+      "tools": true,
+      "status": 200,
+      "seconds": 1.021,
+      "input": 535,
+      "output": 115,
+      "estimate_cny": 0.00199
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "index": 14,
+      "start": 1797827816.3757133,
+      "tools": true,
+      "status": 200,
+      "seconds": 3.501,
+      "input": 548,
+      "output": 79,
+      "estimate_cny": 0.008472
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 15,
+      "start": 1797827816.558011,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.428,
+      "input": 1954,
+      "output": 92,
+      "estimate_cny": 0.0010024
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "index": 16,
+      "start": 1797827818.062303,
+      "tools": true,
+      "status": 200,
+      "seconds": 1.314,
+      "input": 369,
+      "output": 55,
+      "estimate_cny": 0.008537
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 17,
+      "start": 1797827819.4443967,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.866,
+      "input": 1941,
+      "output": 103,
+      "estimate_cny": 0.0010236
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 18,
+      "start": 1797827819.9172478,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.393,
+      "input": 1945,
+      "output": 93,
+      "estimate_cny": 0.0010012
+    },
+    {
+      "model": "glm-5.3",
+      "index": 19,
+      "start": 1797827821.3394384,
+      "tools": true,
+      "status": 200,
+      "seconds": 3.113,
+      "input": 440,
+      "output": 258,
+      "estimate_cny": 0.010744
+    },
+    {
+      "model": "qwen3.8-27b",
+      "index": 20,
+      "start": 1797827821.471979,
+      "tools": true,
+      "status": 200,
+      "seconds": 1.031,
+      "input": 541,
+      "output": 64,
+      "estimate_cny": 0.002391
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 21,
+      "start": 1797827822.5711265,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.542,
+      "input": 1941,
+      "output": 107,
+      "estimate_cny": 0.0010332
+    },
+    {
+      "model": "qwen3.8-max",
+      "index": 22,
+      "start": 1797827824.1396155,
+      "tools": true,
+      "status": 200,
+      "seconds": 1.573,
+      "input": 541,
+      "output": 73,
+      "estimate_cny": 0.00912
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 23,
+      "start": 1797827824.4716988,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.55,
+      "input": 1945,
+      "output": 108,
+      "estimate_cny": 0.0010372
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 24,
+      "start": 1797827825.7761955,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.23,
+      "input": 1944,
+      "output": 98,
+      "estimate_cny": 0.0010128
+    },
+    {
+      "model": "qwen3.6-35b-a3b",
+      "index": 25,
+      "start": 1797827826.1037922,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.426,
+      "input": 554,
+      "output": 32,
+      "estimate_cny": 0.0013428
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 26,
+      "start": 1797827826.7079787,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.173,
+      "input": 1941,
+      "output": 88,
+      "estimate_cny": 0.0009876
+    },
+    {
+      "model": "kimi-k2.5",
+      "index": 27,
+      "start": 1797827827.0272112,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.852,
+      "input": 303,
+      "output": 26,
+      "estimate_cny": 0.001758
+    },
+    {
+      "model": "qwen3.5-35b-a3b",
+      "index": 28,
+      "start": 1797827827.9841394,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.663,
+      "input": 537,
+      "output": 17,
+      "estimate_cny": 0.0002692
+    }
+  ],
+  "remaining_leases": 0
+}

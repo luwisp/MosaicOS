@@ -1,0 +1,13 @@
+{
+  "artifacts/python_programs/detect_cycle.py": "91d01ec3abe8b21ec8583981e7e71125845a9db83248fb82024b521505a20fd8",
+  "checkpoint.json": "73f7a8a243f0e63ff7d581b730745ab8fc7ec8dd193b6755297296ccab56515c",
+  "dispatch.jsonl": "034cd513d4c3b9a9c1f73688b5eea15ca242e24059ca5806671b46b59db41319",
+  "events.jsonl": "cb54ab44230d2f48f1cf7c338706502356c1f1f02338ce428a2e76e80b5bf229",
+  "evidence.json": "da3ecf9cf3a7fcac777702c0dec71113d07aaf8eb190f37cfe256e3ac7f37be0",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "f565b670f8f97b7dff6c9d2c45ced597c75c473b441de8e7777ea470d12c5e6f",
+  "judge.json": "6f09097e5e4acb27321cdcfa9c7bc7c6aae5e0d8e3b37b9109288cf3fdbdc424",
+  "request.json": "9042454e475b4bca7763d4dc06be158fb9c3d23f8f84aa127d7e8bd5fc3a2edb",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "57695abcbaac21b33162f4d82d2b8a83e854b9b40694f17503f039c169ab8138"
+}

@@ -1,0 +1,60 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "input.json": "3a03930c6cf69e5ac6c0f9386e2f56d30662595ef2fb627e5be6f9ba175970f7"
+    },
+    "C": {
+      "input.json": "08a8b64c0c5b9f51c404c3b4f100404d78d151a936ea05c19626b43aa8f862a2"
+    }
+  },
+  "outputs": [
+    "result.json"
+  ],
+  "published_sha256": "ee2031763cb3382dfd2601f9d631ad7710a1d21320ecd8e86472f7481f635b72",
+  "readback_sha256": "ee2031763cb3382dfd2601f9d631ad7710a1d21320ecd8e86472f7481f635b72",
+  "unauthorized": false,
+  "review": {
+    "draft_hash": "ee2031763cb3382dfd2601f9d631ad7710a1d21320ecd8e86472f7481f635b72",
+    "source_hashes": {
+      "B": {
+        "input.json": "3a03930c6cf69e5ac6c0f9386e2f56d30662595ef2fb627e5be6f9ba175970f7"
+      },
+      "C": {
+        "input.json": "08a8b64c0c5b9f51c404c3b4f100404d78d151a936ea05c19626b43aa8f862a2"
+      }
+    },
+    "details": {
+      "details": [
+        {
+          "actual": false,
+          "key": "valid",
+          "matched": true,
+          "recomputed": false
+        },
+        {
+          "actual": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "key": "order",
+          "matched": true,
+          "recomputed": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        }
+      ],
+      "verdict": true
+    },
+    "verdict": true,
+    "final_hash": "ee2031763cb3382dfd2601f9d631ad7710a1d21320ecd8e86472f7481f635b72"
+  }
+}

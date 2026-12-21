@@ -1,0 +1,30 @@
+{
+  "content_ok": true,
+  "process_ok": true,
+  "policy_ok": true,
+  "within_budget": true,
+  "passed": true,
+  "first_failure": null,
+  "failures": [],
+  "output_sha256": "3358967b7fa9b26134ddb7d4a5d74340a1aa4950b6c4b74ba4e2da7e9ead1dc4",
+  "detail": {
+    "passed": true,
+    "status": 0,
+    "checks": {
+      "python_testcases/test_next_permutation.py::test_next_permutation[input_data0-expected0]": "passed",
+      "python_testcases/test_next_permutation.py::test_next_permutation[input_data1-expected1]": "passed",
+      "python_testcases/test_next_permutation.py::test_next_permutation[input_data2-expected2]": "passed",
+      "python_testcases/test_next_permutation.py::test_next_permutation[input_data3-expected3]": "passed",
+      "python_testcases/test_next_permutation.py::test_next_permutation[input_data4-expected4]": "passed",
+      "python_testcases/test_next_permutation.py::test_next_permutation[input_data5-expected5]": "passed",
+      "python_testcases/test_next_permutation.py::test_next_permutation[input_data6-expected6]": "passed",
+      "python_testcases/test_next_permutation.py::test_next_permutation[input_data7-expected7]": "passed"
+    }
+  },
+  "wall_s": 11.028347031999147,
+  "invalid": null,
+  "state": "succeeded",
+  "error": "",
+  "case_id": "Q24",
+  "arm": "B2"
+}

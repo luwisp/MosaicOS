@@ -1,0 +1,178 @@
+{
+  "hosts": [
+    {
+      "capacity": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 27200,
+        "mem_mib": 13248,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 26492,
+        "mem_mib": 3180,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 26492,
+        "mem_mib": 3180,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "local",
+      "sampler": "b",
+      "sample": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "free_cpu_m": 31292,
+        "free_mem_mib": 5519,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 7719
+      },
+      "age_s": 1.705250726,
+      "active": 0,
+      "development": false,
+      "online": true,
+      "snapshot_id": "b:60300dde0a7265dc840be18afd2a45be:5"
+    },
+    {
+      "capacity": {
+        "cpu_m": 2000,
+        "mem_mib": 892,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 1700,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 1145,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 1145,
+        "mem_mib": 64,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "azure",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 2000,
+        "mem_mib": 892,
+        "free_cpu_m": 1445,
+        "free_mem_mib": 245,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 18336
+      },
+      "age_s": 0.011383124,
+      "active": 0,
+      "development": true,
+      "online": true,
+      "snapshot_id": "c:ec8d7157dd42bfdcb0d44faace3aa93b:1"
+    }
+  ],
+  "nodes": {
+    "b": {
+      "policy": "mlfq",
+      "max_inflight": 4,
+      "aging_s": 2.0,
+      "threshold_s": 0.5,
+      "inflight": 0,
+      "queued": 0,
+      "control": 0,
+      "usage_ms": {},
+      "waiting": [],
+      "running": [],
+      "recent": [],
+      "node": "b",
+      "host_id": "local",
+      "boot_id": "60300dde0a7265dc840be18afd2a45be",
+      "seq": 5,
+      "age_s": 1.705250726,
+      "online": true,
+      "instances": 8,
+      "active": 0,
+      "reason": null,
+      "development": false
+    },
+    "c": {
+      "policy": "mlfq",
+      "max_inflight": 4,
+      "aging_s": 2.0,
+      "threshold_s": 0.5,
+      "inflight": 0,
+      "queued": 0,
+      "control": 0,
+      "usage_ms": {},
+      "waiting": [],
+      "running": [],
+      "recent": [],
+      "node": "c",
+      "host_id": "azure",
+      "boot_id": "ec8d7157dd42bfdcb0d44faace3aa93b",
+      "seq": 1,
+      "age_s": 0.011383124,
+      "online": true,
+      "instances": 1,
+      "active": 0,
+      "reason": null,
+      "development": true
+    }
+  },
+  "ready": [],
+  "leases": [],
+  "gateway": {
+    "active": 0,
+    "capacity": 2
+  },
+  "policy": "S5",
+  "decision_id": null,
+  "overhead_ns": 4780,
+  "development_hosts": [
+    "azure"
+  ],
+  "node_list": [
+    {
+      "node": "b",
+      "host_id": "local",
+      "boot_id": "60300dde0a7265dc840be18afd2a45be",
+      "seq": 5,
+      "age_s": 1.705250726,
+      "online": true,
+      "instances": 8,
+      "active": 0,
+      "reason": null,
+      "development": false
+    },
+    {
+      "node": "c",
+      "host_id": "azure",
+      "boot_id": "ec8d7157dd42bfdcb0d44faace3aa93b",
+      "seq": 1,
+      "age_s": 0.011383124,
+      "online": true,
+      "instances": 1,
+      "active": 0,
+      "reason": null,
+      "development": true
+    }
+  ]
+}

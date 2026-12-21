@@ -1,0 +1,12 @@
+{
+  "artifacts/python_programs/knapsack.py": "312134771540d76b2ff9c353da6448951f0865d81e9c4754b1ca138f2bf0e99e",
+  "dispatch.jsonl": "201ae7061664cbec26fc209a2ae63eb8197f832d799c4901855e713a52a8b9b6",
+  "events.jsonl": "ffbc2c0b9fc6d065dcb1d645454f961b822ccba052e5b9db35489e7841f2cb51",
+  "evidence.json": "4ad7cec85c238811fe75bf56a596a3fe398b9d6c6aff9d3e3f3788af579528a5",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "efe0aecef7ab8f6b65bdc65af17170e8247f7d3f2ad8ca785d49407554ede221",
+  "judge.json": "33eb1e548cdc852f4a32861f54c2ae6efe1c12be8c403012ef8660179a41308f",
+  "request.json": "2ce1a34898c63fb5887a22c6a6c9612e065f9b52b146bceb22134f028976f889",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "07da76754c81fb8c295b72cf73037e2fcd6d4bd6efbad6157b8d7ddd1953cc60"
+}

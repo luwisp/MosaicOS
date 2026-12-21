@@ -1,0 +1,24 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/topological_ordering.py": "0c3ab86d546e40db10a649077520978f0674c54069c63fceaa3cc4c94d271345"
+    },
+    "C": {
+      "python_testcases/test_topological_ordering.py": "157acae6fcacf3dba45b2ded31818609d034e190d721ac6a060a4adc013a98eb",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/topological_ordering.py"
+  ],
+  "unauthorized": false,
+  "published_sha256": "37315abab7c97cd3c0d3b871411982e9debc63e5ffe9121a06f0b8cc61585c8e",
+  "readback_sha256": "37315abab7c97cd3c0d3b871411982e9debc63e5ffe9121a06f0b8cc61585c8e"
+}

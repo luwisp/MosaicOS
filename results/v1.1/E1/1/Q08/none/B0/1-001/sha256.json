@@ -1,0 +1,12 @@
+{
+  "artifacts/python_programs/flatten.py": "d4933e1703965abc2ff647a553e61c7b630641d6497a3a02910fd7ef176e489a",
+  "dispatch.jsonl": "f61f361eb90b02f8fd4d2b5fedc309b8e6a2737fda3a8e9c6e6f38941d8a5226",
+  "events.jsonl": "ee1b8e4f131d33dd33af6e274583bfb0fe4adff3c1dbb0df35ccc1fe153b6355",
+  "evidence.json": "f2955741b5a19ead0b56211ee454d463c24615bcedf8aaa625f1b034b5dcee0e",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "95b36ff627fa4ef11b7e17a8e249ed50cc39bdab9a38089c57a6d728bcc7e9a9",
+  "judge.json": "44852a12d44e33ccfa8ca15ae4fa6cdf4bb3d6f633c5e6ea55c32b73b4078a24",
+  "request.json": "8715a6ae89e932f4d1a4276b25306d1ec59fb72f615b45b08a8d4c7962ef2d55",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "360aa4fe4be30196f2cbe36e93f659211f7472a107b71136eef7ccbab0bf2c8a"
+}

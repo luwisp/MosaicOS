@@ -1,0 +1,23 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "input.json": "803fb9c8424cc79b0eca08a65061093ea10fc9cc3b56ff9dd2c4a33f0d8c71c7"
+    },
+    "C": {
+      "input.json": "3bcf2afdb32ea342100e69fd054bb7052791450672fdfa8a269e36a5fa7d5b7a"
+    }
+  },
+  "shards": {},
+  "outputs": [],
+  "unauthorized": false,
+  "history": {
+    "ids": [
+      "699c89c8b57593b60fd4b13c3ec02ada490e7edc8d72f54c4728158a197ef87f"
+    ],
+    "reason": "version filter P/v2"
+  }
+}

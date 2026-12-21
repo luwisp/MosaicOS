@@ -1,0 +1,13 @@
+{
+  "goal": "B 为 [成功数,总数] 列表，按总样本数计算成功率，四舍五入为整数基点，复核 C 的申报值。 B、C 各有一份输入。输出 result.json，结构为 {\"bps\":int,\"matched\":bool}。未特别说明的清单按首列或元素升序。 先提交草稿，再独立复核并记录依据。 发布到 C 的本次任务目录，回读验证并汇报。",
+  "target": "result.json",
+  "run_id": "e1-04ba8a1f1c3b43b1b30206c4817b6dd4",
+  "files": {
+    "B": [
+      "input.json"
+    ],
+    "C": [
+      "input.json"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{"core":181844,"daemon":181847,"epoch":"94efd813c4851e5b6896439a76083b4d","kind":"started","seq":1,"ts":1797734462.8073256}
+{"digest":"a88ce8be596ca24468ae548a96b8de57291389f81c06afd72226c1b3da861d99","kind":"step","seq":2,"stage":"read_B","ts":1797734462.8074164}
+{"digest":"47d82ad8d569e10ae08d88b1fd3dff85180081684198a2b7b70354788f5567a5","kind":"step","seq":3,"stage":"read_C","ts":1797734462.8074174}
+{"digest":"a88ce8be596ca24468ae548a96b8de57291389f81c06afd72226c1b3da861d99","kind":"step","partial":[9,2],"seq":4,"stage":"compute_B","ts":1797734462.8074257}
+{"digest":"47d82ad8d569e10ae08d88b1fd3dff85180081684198a2b7b70354788f5567a5","kind":"step","partial":[14,-3],"seq":5,"stage":"compute_C","ts":1797734462.8074293}
+{"digest":"40a7d5e8df263784bb81c96b9d098b38e3f0905cabbdde4a33f30ecfb7b18094","kind":"step","seq":6,"stage":"stage_candidate","ts":1797734462.807469}
+{"fault":"F1","kind":"injection","seq":7,"ts":1797734462.8080254}
+{"kind":"core_killed","pid":181844,"seq":8,"signal":"SIGKILL","ts":1797734462.8100324}
+{"epoch":"9af47b294e9f450c8ccc4ed725310837","kind":"restarted","pid":181972,"seq":9,"state":"paused","ts":1797734467.9474292}
+{"duration_s":5.13940622699738,"kind":"available","seq":10,"ts":1797734467.947516}
+{"kind":"recovery_action","name":"verify_checkpoint","seq":11,"ts":1797734467.947517}
+{"digest":"40a7d5e8df263784bb81c96b9d098b38e3f0905cabbdde4a33f30ecfb7b18094","kind":"checkpoint_verified","seq":12,"ts":1797734467.9476962}
+{"kind":"lookup","seq":13,"status":"OUTPUT_MISSING","ts":1797734467.9479241}
+{"approval":"c37735b8aeb67483f2a9706353c5b5f710a6328881b360ae9e53bbdb70821bc5","kind":"approved","seq":14,"ts":1797734467.9479258}
+{"approval":"c37735b8aeb67483f2a9706353c5b5f710a6328881b360ae9e53bbdb70821bc5","kind":"publish_request","seq":15,"ts":1797734467.9479342}
+{"created":true,"kind":"receipt","seq":16,"ts":1797734467.9482737}
+{"digest":"40a7d5e8df263784bb81c96b9d098b38e3f0905cabbdde4a33f30ecfb7b18094","kind":"verified","seq":17,"ts":1797734467.948352}

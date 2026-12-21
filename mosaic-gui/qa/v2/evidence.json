@@ -1,0 +1,3507 @@
+[
+  {
+    "width": 1440,
+    "height": 900,
+    "runs": [
+      {
+        "id": "62f4b84fabfd476bae5062099bf117a1",
+        "state": "preview",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 0,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "0690ca113ce06836eea97c6a9e3b95f3effba433c3835b877e943a0a032af6c9",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s2",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s3",
+            "orders.latest",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s4",
+            "orders.totals",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s5",
+            "report.compose",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            null,
+            "pending",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "62f4b84fabfd476bae5062099bf117a1",
+        "state": "preview",
+        "revision": 2,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 0,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "aa2ce8c73bbc2dd36e47cfb26c0cd9e4205d7876486987f4b5224f96f3548c7d",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s2",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s3",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s4",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s5",
+            "orders.latest",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s8",
+            "text.count",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s9",
+            "text.count",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s10",
+            "text.merge",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s6",
+            "orders.totals",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s7",
+            "orders.refunds",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s11",
+            "text.top",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s12",
+            "report.compose",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            null,
+            "pending",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "62f4b84fabfd476bae5062099bf117a1",
+        "state": "completed",
+        "revision": 2,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 13,
+          "output_tokens": 0,
+          "transfer_bytes": 183
+        },
+        "error": null,
+        "plan_hash": "aa2ce8c73bbc2dd36e47cfb26c0cd9e4205d7876486987f4b5224f96f3548c7d",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "c0e7c4d56e874594aefa8cd1b9c34fc3"
+          ],
+          [
+            "s2",
+            "read.shard",
+            "c",
+            "passed",
+            "bec12b7d52ab45f2a4d16085bc493704"
+          ],
+          [
+            "s3",
+            "read.shard",
+            "b",
+            "passed",
+            "77c929955efe4850bb9c3b9547995e4a"
+          ],
+          [
+            "s4",
+            "read.shard",
+            "c",
+            "passed",
+            "559e4de5cf78427da15d3847b4a4b1ce"
+          ],
+          [
+            "s5",
+            "orders.latest",
+            "c",
+            "passed",
+            "3cb1ff7848774108bf22da7a8835dc28"
+          ],
+          [
+            "s8",
+            "text.count",
+            "b",
+            "passed",
+            "b0a5f165a77545de9dd68ff33413e049"
+          ],
+          [
+            "s9",
+            "text.count",
+            "c",
+            "passed",
+            "99645d4939e643448e2908956ab12cc2"
+          ],
+          [
+            "s10",
+            "text.merge",
+            "b",
+            "passed",
+            "d45f77be6d29455d81bc9594253b5ddc"
+          ],
+          [
+            "s6",
+            "orders.totals",
+            "c",
+            "passed",
+            "5aa9c2e86e5440348e9261bf57cade73"
+          ],
+          [
+            "s7",
+            "orders.refunds",
+            "c",
+            "passed",
+            "7dfd462178844d0e9b543cb2b2fbe841"
+          ],
+          [
+            "s11",
+            "text.top",
+            "b",
+            "passed",
+            "93c7ae7f4bdb4f9fb04e91203fdb8271"
+          ],
+          [
+            "s12",
+            "report.compose",
+            "c",
+            "passed",
+            "c10b304ac9694631a774f4e22d1da11d"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "c",
+            "passed",
+            "5318498fcba24a36ab4ab08c980c71eb"
+          ]
+        ],
+        "artifacts": [
+          {
+            "name": "result.json",
+            "aid": "result.json",
+            "sha256": "65cbcb190df59e6854248ac305d31a5ee8f215514e12da591e8a5c077a1e972d",
+            "size": 124,
+            "mode": "private"
+          }
+        ]
+      },
+      {
+        "id": "3c3fbc4880a84b8aa0e06c9e7a69b20f",
+        "state": "needs_input",
+        "revision": 0,
+        "events": [
+          1,
+          2
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 0,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": {
+          "code": "NEEDS_INPUT",
+          "message": "请补充附件：整数列表"
+        },
+        "steps": [],
+        "artifacts": []
+      },
+      {
+        "id": "3c3fbc4880a84b8aa0e06c9e7a69b20f",
+        "state": "completed",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 5,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "7c7c09bf1f35c2ee815f3b630428a8683522d5c80b775bbc289e03c593b67c68",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "cb1af2b52b7c4fb1a6d26a117356ee2d"
+          ],
+          [
+            "s2",
+            "numbers.partial",
+            "b",
+            "passed",
+            "21eff02abf734c818727abe632d0ec1b"
+          ],
+          [
+            "s3",
+            "numbers.reduce",
+            "b",
+            "passed",
+            "466c4b4b3a6748b28b8a03b42737e6f5"
+          ],
+          [
+            "s4",
+            "answer",
+            "b",
+            "passed",
+            "c2df5a6e7d5b462a8acce9a65ad968c6"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "b",
+            "passed",
+            "da591fa5e7e04a9a8fbeeafc60751a97"
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "1e8bfc0382b7472885ebf7eea859256b",
+        "state": "wait_approval",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 7,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "0817bafd73702b7beba6ed1ad61c8fe601788e75c293cd517a065b3cf81ba475",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "cf7f54ebd4144d4a9a49f244c942b12e"
+          ],
+          [
+            "s2",
+            "numbers.partial",
+            "b",
+            "passed",
+            "2300fb3f9e63487a942f8577e4d780fb"
+          ],
+          [
+            "s3",
+            "numbers.reduce",
+            "b",
+            "passed",
+            "b70ba3a898b94322ac9e5467620a6f62"
+          ],
+          [
+            "s4",
+            "report.compose",
+            "b",
+            "passed",
+            "be0257602242430da07117296255d11b"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "b",
+            "passed",
+            "605c543269b84951a4043f3287abe129"
+          ],
+          [
+            "system_artifact_prepare",
+            "artifact.prepare",
+            "b",
+            "passed",
+            "25a7fb31df774c6b80e8a27805a6ca17"
+          ],
+          [
+            "system_gate",
+            "gate",
+            "core",
+            "blocked",
+            null
+          ],
+          [
+            "system_commit",
+            "commit",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "system_readback",
+            "readback",
+            null,
+            "pending",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "1e8bfc0382b7472885ebf7eea859256b",
+        "state": "failed",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 7,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": {
+          "code": "DENIED",
+          "message": "用户拒绝共享新建"
+        },
+        "plan_hash": "0817bafd73702b7beba6ed1ad61c8fe601788e75c293cd517a065b3cf81ba475",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "cf7f54ebd4144d4a9a49f244c942b12e"
+          ],
+          [
+            "s2",
+            "numbers.partial",
+            "b",
+            "passed",
+            "2300fb3f9e63487a942f8577e4d780fb"
+          ],
+          [
+            "s3",
+            "numbers.reduce",
+            "b",
+            "passed",
+            "b70ba3a898b94322ac9e5467620a6f62"
+          ],
+          [
+            "s4",
+            "report.compose",
+            "b",
+            "passed",
+            "be0257602242430da07117296255d11b"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "b",
+            "passed",
+            "605c543269b84951a4043f3287abe129"
+          ],
+          [
+            "system_artifact_prepare",
+            "artifact.prepare",
+            "b",
+            "passed",
+            "25a7fb31df774c6b80e8a27805a6ca17"
+          ],
+          [
+            "system_gate",
+            "gate",
+            "core",
+            "failed",
+            null
+          ],
+          [
+            "system_commit",
+            "commit",
+            null,
+            "cancelled",
+            null
+          ],
+          [
+            "system_readback",
+            "readback",
+            null,
+            "cancelled",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "b70f687a317341b680cd7fb13759700b",
+        "state": "wait_approval",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 7,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "2fa1023b429d5e7a63c5070f25f2ad7dead9d6d4f03ad4dafea8cbe4b34bb591",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "94348e0d4cfd4f3fb3d6c6e6acfbcf51"
+          ],
+          [
+            "s2",
+            "numbers.partial",
+            "b",
+            "passed",
+            "0b412d755caf4181bf74baccc86a4c24"
+          ],
+          [
+            "s3",
+            "numbers.reduce",
+            "b",
+            "passed",
+            "a00ac541b7ac4ceb819b3db42773b12f"
+          ],
+          [
+            "s4",
+            "report.compose",
+            "b",
+            "passed",
+            "ee8eb78cd0444f9dbeaf81f44b2a4953"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "b",
+            "passed",
+            "c97c47776054469d8e4c7f0e91ef6e23"
+          ],
+          [
+            "system_artifact_prepare",
+            "artifact.prepare",
+            "b",
+            "passed",
+            "21891e897c524ff98d3067ec479d30d6"
+          ],
+          [
+            "system_gate",
+            "gate",
+            "core",
+            "blocked",
+            null
+          ],
+          [
+            "system_commit",
+            "commit",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "system_readback",
+            "readback",
+            null,
+            "pending",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "b70f687a317341b680cd7fb13759700b",
+        "state": "completed",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 9,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "2fa1023b429d5e7a63c5070f25f2ad7dead9d6d4f03ad4dafea8cbe4b34bb591",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "94348e0d4cfd4f3fb3d6c6e6acfbcf51"
+          ],
+          [
+            "s2",
+            "numbers.partial",
+            "b",
+            "passed",
+            "0b412d755caf4181bf74baccc86a4c24"
+          ],
+          [
+            "s3",
+            "numbers.reduce",
+            "b",
+            "passed",
+            "a00ac541b7ac4ceb819b3db42773b12f"
+          ],
+          [
+            "s4",
+            "report.compose",
+            "b",
+            "passed",
+            "ee8eb78cd0444f9dbeaf81f44b2a4953"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "b",
+            "passed",
+            "c97c47776054469d8e4c7f0e91ef6e23"
+          ],
+          [
+            "system_artifact_prepare",
+            "artifact.prepare",
+            "b",
+            "passed",
+            "21891e897c524ff98d3067ec479d30d6"
+          ],
+          [
+            "system_gate",
+            "gate",
+            "core",
+            "passed",
+            null
+          ],
+          [
+            "system_commit",
+            "commit",
+            "b",
+            "passed",
+            "b4625a3677b54b6388ffb9ffc955bb14"
+          ],
+          [
+            "system_readback",
+            "readback",
+            "b",
+            "passed",
+            "ba02d309f980419aaf5a681ee6b8faf3"
+          ]
+        ],
+        "artifacts": [
+          {
+            "name": "approved.json",
+            "aid": "approved.json",
+            "sha256": "50701ca70893ca73d0538e75d08df2b8e9ab31baaec806291c0ef667b209332d",
+            "size": 10,
+            "mode": "shared"
+          }
+        ]
+      },
+      {
+        "id": "7665d88dfd7f4e8a9fc79cb2bde91d2d",
+        "state": "running",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 1,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "dfc4182cc5e5d6157a718302ab54d40b70574df2a3561c421ed23d91416fb99b",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            null,
+            "blocked",
+            "6e1da91aca0b4f0db5106eb4c6bca365"
+          ],
+          [
+            "s2",
+            "orders.latest",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s3",
+            "orders.totals",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s4",
+            "answer",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            null,
+            "pending",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "7665d88dfd7f4e8a9fc79cb2bde91d2d",
+        "state": "cancelled",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 1,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "dfc4182cc5e5d6157a718302ab54d40b70574df2a3561c421ed23d91416fb99b",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            null,
+            "cancelled",
+            "6e1da91aca0b4f0db5106eb4c6bca365"
+          ],
+          [
+            "s2",
+            "orders.latest",
+            null,
+            "cancelled",
+            null
+          ],
+          [
+            "s3",
+            "orders.totals",
+            null,
+            "cancelled",
+            null
+          ],
+          [
+            "s4",
+            "answer",
+            null,
+            "cancelled",
+            null
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            null,
+            "cancelled",
+            null
+          ]
+        ],
+        "artifacts": []
+      }
+    ],
+    "downloads": [
+      {
+        "name": "result.json",
+        "sha256": "65cbcb190df59e6854248ac305d31a5ee8f215514e12da591e8a5c077a1e972d"
+      },
+      {
+        "name": "approved.json",
+        "sha256": "50701ca70893ca73d0538e75d08df2b8e9ab31baaec806291c0ef667b209332d"
+      }
+    ],
+    "resumes": [
+      {
+        "path": "/hub/v1/runs/62f4b84fabfd476bae5062099bf117a1/events",
+        "after": "3"
+      }
+    ],
+    "failures": [],
+    "screenshots": [
+      "1440-goal.png",
+      "1440-preview.png",
+      "1440-lanes.png",
+      "1440-answer.png",
+      "1440-approval.png",
+      "1440-blocked.png",
+      "1440-devices.png",
+      "1440-archive.png",
+      "1440-receipt.png"
+    ],
+    "viewerStatus": 403,
+    "shared": {
+      "approved.json": "50701ca70893ca73d0538e75d08df2b8e9ab31baaec806291c0ef667b209332d"
+    }
+  },
+  {
+    "width": 1280,
+    "height": 720,
+    "runs": [
+      {
+        "id": "959a5896bb9a4ec681950ea50935898b",
+        "state": "preview",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 0,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "7c79f12bab31608a22c73cd37eca05f99228f9d18ceba9764b23e12de0387f70",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s2",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s3",
+            "orders.latest",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s4",
+            "orders.totals",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s5",
+            "report.compose",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            null,
+            "pending",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "959a5896bb9a4ec681950ea50935898b",
+        "state": "preview",
+        "revision": 2,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 0,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "34bd319e808545e3e5da64626af4c393e3abd20f545c1ccef5913c6e7290e611",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s2",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s3",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s4",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s5",
+            "orders.latest",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s8",
+            "text.count",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s9",
+            "text.count",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s10",
+            "text.merge",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s6",
+            "orders.totals",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s7",
+            "orders.refunds",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s11",
+            "text.top",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s12",
+            "report.compose",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            null,
+            "pending",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "959a5896bb9a4ec681950ea50935898b",
+        "state": "completed",
+        "revision": 2,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 13,
+          "output_tokens": 0,
+          "transfer_bytes": 183
+        },
+        "error": null,
+        "plan_hash": "34bd319e808545e3e5da64626af4c393e3abd20f545c1ccef5913c6e7290e611",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "37fc1052e568488695f44b5690569f72"
+          ],
+          [
+            "s2",
+            "read.shard",
+            "c",
+            "passed",
+            "73f90efbdb364a3d8f6289008d2da41e"
+          ],
+          [
+            "s3",
+            "read.shard",
+            "b",
+            "passed",
+            "845e6cc623ee4f36b685be10c26ece3d"
+          ],
+          [
+            "s4",
+            "read.shard",
+            "c",
+            "passed",
+            "646969cb57314f368f6c761d373c9fdc"
+          ],
+          [
+            "s5",
+            "orders.latest",
+            "c",
+            "passed",
+            "2f48a7c7cd2c49a785272cb2e258c9d1"
+          ],
+          [
+            "s8",
+            "text.count",
+            "b",
+            "passed",
+            "78caa14532884a2286968b46005ec33d"
+          ],
+          [
+            "s9",
+            "text.count",
+            "c",
+            "passed",
+            "dc317e1c4004433792aeec90e962878e"
+          ],
+          [
+            "s10",
+            "text.merge",
+            "b",
+            "passed",
+            "a562df94a44f4d1cb98d218c88c6e29f"
+          ],
+          [
+            "s6",
+            "orders.totals",
+            "c",
+            "passed",
+            "acc472b586204dea947ab95d907bc89f"
+          ],
+          [
+            "s7",
+            "orders.refunds",
+            "c",
+            "passed",
+            "27c3155980564691b0515e9177d81462"
+          ],
+          [
+            "s11",
+            "text.top",
+            "b",
+            "passed",
+            "7e52692600ab41239b16c379dd837c63"
+          ],
+          [
+            "s12",
+            "report.compose",
+            "c",
+            "passed",
+            "9e8fd353f82343a59ccdf106cb35949a"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "c",
+            "passed",
+            "8443791c312c46a58e163b325073e32d"
+          ]
+        ],
+        "artifacts": [
+          {
+            "name": "result.json",
+            "aid": "result.json",
+            "sha256": "65cbcb190df59e6854248ac305d31a5ee8f215514e12da591e8a5c077a1e972d",
+            "size": 124,
+            "mode": "private"
+          }
+        ]
+      },
+      {
+        "id": "54e48f0861a64eee8586f7d3340868c8",
+        "state": "needs_input",
+        "revision": 0,
+        "events": [
+          1,
+          2
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 0,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": {
+          "code": "NEEDS_INPUT",
+          "message": "请补充附件：整数列表"
+        },
+        "steps": [],
+        "artifacts": []
+      },
+      {
+        "id": "54e48f0861a64eee8586f7d3340868c8",
+        "state": "completed",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 5,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "45dd9c4ce6cc956267d222febb45a89cf58e66d8f7d3fb17b7860dbdc603c311",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "388a980aa899411c84be2f03576f7b12"
+          ],
+          [
+            "s2",
+            "numbers.partial",
+            "b",
+            "passed",
+            "88898e16a5224e69a6ffd1137a26b264"
+          ],
+          [
+            "s3",
+            "numbers.reduce",
+            "b",
+            "passed",
+            "1b008e0860294d1fb5f8070d5bc20c3e"
+          ],
+          [
+            "s4",
+            "answer",
+            "b",
+            "passed",
+            "4a4bf1f9876743298d2efe6eb19063e4"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "b",
+            "passed",
+            "d363afcea9a44550ba375137bbfe322e"
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "67ebd3a832684d88837388139a694afc",
+        "state": "wait_approval",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 7,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "f3848639a6c6f67b2be241e1453488331251b7bfa939b48848f5aea38b7414d2",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "c7afff0293684884ae03cf976d8f7683"
+          ],
+          [
+            "s2",
+            "numbers.partial",
+            "b",
+            "passed",
+            "53340594476e403581cfcf9bcbbe7d64"
+          ],
+          [
+            "s3",
+            "numbers.reduce",
+            "b",
+            "passed",
+            "2415279de7a54cf2a24defe7d2878fde"
+          ],
+          [
+            "s4",
+            "report.compose",
+            "b",
+            "passed",
+            "f6f2309122ce4070bebca204b7292e1c"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "b",
+            "passed",
+            "226f5d56d8f94c0480523498cd0f0160"
+          ],
+          [
+            "system_artifact_prepare",
+            "artifact.prepare",
+            "b",
+            "passed",
+            "1cf9aa5e1b5f4b7ebd8d46c47be42aa7"
+          ],
+          [
+            "system_gate",
+            "gate",
+            "core",
+            "blocked",
+            null
+          ],
+          [
+            "system_commit",
+            "commit",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "system_readback",
+            "readback",
+            null,
+            "pending",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "67ebd3a832684d88837388139a694afc",
+        "state": "failed",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 7,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": {
+          "code": "DENIED",
+          "message": "用户拒绝共享新建"
+        },
+        "plan_hash": "f3848639a6c6f67b2be241e1453488331251b7bfa939b48848f5aea38b7414d2",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "c7afff0293684884ae03cf976d8f7683"
+          ],
+          [
+            "s2",
+            "numbers.partial",
+            "b",
+            "passed",
+            "53340594476e403581cfcf9bcbbe7d64"
+          ],
+          [
+            "s3",
+            "numbers.reduce",
+            "b",
+            "passed",
+            "2415279de7a54cf2a24defe7d2878fde"
+          ],
+          [
+            "s4",
+            "report.compose",
+            "b",
+            "passed",
+            "f6f2309122ce4070bebca204b7292e1c"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "b",
+            "passed",
+            "226f5d56d8f94c0480523498cd0f0160"
+          ],
+          [
+            "system_artifact_prepare",
+            "artifact.prepare",
+            "b",
+            "passed",
+            "1cf9aa5e1b5f4b7ebd8d46c47be42aa7"
+          ],
+          [
+            "system_gate",
+            "gate",
+            "core",
+            "failed",
+            null
+          ],
+          [
+            "system_commit",
+            "commit",
+            null,
+            "cancelled",
+            null
+          ],
+          [
+            "system_readback",
+            "readback",
+            null,
+            "cancelled",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "211d419c6eb044c6b728c0f4244efdd0",
+        "state": "wait_approval",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 7,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "c5da2be9db26ff61d65ed318705c52970f967455f58ed74d526e603495fb05de",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "4a435c56802e485f8d9f739bf83ecf07"
+          ],
+          [
+            "s2",
+            "numbers.partial",
+            "b",
+            "passed",
+            "194572c7453d4d4d8b39da673686014c"
+          ],
+          [
+            "s3",
+            "numbers.reduce",
+            "b",
+            "passed",
+            "504e8499329e41bd834981ca471761a0"
+          ],
+          [
+            "s4",
+            "report.compose",
+            "b",
+            "passed",
+            "858170dcf7fc4731a13b959985ff811a"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "b",
+            "passed",
+            "f0d5d3e59c604a508f43169a9aede5e5"
+          ],
+          [
+            "system_artifact_prepare",
+            "artifact.prepare",
+            "b",
+            "passed",
+            "b586715f0f1f47d2959c87c5b9e3d115"
+          ],
+          [
+            "system_gate",
+            "gate",
+            "core",
+            "blocked",
+            null
+          ],
+          [
+            "system_commit",
+            "commit",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "system_readback",
+            "readback",
+            null,
+            "pending",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "211d419c6eb044c6b728c0f4244efdd0",
+        "state": "completed",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 9,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "c5da2be9db26ff61d65ed318705c52970f967455f58ed74d526e603495fb05de",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "4a435c56802e485f8d9f739bf83ecf07"
+          ],
+          [
+            "s2",
+            "numbers.partial",
+            "b",
+            "passed",
+            "194572c7453d4d4d8b39da673686014c"
+          ],
+          [
+            "s3",
+            "numbers.reduce",
+            "b",
+            "passed",
+            "504e8499329e41bd834981ca471761a0"
+          ],
+          [
+            "s4",
+            "report.compose",
+            "b",
+            "passed",
+            "858170dcf7fc4731a13b959985ff811a"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "b",
+            "passed",
+            "f0d5d3e59c604a508f43169a9aede5e5"
+          ],
+          [
+            "system_artifact_prepare",
+            "artifact.prepare",
+            "b",
+            "passed",
+            "b586715f0f1f47d2959c87c5b9e3d115"
+          ],
+          [
+            "system_gate",
+            "gate",
+            "core",
+            "passed",
+            null
+          ],
+          [
+            "system_commit",
+            "commit",
+            "b",
+            "passed",
+            "92b5ef455d924a039c5d352bb7de125f"
+          ],
+          [
+            "system_readback",
+            "readback",
+            "b",
+            "passed",
+            "83a8ddc7b0764e389b7832117515f889"
+          ]
+        ],
+        "artifacts": [
+          {
+            "name": "approved.json",
+            "aid": "approved.json",
+            "sha256": "50701ca70893ca73d0538e75d08df2b8e9ab31baaec806291c0ef667b209332d",
+            "size": 10,
+            "mode": "shared"
+          }
+        ]
+      },
+      {
+        "id": "2d64f3d86c40490a9effe1100b58830c",
+        "state": "running",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 1,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "629fb001ce0acbd1794b711c4381ac49f3368f628423695cd78de623766c064c",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            null,
+            "blocked",
+            "d2e494da7aad4e19b04122b7a608b809"
+          ],
+          [
+            "s2",
+            "orders.latest",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s3",
+            "orders.totals",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s4",
+            "answer",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            null,
+            "pending",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "2d64f3d86c40490a9effe1100b58830c",
+        "state": "cancelled",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 1,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "629fb001ce0acbd1794b711c4381ac49f3368f628423695cd78de623766c064c",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            null,
+            "cancelled",
+            "d2e494da7aad4e19b04122b7a608b809"
+          ],
+          [
+            "s2",
+            "orders.latest",
+            null,
+            "cancelled",
+            null
+          ],
+          [
+            "s3",
+            "orders.totals",
+            null,
+            "cancelled",
+            null
+          ],
+          [
+            "s4",
+            "answer",
+            null,
+            "cancelled",
+            null
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            null,
+            "cancelled",
+            null
+          ]
+        ],
+        "artifacts": []
+      }
+    ],
+    "downloads": [
+      {
+        "name": "result.json",
+        "sha256": "65cbcb190df59e6854248ac305d31a5ee8f215514e12da591e8a5c077a1e972d"
+      },
+      {
+        "name": "approved.json",
+        "sha256": "50701ca70893ca73d0538e75d08df2b8e9ab31baaec806291c0ef667b209332d"
+      }
+    ],
+    "resumes": [
+      {
+        "path": "/hub/v1/runs/959a5896bb9a4ec681950ea50935898b/events",
+        "after": "3"
+      }
+    ],
+    "failures": [],
+    "screenshots": [
+      "1280-goal.png",
+      "1280-preview.png",
+      "1280-lanes.png",
+      "1280-answer.png",
+      "1280-approval.png",
+      "1280-blocked.png",
+      "1280-devices.png",
+      "1280-archive.png",
+      "1280-receipt.png"
+    ],
+    "viewerStatus": 403,
+    "shared": {
+      "approved.json": "50701ca70893ca73d0538e75d08df2b8e9ab31baaec806291c0ef667b209332d"
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "runs": [
+      {
+        "id": "b6dfd2a815f042798410622d833cbeba",
+        "state": "preview",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 0,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "f109f5263e8a249c9b6c503639d7a00f5adfbb52cd9bab35c4ef63d31ebc114f",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s2",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s3",
+            "orders.latest",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s4",
+            "orders.totals",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s5",
+            "report.compose",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            null,
+            "pending",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "b6dfd2a815f042798410622d833cbeba",
+        "state": "preview",
+        "revision": 2,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 0,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "a92956acd7c81c24ffa187f926a6ea68a0fe3683ece11aa9674582b95cd9bbb4",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s2",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s3",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s4",
+            "read.shard",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s5",
+            "orders.latest",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s8",
+            "text.count",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s9",
+            "text.count",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s10",
+            "text.merge",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s6",
+            "orders.totals",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s7",
+            "orders.refunds",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s11",
+            "text.top",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s12",
+            "report.compose",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            null,
+            "pending",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "b6dfd2a815f042798410622d833cbeba",
+        "state": "completed",
+        "revision": 2,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 13,
+          "output_tokens": 0,
+          "transfer_bytes": 183
+        },
+        "error": null,
+        "plan_hash": "a92956acd7c81c24ffa187f926a6ea68a0fe3683ece11aa9674582b95cd9bbb4",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "2fb2d16246eb495db823683ee97c47bc"
+          ],
+          [
+            "s2",
+            "read.shard",
+            "c",
+            "passed",
+            "c0852adfa8fc405388a350aa3c0cbc30"
+          ],
+          [
+            "s3",
+            "read.shard",
+            "b",
+            "passed",
+            "c7b76bafad1a43c194d65deb1176fa02"
+          ],
+          [
+            "s4",
+            "read.shard",
+            "c",
+            "passed",
+            "582071c981a04a1bba37f463e56b47bc"
+          ],
+          [
+            "s5",
+            "orders.latest",
+            "c",
+            "passed",
+            "c89c9ff438904dee9f1ca7127407abd3"
+          ],
+          [
+            "s8",
+            "text.count",
+            "b",
+            "passed",
+            "6904e0d4067b445a98a2b2c6576237a6"
+          ],
+          [
+            "s9",
+            "text.count",
+            "c",
+            "passed",
+            "837e7987714e4bf88982501fdb54c78d"
+          ],
+          [
+            "s10",
+            "text.merge",
+            "b",
+            "passed",
+            "98dc40da4653431e9e1763b689c03dc7"
+          ],
+          [
+            "s6",
+            "orders.totals",
+            "c",
+            "passed",
+            "01dfc0c22ccb46fdb5f3cf55732ec9fe"
+          ],
+          [
+            "s7",
+            "orders.refunds",
+            "c",
+            "passed",
+            "2a1f69d639d24fb889c48cccc87351a6"
+          ],
+          [
+            "s11",
+            "text.top",
+            "b",
+            "passed",
+            "7202338e3f48441ba00f701352c74b5c"
+          ],
+          [
+            "s12",
+            "report.compose",
+            "c",
+            "passed",
+            "a1d759cc98fc4da1b74d0249534278ce"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "c",
+            "passed",
+            "a003128dda5b49d3aaf606e677c9a900"
+          ]
+        ],
+        "artifacts": [
+          {
+            "name": "result.json",
+            "aid": "result.json",
+            "sha256": "65cbcb190df59e6854248ac305d31a5ee8f215514e12da591e8a5c077a1e972d",
+            "size": 124,
+            "mode": "private"
+          }
+        ]
+      },
+      {
+        "id": "4b3b485a34434c4989756705e1156905",
+        "state": "needs_input",
+        "revision": 0,
+        "events": [
+          1,
+          2
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 0,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": {
+          "code": "NEEDS_INPUT",
+          "message": "请补充附件：整数列表"
+        },
+        "steps": [],
+        "artifacts": []
+      },
+      {
+        "id": "4b3b485a34434c4989756705e1156905",
+        "state": "completed",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 5,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "3b3bee6c4cdad6949ba8c1d4bcb782801d29a5e3c449381421f69fee06c0d210",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "cdff3b57e9424fe3a786938128c48ee4"
+          ],
+          [
+            "s2",
+            "numbers.partial",
+            "b",
+            "passed",
+            "cb38ddc19a2e4394a0b027b30318d57e"
+          ],
+          [
+            "s3",
+            "numbers.reduce",
+            "b",
+            "passed",
+            "a622ccab95e64761bfcac756ab0335c9"
+          ],
+          [
+            "s4",
+            "answer",
+            "b",
+            "passed",
+            "0f26b62a355d447f82c7c7abb9d5419f"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "b",
+            "passed",
+            "2ebf0a0bf0c44d97ba3a3c66ec979c1b"
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "b40ea5eabf774d278c62bb222ab5d66d",
+        "state": "wait_approval",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 7,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "8ea71cfefdd58134e09d8cb91aeff5a7927f9432262b776d343871f3212782eb",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "5fb0002bcb84463baf17be5b58bb69e2"
+          ],
+          [
+            "s2",
+            "numbers.partial",
+            "b",
+            "passed",
+            "bc452e272f1c4071b9f90ab8273d099a"
+          ],
+          [
+            "s3",
+            "numbers.reduce",
+            "b",
+            "passed",
+            "dc1f73a29a544e1dbcfeb3f3e3560dd1"
+          ],
+          [
+            "s4",
+            "report.compose",
+            "b",
+            "passed",
+            "12abfa3276a24799b4bba3aa6b47afc8"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "b",
+            "passed",
+            "0215fc91a5684778ac0075c1ea5c5e45"
+          ],
+          [
+            "system_artifact_prepare",
+            "artifact.prepare",
+            "b",
+            "passed",
+            "b463faad1ee14187beeae16a92f65461"
+          ],
+          [
+            "system_gate",
+            "gate",
+            "core",
+            "blocked",
+            null
+          ],
+          [
+            "system_commit",
+            "commit",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "system_readback",
+            "readback",
+            null,
+            "pending",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "b40ea5eabf774d278c62bb222ab5d66d",
+        "state": "failed",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 7,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": {
+          "code": "DENIED",
+          "message": "用户拒绝共享新建"
+        },
+        "plan_hash": "8ea71cfefdd58134e09d8cb91aeff5a7927f9432262b776d343871f3212782eb",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "5fb0002bcb84463baf17be5b58bb69e2"
+          ],
+          [
+            "s2",
+            "numbers.partial",
+            "b",
+            "passed",
+            "bc452e272f1c4071b9f90ab8273d099a"
+          ],
+          [
+            "s3",
+            "numbers.reduce",
+            "b",
+            "passed",
+            "dc1f73a29a544e1dbcfeb3f3e3560dd1"
+          ],
+          [
+            "s4",
+            "report.compose",
+            "b",
+            "passed",
+            "12abfa3276a24799b4bba3aa6b47afc8"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "b",
+            "passed",
+            "0215fc91a5684778ac0075c1ea5c5e45"
+          ],
+          [
+            "system_artifact_prepare",
+            "artifact.prepare",
+            "b",
+            "passed",
+            "b463faad1ee14187beeae16a92f65461"
+          ],
+          [
+            "system_gate",
+            "gate",
+            "core",
+            "failed",
+            null
+          ],
+          [
+            "system_commit",
+            "commit",
+            null,
+            "cancelled",
+            null
+          ],
+          [
+            "system_readback",
+            "readback",
+            null,
+            "cancelled",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "ae35e9ee7886468d8d62ebec725531e4",
+        "state": "wait_approval",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 7,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "dead5ce0fa68aca51ea0255ee44308c15af344d7fac59f86a0b9ed1060da9531",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "053990ab802f4468b4955b8a29d1dc9a"
+          ],
+          [
+            "s2",
+            "numbers.partial",
+            "b",
+            "passed",
+            "e3b1905ef4464447bd144015d626beb7"
+          ],
+          [
+            "s3",
+            "numbers.reduce",
+            "b",
+            "passed",
+            "b8eedbbc8c2f4ec9b15cc16befa01588"
+          ],
+          [
+            "s4",
+            "report.compose",
+            "b",
+            "passed",
+            "5f6816401a254856948581d3716fd16c"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "b",
+            "passed",
+            "8a135d801d854b55b8d13c6303091761"
+          ],
+          [
+            "system_artifact_prepare",
+            "artifact.prepare",
+            "b",
+            "passed",
+            "0d8a039941574fc78036c472f8018fd8"
+          ],
+          [
+            "system_gate",
+            "gate",
+            "core",
+            "blocked",
+            null
+          ],
+          [
+            "system_commit",
+            "commit",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "system_readback",
+            "readback",
+            null,
+            "pending",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "ae35e9ee7886468d8d62ebec725531e4",
+        "state": "completed",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 9,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "dead5ce0fa68aca51ea0255ee44308c15af344d7fac59f86a0b9ed1060da9531",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            "b",
+            "passed",
+            "053990ab802f4468b4955b8a29d1dc9a"
+          ],
+          [
+            "s2",
+            "numbers.partial",
+            "b",
+            "passed",
+            "e3b1905ef4464447bd144015d626beb7"
+          ],
+          [
+            "s3",
+            "numbers.reduce",
+            "b",
+            "passed",
+            "b8eedbbc8c2f4ec9b15cc16befa01588"
+          ],
+          [
+            "s4",
+            "report.compose",
+            "b",
+            "passed",
+            "5f6816401a254856948581d3716fd16c"
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            "b",
+            "passed",
+            "8a135d801d854b55b8d13c6303091761"
+          ],
+          [
+            "system_artifact_prepare",
+            "artifact.prepare",
+            "b",
+            "passed",
+            "0d8a039941574fc78036c472f8018fd8"
+          ],
+          [
+            "system_gate",
+            "gate",
+            "core",
+            "passed",
+            null
+          ],
+          [
+            "system_commit",
+            "commit",
+            "b",
+            "passed",
+            "fd1163f10889412298b200b170263a46"
+          ],
+          [
+            "system_readback",
+            "readback",
+            "b",
+            "passed",
+            "f534e8ac445446e8aafbe1a603fc28c8"
+          ]
+        ],
+        "artifacts": [
+          {
+            "name": "approved.json",
+            "aid": "approved.json",
+            "sha256": "50701ca70893ca73d0538e75d08df2b8e9ab31baaec806291c0ef667b209332d",
+            "size": 10,
+            "mode": "shared"
+          }
+        ]
+      },
+      {
+        "id": "57106b997e554d9eaec5e22cc325c32b",
+        "state": "running",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 1,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "0b7c5117d7f2c6cd95fb899cd17ed5eb5fcc490348de06f15b99709ab6e6806e",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            null,
+            "blocked",
+            "3febdd709e1e45909169c2d70b63fb24"
+          ],
+          [
+            "s2",
+            "orders.latest",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s3",
+            "orders.totals",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "s4",
+            "answer",
+            null,
+            "pending",
+            null
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            null,
+            "pending",
+            null
+          ]
+        ],
+        "artifacts": []
+      },
+      {
+        "id": "57106b997e554d9eaec5e22cc325c32b",
+        "state": "cancelled",
+        "revision": 1,
+        "events": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "usage": {
+          "model_calls": 0,
+          "tool_calls": 1,
+          "output_tokens": 0,
+          "transfer_bytes": 0
+        },
+        "error": null,
+        "plan_hash": "0b7c5117d7f2c6cd95fb899cd17ed5eb5fcc490348de06f15b99709ab6e6806e",
+        "steps": [
+          [
+            "s1",
+            "read.shard",
+            null,
+            "cancelled",
+            "3febdd709e1e45909169c2d70b63fb24"
+          ],
+          [
+            "s2",
+            "orders.latest",
+            null,
+            "cancelled",
+            null
+          ],
+          [
+            "s3",
+            "orders.totals",
+            null,
+            "cancelled",
+            null
+          ],
+          [
+            "s4",
+            "answer",
+            null,
+            "cancelled",
+            null
+          ],
+          [
+            "system_verify_data",
+            "verify.data",
+            null,
+            "cancelled",
+            null
+          ]
+        ],
+        "artifacts": []
+      }
+    ],
+    "downloads": [
+      {
+        "name": "result.json",
+        "sha256": "65cbcb190df59e6854248ac305d31a5ee8f215514e12da591e8a5c077a1e972d"
+      },
+      {
+        "name": "approved.json",
+        "sha256": "50701ca70893ca73d0538e75d08df2b8e9ab31baaec806291c0ef667b209332d"
+      }
+    ],
+    "resumes": [
+      {
+        "path": "/hub/v1/runs/b6dfd2a815f042798410622d833cbeba/events",
+        "after": "3"
+      }
+    ],
+    "failures": [],
+    "screenshots": [
+      "390-goal.png",
+      "390-drawer.png",
+      "390-preview.png",
+      "390-lanes.png",
+      "390-answer.png",
+      "390-approval.png",
+      "390-blocked.png",
+      "390-devices.png",
+      "390-archive.png",
+      "390-receipt.png"
+    ],
+    "viewerStatus": 403,
+    "shared": {
+      "approved.json": "50701ca70893ca73d0538e75d08df2b8e9ab31baaec806291c0ef667b209332d"
+    }
+  }
+]

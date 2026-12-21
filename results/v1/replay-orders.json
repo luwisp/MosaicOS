@@ -1,0 +1,648 @@
+{
+  "request_id": "22b016077d9844928e5b81a5d17eb495",
+  "goal": "合并两地订单，按单号去重并复核各地区收入，金额用分。",
+  "workspace_id": "orders",
+  "priority": 1,
+  "placement": "auto",
+  "inputs": {
+    "b": [
+      [
+        "a",
+        "北京",
+        120,
+        1
+      ],
+      [
+        "b",
+        "广州",
+        70,
+        1
+      ]
+    ],
+    "c": [
+      [
+        "a",
+        "北京",
+        150,
+        2
+      ],
+      [
+        "c",
+        "广州",
+        10,
+        1
+      ]
+    ]
+  },
+  "budget": {
+    "wall_s": 180,
+    "model_calls": 20,
+    "tool_calls": 60
+  },
+  "run_id": "5acf535467704facb9ccf10e92a7aa58",
+  "fingerprint": "5de1a67730bc740faeb2ae274b416d8ebad90f0db3a77faf47d8c514dee048c6",
+  "version": 26,
+  "epoch": 1,
+  "rule": {
+    "op": "orders",
+    "unit": "分"
+  },
+  "image": null,
+  "state": "succeeded",
+  "created_at": 1797735003.1730428,
+  "deadline": 1797735183.1730428,
+  "used": {
+    "model_calls": 0,
+    "tool_calls": 7
+  },
+  "steps": [
+    {
+      "step_id": "part-b",
+      "kind": "compute",
+      "needs": [],
+      "node": "b",
+      "timeout_s": 30,
+      "state": "passed",
+      "attempt": 1,
+      "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+      "agent": "mosaic://b/alice#84b902d92a4941058f1a742f028936d1",
+      "task_id": "c-8692ded1501f4d26fee56c7b499d726a",
+      "enqueued_at": 1797735003.1735158,
+      "session_id": "414cc87e1fdd47a0a8c38bee26f89ce9",
+      "send": {
+        "session_id": "414cc87e1fdd47a0a8c38bee26f89ce9",
+        "payload": {
+          "text": "compute",
+          "argv": null,
+          "delay_ms": 0,
+          "steps": null,
+          "fault": null,
+          "forward": [],
+          "forward_async": false
+        },
+        "timeout_ms": 30000,
+        "message_id": "5e5ae53da3fc466dae4c0f3ec68a3e51",
+        "blocking": false,
+        "parent_id": null,
+        "origin_task_id": null,
+        "priority": 1
+      },
+      "dispatched_at": 1797735003.1742818,
+      "ended_at": 1797735003.1770113,
+      "result": {
+        "value": {
+          "a": [
+            "北京",
+            120,
+            1
+          ],
+          "b": [
+            "广州",
+            70,
+            1
+          ]
+        },
+        "input_hash": "60f9412e68921f38cad0513323b9a782a89b5a8543d0d1baa5b78a5dc4c2649a"
+      }
+    },
+    {
+      "step_id": "part-c",
+      "kind": "compute",
+      "needs": [],
+      "node": "c",
+      "timeout_s": 30,
+      "state": "passed",
+      "attempt": 1,
+      "reason": "C · 工作区授权与数据位置匹配 · 负载 0.00 · 1 个可用实例",
+      "agent": "mosaic://c/test#fe96f02b729f484faecb3117a6344590",
+      "task_id": "c-7112d25c05c33e611fb6c2b439fde85b",
+      "enqueued_at": 1797735003.1740026,
+      "session_id": "cdfc7b6090044e05bb54697fc870dcb7",
+      "send": {
+        "session_id": "cdfc7b6090044e05bb54697fc870dcb7",
+        "payload": {
+          "text": "compute",
+          "argv": null,
+          "delay_ms": 0,
+          "steps": null,
+          "fault": null,
+          "forward": [],
+          "forward_async": false
+        },
+        "timeout_ms": 30000,
+        "message_id": "0710b3ffc4204c41be02adbe0d13bcc2",
+        "blocking": false,
+        "parent_id": null,
+        "origin_task_id": null,
+        "priority": 1
+      },
+      "dispatched_at": 1797735003.1744628,
+      "ended_at": 1797735003.2880266,
+      "result": {
+        "value": {
+          "a": [
+            "北京",
+            150,
+            2
+          ],
+          "c": [
+            "广州",
+            10,
+            1
+          ]
+        },
+        "input_hash": "66cd4995d4c450f7e5a86b44b2872387c33c37045769b696cf8bc4e61bac95cd"
+      }
+    },
+    {
+      "step_id": "draft",
+      "kind": "draft",
+      "needs": [
+        "part-b",
+        "part-c"
+      ],
+      "node": "b",
+      "timeout_s": 30,
+      "state": "passed",
+      "attempt": 1,
+      "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+      "agent": "mosaic://b/alice#84b902d92a4941058f1a742f028936d1",
+      "task_id": "c-ce5a6e08184d6772e6b3dbe13a40a1b8",
+      "enqueued_at": 1797735003.2890544,
+      "session_id": "414cc87e1fdd47a0a8c38bee26f89ce9",
+      "send": {
+        "session_id": "414cc87e1fdd47a0a8c38bee26f89ce9",
+        "payload": {
+          "text": "draft",
+          "argv": null,
+          "delay_ms": 0,
+          "steps": null,
+          "fault": null,
+          "forward": [],
+          "forward_async": false
+        },
+        "timeout_ms": 30000,
+        "message_id": "a3a174179d274211bfe681eb10aad830",
+        "blocking": false,
+        "parent_id": null,
+        "origin_task_id": null,
+        "priority": 1
+      },
+      "dispatched_at": 1797735003.2894382,
+      "ended_at": 1797735003.2922516,
+      "result": {
+        "candidate": "{\"count\": 3, \"totals\": {\"北京\": 150, \"广州\": 80}, \"unit\": \"分\"}",
+        "sha256": "55eb26423b2363c6d9a5b9b0427d8d977ad516305564d21b9be5658c4d2a54f5"
+      }
+    },
+    {
+      "step_id": "publish",
+      "kind": "publish",
+      "needs": [
+        "draft"
+      ],
+      "node": "c",
+      "timeout_s": 30,
+      "state": "passed",
+      "attempt": 1,
+      "reason": "C · 工作区授权与数据位置匹配 · 负载 0.00 · 1 个可用实例",
+      "agent": "mosaic://c/test#fe96f02b729f484faecb3117a6344590",
+      "task_id": "c-b96d0cf954d8ceb01b0d7c4286822553",
+      "enqueued_at": 1797735003.3736145,
+      "session_id": "cdfc7b6090044e05bb54697fc870dcb7",
+      "send": {
+        "session_id": "cdfc7b6090044e05bb54697fc870dcb7",
+        "payload": {
+          "text": "publish",
+          "argv": null,
+          "delay_ms": 0,
+          "steps": null,
+          "fault": null,
+          "forward": [],
+          "forward_async": false
+        },
+        "timeout_ms": 30000,
+        "message_id": "1b7f36cff2f24dba9fbb270952951014",
+        "blocking": false,
+        "parent_id": null,
+        "origin_task_id": null,
+        "priority": 1
+      },
+      "dispatched_at": 1797735003.374042,
+      "ended_at": 1797735003.5029826,
+      "result": {
+        "aid": "result.json",
+        "sha256": "55eb26423b2363c6d9a5b9b0427d8d977ad516305564d21b9be5658c4d2a54f5",
+        "size": 68,
+        "commits": 1,
+        "created": true
+      }
+    },
+    {
+      "step_id": "verify",
+      "kind": "verify",
+      "needs": [
+        "publish"
+      ],
+      "node": "c",
+      "timeout_s": 30,
+      "state": "passed",
+      "attempt": 1,
+      "reason": "C · 工作区授权与数据位置匹配 · 负载 0.00 · 1 个可用实例",
+      "agent": "mosaic://c/test#fe96f02b729f484faecb3117a6344590",
+      "task_id": "c-413270a5a8001a047c6b024b0e6295fc",
+      "enqueued_at": 1797735003.504574,
+      "session_id": "cdfc7b6090044e05bb54697fc870dcb7",
+      "send": {
+        "session_id": "cdfc7b6090044e05bb54697fc870dcb7",
+        "payload": {
+          "text": "verify",
+          "argv": null,
+          "delay_ms": 0,
+          "steps": null,
+          "fault": null,
+          "forward": [],
+          "forward_async": false
+        },
+        "timeout_ms": 30000,
+        "message_id": "94880acb05274f1c9db41270d00c683b",
+        "blocking": false,
+        "parent_id": null,
+        "origin_task_id": null,
+        "priority": 1
+      },
+      "dispatched_at": 1797735003.505557,
+      "ended_at": 1797735003.619265,
+      "result": {
+        "sha256": "55eb26423b2363c6d9a5b9b0427d8d977ad516305564d21b9be5658c4d2a54f5",
+        "actual": {
+          "count": 3,
+          "totals": {
+            "北京": 150,
+            "广州": 80
+          },
+          "unit": "分"
+        },
+        "returncode": 0
+      }
+    },
+    {
+      "step_id": "review",
+      "kind": "review",
+      "needs": [
+        "publish"
+      ],
+      "node": "b",
+      "timeout_s": 30,
+      "state": "passed",
+      "attempt": 1,
+      "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+      "agent": "mosaic://b/alice#84b902d92a4941058f1a742f028936d1",
+      "task_id": "c-10bae5a0cec6f58c8b7010957f3ecd7b",
+      "enqueued_at": 1797735003.5050864,
+      "session_id": "414cc87e1fdd47a0a8c38bee26f89ce9",
+      "send": {
+        "session_id": "414cc87e1fdd47a0a8c38bee26f89ce9",
+        "payload": {
+          "text": "review",
+          "argv": null,
+          "delay_ms": 0,
+          "steps": null,
+          "fault": null,
+          "forward": [],
+          "forward_async": false
+        },
+        "timeout_ms": 30000,
+        "message_id": "9ce7cfdbd025430ebb761393e83d646b",
+        "blocking": false,
+        "parent_id": null,
+        "origin_task_id": null,
+        "priority": 1
+      },
+      "dispatched_at": 1797735003.5058172,
+      "ended_at": 1797735003.5095992,
+      "result": {
+        "valid": true,
+        "sha256": "55eb26423b2363c6d9a5b9b0427d8d977ad516305564d21b9be5658c4d2a54f5"
+      }
+    },
+    {
+      "step_id": "summarize",
+      "kind": "summarize",
+      "needs": [
+        "review",
+        "verify"
+      ],
+      "node": "b",
+      "timeout_s": 30,
+      "state": "passed",
+      "attempt": 1,
+      "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+      "agent": "mosaic://b/alice#84b902d92a4941058f1a742f028936d1",
+      "task_id": "c-75a61457d7674b19807c36db87fa4c08",
+      "enqueued_at": 1797735003.620247,
+      "session_id": "414cc87e1fdd47a0a8c38bee26f89ce9",
+      "send": {
+        "session_id": "414cc87e1fdd47a0a8c38bee26f89ce9",
+        "payload": {
+          "text": "summarize",
+          "argv": null,
+          "delay_ms": 0,
+          "steps": null,
+          "fault": null,
+          "forward": [],
+          "forward_async": false
+        },
+        "timeout_ms": 30000,
+        "message_id": "6358b1d656454395bc438a74cccadb7a",
+        "blocking": false,
+        "parent_id": null,
+        "origin_task_id": null,
+        "priority": 1
+      },
+      "dispatched_at": 1797735003.6207402,
+      "ended_at": 1797735003.624071,
+      "result": {
+        "verified": true,
+        "sha256": "55eb26423b2363c6d9a5b9b0427d8d977ad516305564d21b9be5658c4d2a54f5"
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "aid": "result.json",
+      "sha256": "55eb26423b2363c6d9a5b9b0427d8d977ad516305564d21b9be5658c4d2a54f5",
+      "size": 68,
+      "commits": 1,
+      "created": true
+    }
+  ],
+  "events": [
+    {
+      "seq": 1,
+      "ts": 1797735003.1730704,
+      "kind": "plan_created",
+      "step_id": null,
+      "body": {
+        "steps": [
+          "part-b",
+          "part-c",
+          "draft",
+          "publish",
+          "verify",
+          "review",
+          "summarize"
+        ]
+      }
+    },
+    {
+      "seq": 2,
+      "ts": 1797735003.1735227,
+      "kind": "enqueued",
+      "step_id": "part-b",
+      "body": {
+        "target": "mosaic://b/alice#84b902d92a4941058f1a742f028936d1",
+        "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+        "task_id": "c-8692ded1501f4d26fee56c7b499d726a"
+      }
+    },
+    {
+      "seq": 3,
+      "ts": 1797735003.174008,
+      "kind": "enqueued",
+      "step_id": "part-c",
+      "body": {
+        "target": "mosaic://c/test#fe96f02b729f484faecb3117a6344590",
+        "reason": "C · 工作区授权与数据位置匹配 · 负载 0.00 · 1 个可用实例",
+        "task_id": "c-7112d25c05c33e611fb6c2b439fde85b"
+      }
+    },
+    {
+      "seq": 4,
+      "ts": 1797735003.1743011,
+      "kind": "dispatched",
+      "step_id": "part-b",
+      "body": {
+        "task_id": "c-8692ded1501f4d26fee56c7b499d726a",
+        "dispatched_at": 1797735003.1742818
+      }
+    },
+    {
+      "seq": 5,
+      "ts": 1797735003.174479,
+      "kind": "dispatched",
+      "step_id": "part-c",
+      "body": {
+        "task_id": "c-7112d25c05c33e611fb6c2b439fde85b",
+        "dispatched_at": 1797735003.1744628
+      }
+    },
+    {
+      "seq": 6,
+      "ts": 1797735003.1772187,
+      "kind": "checkpoint_saved",
+      "step_id": "part-b",
+      "body": {}
+    },
+    {
+      "seq": 7,
+      "ts": 1797735003.2883072,
+      "kind": "checkpoint_saved",
+      "step_id": "part-c",
+      "body": {}
+    },
+    {
+      "seq": 8,
+      "ts": 1797735003.289068,
+      "kind": "enqueued",
+      "step_id": "draft",
+      "body": {
+        "target": "mosaic://b/alice#84b902d92a4941058f1a742f028936d1",
+        "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+        "task_id": "c-ce5a6e08184d6772e6b3dbe13a40a1b8"
+      }
+    },
+    {
+      "seq": 9,
+      "ts": 1797735003.2894588,
+      "kind": "dispatched",
+      "step_id": "draft",
+      "body": {
+        "task_id": "c-ce5a6e08184d6772e6b3dbe13a40a1b8",
+        "dispatched_at": 1797735003.2894382
+      }
+    },
+    {
+      "seq": 10,
+      "ts": 1797735003.2924163,
+      "kind": "checkpoint_saved",
+      "step_id": "draft",
+      "body": {}
+    },
+    {
+      "seq": 11,
+      "ts": 1797735003.292695,
+      "kind": "approval_requested",
+      "step_id": "publish",
+      "body": {
+        "digest": "55eb26423b2363c6d9a5b9b0427d8d977ad516305564d21b9be5658c4d2a54f5"
+      }
+    },
+    {
+      "seq": 12,
+      "ts": 1797735003.3405714,
+      "kind": "approval_decided",
+      "step_id": null,
+      "body": {
+        "approved": true
+      }
+    },
+    {
+      "seq": 13,
+      "ts": 1797735003.3736286,
+      "kind": "enqueued",
+      "step_id": "publish",
+      "body": {
+        "target": "mosaic://c/test#fe96f02b729f484faecb3117a6344590",
+        "reason": "C · 工作区授权与数据位置匹配 · 负载 0.00 · 1 个可用实例",
+        "task_id": "c-b96d0cf954d8ceb01b0d7c4286822553"
+      }
+    },
+    {
+      "seq": 14,
+      "ts": 1797735003.374063,
+      "kind": "dispatched",
+      "step_id": "publish",
+      "body": {
+        "task_id": "c-b96d0cf954d8ceb01b0d7c4286822553",
+        "dispatched_at": 1797735003.374042
+      }
+    },
+    {
+      "seq": 15,
+      "ts": 1797735003.5039947,
+      "kind": "effect_committed",
+      "step_id": "publish",
+      "body": {
+        "aid": "result.json",
+        "sha256": "55eb26423b2363c6d9a5b9b0427d8d977ad516305564d21b9be5658c4d2a54f5",
+        "size": 68,
+        "commits": 1,
+        "created": true
+      }
+    },
+    {
+      "seq": 16,
+      "ts": 1797735003.5041041,
+      "kind": "checkpoint_saved",
+      "step_id": "publish",
+      "body": {}
+    },
+    {
+      "seq": 17,
+      "ts": 1797735003.5045865,
+      "kind": "enqueued",
+      "step_id": "verify",
+      "body": {
+        "target": "mosaic://c/test#fe96f02b729f484faecb3117a6344590",
+        "reason": "C · 工作区授权与数据位置匹配 · 负载 0.00 · 1 个可用实例",
+        "task_id": "c-413270a5a8001a047c6b024b0e6295fc"
+      }
+    },
+    {
+      "seq": 18,
+      "ts": 1797735003.5050914,
+      "kind": "enqueued",
+      "step_id": "review",
+      "body": {
+        "target": "mosaic://b/alice#84b902d92a4941058f1a742f028936d1",
+        "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+        "task_id": "c-10bae5a0cec6f58c8b7010957f3ecd7b"
+      }
+    },
+    {
+      "seq": 19,
+      "ts": 1797735003.5056007,
+      "kind": "dispatched",
+      "step_id": "verify",
+      "body": {
+        "task_id": "c-413270a5a8001a047c6b024b0e6295fc",
+        "dispatched_at": 1797735003.505557
+      }
+    },
+    {
+      "seq": 20,
+      "ts": 1797735003.505833,
+      "kind": "dispatched",
+      "step_id": "review",
+      "body": {
+        "task_id": "c-10bae5a0cec6f58c8b7010957f3ecd7b",
+        "dispatched_at": 1797735003.5058172
+      }
+    },
+    {
+      "seq": 21,
+      "ts": 1797735003.5097678,
+      "kind": "checkpoint_saved",
+      "step_id": "review",
+      "body": {}
+    },
+    {
+      "seq": 22,
+      "ts": 1797735003.6195269,
+      "kind": "verified",
+      "step_id": "verify",
+      "body": {}
+    },
+    {
+      "seq": 23,
+      "ts": 1797735003.6202626,
+      "kind": "enqueued",
+      "step_id": "summarize",
+      "body": {
+        "target": "mosaic://b/alice#84b902d92a4941058f1a742f028936d1",
+        "reason": "B · 工作区授权与数据位置匹配 · 负载 0.00 · 2 个可用实例",
+        "task_id": "c-75a61457d7674b19807c36db87fa4c08"
+      }
+    },
+    {
+      "seq": 24,
+      "ts": 1797735003.6207726,
+      "kind": "dispatched",
+      "step_id": "summarize",
+      "body": {
+        "task_id": "c-75a61457d7674b19807c36db87fa4c08",
+        "dispatched_at": 1797735003.6207402
+      }
+    },
+    {
+      "seq": 25,
+      "ts": 1797735003.6242194,
+      "kind": "checkpoint_saved",
+      "step_id": "summarize",
+      "body": {}
+    },
+    {
+      "seq": 26,
+      "ts": 1797735003.6245184,
+      "kind": "run_closed",
+      "step_id": null,
+      "body": {
+        "state": "succeeded",
+        "error": null
+      }
+    }
+  ],
+  "approval": null,
+  "name": "result.json",
+  "candidate": "{\"count\": 3, \"totals\": {\"北京\": 150, \"广州\": 80}, \"unit\": \"分\"}",
+  "approved": {
+    "approval_id": "284ee76999554edfb1d5cb729d25fe64",
+    "target": "result.json",
+    "diff": "--- original\n+++ candidate\n@@ -0,0 +1 @@\n+{\"count\": 3, \"totals\": {\"北京\": 150, \"广州\": 80}, \"unit\": \"分\"}",
+    "sha256": "55eb26423b2363c6d9a5b9b0427d8d977ad516305564d21b9be5658c4d2a54f5",
+    "expires_at": 1797735183.1730428
+  },
+  "ended_at": 1797735003.6245167,
+  "error": null
+}

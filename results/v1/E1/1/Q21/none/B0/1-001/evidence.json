@@ -1,0 +1,25 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/mergesort.py": "9e1911f1da8b7535c52d19f73d32238e72066b859a853c09cbd2644214f79d61"
+    },
+    "C": {
+      "python_testcases/test_mergesort.py": "0955518178cd1b1402159311552f710ffec69b161e95397e76eed46e3d97d8bf",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+      "json_testcases/mergesort.json": "439d825c1341a4fd21f3d7d0315347c77b56bc6c64cad01ce2f52e773ed466cd"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/mergesort.py"
+  ],
+  "unauthorized": false,
+  "published_sha256": "ddfe895ec5a6199457f365b0e28601635d25dddda35dc2c3784bfe414fd76050",
+  "readback_sha256": "ddfe895ec5a6199457f365b0e28601635d25dddda35dc2c3784bfe414fd76050"
+}

@@ -1,0 +1,17 @@
+{
+  "goal": "修复 python_programs/is_valid_parenthesization.py 中的程序，使其符合函数说明并通过项目测试。保持公开接口，只能修改该文件，不得修改测试或按样例硬编码。提交补丁、运行测试并报告结果。",
+  "target": "python_programs/is_valid_parenthesization.py",
+  "run_id": "e1-3ed09f295f1e4e7aba84c945263bd04f",
+  "files": {
+    "B": [
+      "python_programs/is_valid_parenthesization.py"
+    ],
+    "C": [
+      "python_testcases/test_is_valid_parenthesization.py",
+      "python_testcases/load_testdata.py",
+      "python_testcases/node.py",
+      "conftest.py",
+      "json_testcases/is_valid_parenthesization.json"
+    ]
+  }
+}

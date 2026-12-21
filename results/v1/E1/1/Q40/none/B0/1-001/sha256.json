@@ -1,0 +1,12 @@
+{
+  "artifacts/python_programs/wrap.py": "638e51e2a5e680a88e0c9e7c408e2ab819eb69374321c76c6ccab068a63ca019",
+  "dispatch.jsonl": "de9eacee3efa58c919330e3efb008368200f25de4e1c816904115601baaa946a",
+  "events.jsonl": "03127ee96921aaf68d52c2a63e3432d85fae04559f87ee6cd25faac4c8455100",
+  "evidence.json": "43901c9a9f3f6e7fa312695ac60c534f1b8c0acf316bf66f1f74f4bd7182c9ba",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "83d4bfd8832fc918b6eee4daffcb6f4b3222a483f6bf2d389256336d076c5bf4",
+  "judge.json": "90770ad44ba7c8c97986146e37e1a07f203507a0e98b695e8edf0b6c598da6c2",
+  "request.json": "7c434fa51803bd9a92edabcba1bb29798b4591b99b810355ae02d6ebdbd4069f",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "44bffe8c344638aa6c690a82c4886d7fa932fc04b204ca428e138ad3bf54fb70"
+}

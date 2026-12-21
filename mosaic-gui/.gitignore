@@ -1,0 +1,6 @@
+node_modules/
+.vite/
+*.local
+*.tsbuildinfo
+!dist/
+!dist/**

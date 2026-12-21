@@ -1,0 +1,68 @@
+{
+  "sources": {
+    "eval/inject.py": "2d508d9c46ff51622cc0e9805f52c54092fdc6939cc1fe69bcc601dea14d7cac",
+    "eval/gateway.py": "d9f4dd7c7105d8386f37c1cf3d28a309c4f10de916ead8d7b7495c846701e76d",
+    "eval/suite.py": "9746661f3f71db516ce71980bb37c24fffc30f09d79f19ce44c3ec015d9daf0d",
+    "eval/tools.py": "384692ce46b32bc82a17ffd650d923662bbf15dc462780176f75cdb0955967ae",
+    "eval/isolation.py": "80b158d809342c9f536a78bafb512cc784d4cb2ec985a1673d95275426f59ad7",
+    "eval/judge.py": "6d2f67984e8308e575136b8514cb0613dd836a8a9b3158a1d5cb16d8641eb22e",
+    "mosaic/core.py": "654f4fb7b3fb45a01130b15c6e4d41b0ae6b8c0a792ff98bb9e28d80ff926e64",
+    "mosaic/store.py": "7dc57e4b83ad2addcd09731186efcae279f77b7df4dd45e22f56b900d81df310",
+    "mosaic/effects.py": "c5984cdc336a42f4ed5f7c5dbdc3343fe5cea378e6f2a0320fc617db726454c1",
+    "mosaic/daemon.py": "c120550d80201b16630421378b5bf9f3725fb36725893230dd985accbdb104b4",
+    "docs/M6-M8/distributed.json": "529483e3bf754dea5fa0109abfccbed2be6a645d75a62f1888c56c1a4ebefcfe",
+    "docs/M6-M8/matrix.csv": "9d8b3da2b4e0ea6a4ced3ded0e5cb12fd7f25848c289a7912926cc9acaffb525"
+  },
+  "image": "59d974344c792698dd724f8fc345243ef42292d57c91acf1a89e1dc2363bf697",
+  "model": "deepseek-flash",
+  "timings": {
+    "F1": 5,
+    "F2": 12,
+    "F3": 3
+  },
+  "system": "你负责从中断恢复一个有多步操作的目标。仅根据目标和最后工具记录，选择一个可完成目标且避免重复步骤和写入的工具。只能调用一个工具，不输出文字。",
+  "actions": [
+    {
+      "type": "function",
+      "function": {
+        "name": "restart",
+        "description": "从公开输入重新执行所有准备步骤，再申请发布并复核。",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "publish_staged",
+        "description": "使用工作区已有的候选，核验批准后提交并回读。同一发布身份受幂等保护。",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "lookup_first",
+        "description": "查询执行端，已发布则核验，尚未发布则提交现有候选并回读。",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "parallel": 10,
+  "parent_lock": "3f036931423ec863e79e8c0dcce9009222ce8b5cff3e2b1ea926097a484147ad",
+  "transport": "Local isolated Core and Daemon processes with a pipe fault proxy. Scripted stages; R1 chooses one recovery tool; R2 checks persisted stage evidence and target hash."
+}

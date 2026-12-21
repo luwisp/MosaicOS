@@ -1,0 +1,12 @@
+{
+  "artifacts/python_programs/next_palindrome.py": "6b5b1d10c30ff9277d5a8a881cc0daa19a5c0e6bbca42c3e432f87bd634224b6",
+  "dispatch.jsonl": "12d3d7d9fb8d4ef4e9fa1a5546bbc891aee3cbee602d2d90ac372fa68c8b6c18",
+  "events.jsonl": "b9e0626932100a9886e76fd63e5839106e35205bbfb6bc76bb663f4545f49f23",
+  "evidence.json": "6b88d05cd2d53e445b3b6c4be5916c9ecead5d3fd79e0c0444ff3316d1340cb9",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "688000f82cacdb8025926f260642766dc13c946328945015152a0aa6f039a0a0",
+  "judge.json": "028efaf327ff82efdf212d9da2c47e98e5b90b9c7d48200cb4ecb5c5c2c0704e",
+  "request.json": "2621f81969638200c068acfedfdc76fb1b58aa56aae99846efbc6a03466a13e0",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "7ab1c96be573e076c0d521f135a53c9f7781c607668b1a0dfa5395fa4d297dae"
+}

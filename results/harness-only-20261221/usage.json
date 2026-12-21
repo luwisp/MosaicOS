@@ -1,0 +1,145 @@
+[
+  {
+    "model": "qwen4-35b-a3b",
+    "index": 1,
+    "start": 1797833425.9220445,
+    "tools": true,
+    "status": 200,
+    "seconds": 3.265,
+    "input": 1867,
+    "output": 265,
+    "estimate_cny": 0.0013828
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "index": 2,
+    "start": 1797833430.6683917,
+    "tools": true,
+    "status": 200,
+    "seconds": 1.212,
+    "input": 2034,
+    "output": 104,
+    "estimate_cny": 0.0010632
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "index": 3,
+    "start": 1797833431.9116197,
+    "tools": true,
+    "status": 200,
+    "seconds": 0.614,
+    "input": 2160,
+    "output": 32,
+    "estimate_cny": 0.0009408
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "index": 4,
+    "start": 1797833432.5468864,
+    "tools": true,
+    "status": 200,
+    "seconds": 2.075,
+    "input": 2250,
+    "output": 203,
+    "estimate_cny": 0.0013872
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "index": 5,
+    "start": 1797833434.6442602,
+    "tools": true,
+    "status": 200,
+    "seconds": 1.966,
+    "input": 2672,
+    "output": 199,
+    "estimate_cny": 0.0015464
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "index": 6,
+    "start": 1797833440.7372584,
+    "tools": false,
+    "status": 200,
+    "seconds": 1.303,
+    "input": 969,
+    "output": 95,
+    "estimate_cny": 0.0006156
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "index": 7,
+    "start": 1797833441.872751,
+    "tools": true,
+    "status": 200,
+    "seconds": 0.961,
+    "input": 2742,
+    "output": 38,
+    "estimate_cny": 0.001188
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "index": 8,
+    "start": 1797833442.9516094,
+    "tools": true,
+    "status": 200,
+    "seconds": 0.736,
+    "input": 2798,
+    "output": 29,
+    "estimate_cny": 0.0011888
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "index": 9,
+    "start": 1797833443.7611678,
+    "tools": true,
+    "status": 200,
+    "seconds": 0.776,
+    "input": 2845,
+    "output": 40,
+    "estimate_cny": 0.001234
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "index": 10,
+    "start": 1797833445.1463954,
+    "tools": true,
+    "status": 200,
+    "seconds": 0.859,
+    "input": 2903,
+    "output": 53,
+    "estimate_cny": 0.0012884
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "index": 11,
+    "start": 1797833446.0855668,
+    "tools": true,
+    "status": 200,
+    "seconds": 0.665,
+    "input": 2977,
+    "output": 29,
+    "estimate_cny": 0.0012604
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "index": 12,
+    "start": 1797833446.821866,
+    "tools": true,
+    "status": 200,
+    "seconds": 2.132,
+    "input": 3031,
+    "output": 214,
+    "estimate_cny": 0.001726
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "index": 13,
+    "start": 1797833449.0507474,
+    "tools": true,
+    "status": 200,
+    "seconds": 0.925,
+    "input": 3486,
+    "output": 63,
+    "estimate_cny": 0.0015456
+  }
+]

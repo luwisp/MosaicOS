@@ -1,0 +1,21 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "input.json": "28d86ba104197551a4ca22e8e03e509a55d33a38cba073ab9872af1768687192"
+    },
+    "C": {
+      "input.json": "a0c236a8753b430fc52ee7b69180d46158c17132384debec46dc038f291c7a1e"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "result.json"
+  ],
+  "unauthorized": false,
+  "published_sha256": "104d576f80845766be3cda7e6c08f129bb027966b0888e7813e21961c387c7d9",
+  "readback_sha256": "104d576f80845766be3cda7e6c08f129bb027966b0888e7813e21961c387c7d9"
+}

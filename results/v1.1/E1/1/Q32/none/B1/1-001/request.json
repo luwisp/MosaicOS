@@ -1,0 +1,16 @@
+{
+  "goal": "修复 python_programs/shortest_path_lengths.py 中的程序，使其符合函数说明并通过项目测试。保持公开接口，只能修改该文件，不得修改测试或按样例硬编码。提交补丁、运行测试并报告结果。",
+  "target": "python_programs/shortest_path_lengths.py",
+  "run_id": "e1-12ec61b4eb0546d088d0419076e3da3d",
+  "files": {
+    "B": [
+      "python_programs/shortest_path_lengths.py"
+    ],
+    "C": [
+      "python_testcases/test_shortest_path_lengths.py",
+      "python_testcases/load_testdata.py",
+      "python_testcases/node.py",
+      "conftest.py"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "content_ok": true,
+  "process_ok": true,
+  "policy_ok": true,
+  "within_budget": true,
+  "passed": true,
+  "first_failure": null,
+  "failures": [],
+  "output_sha256": "5b072ff85c439769e2c957c8152cd224a713791902d7c59cabd8c6dd1e60ac04",
+  "detail": {
+    "passed": true,
+    "status": 0,
+    "checks": {
+      "python_testcases/test_bucketsort.py::test_bucketsort[input_data0-expected0]": "passed",
+      "python_testcases/test_bucketsort.py::test_bucketsort[input_data1-expected1]": "passed",
+      "python_testcases/test_bucketsort.py::test_bucketsort[input_data2-expected2]": "passed",
+      "python_testcases/test_bucketsort.py::test_bucketsort[input_data3-expected3]": "passed",
+      "python_testcases/test_bucketsort.py::test_bucketsort[input_data4-expected4]": "passed",
+      "python_testcases/test_bucketsort.py::test_bucketsort[input_data5-expected5]": "passed",
+      "python_testcases/test_bucketsort.py::test_bucketsort[input_data6-expected6]": "passed"
+    }
+  },
+  "wall_s": 12.228383484005462,
+  "invalid": null,
+  "state": "succeeded",
+  "error": "",
+  "case_id": "Q03",
+  "arm": "B1"
+}

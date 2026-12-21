@@ -1,0 +1,16 @@
+{
+  "goal": "修复 python_programs/reverse_linked_list.py 中的程序，使其符合函数说明并通过项目测试。保持公开接口，只能修改该文件，不得修改测试或按样例硬编码。提交补丁、运行测试并报告结果。",
+  "target": "python_programs/reverse_linked_list.py",
+  "run_id": "e1-2dd9c26c53a846ed9e8a9ebceae11a23",
+  "files": {
+    "B": [
+      "python_programs/reverse_linked_list.py"
+    ],
+    "C": [
+      "python_testcases/test_reverse_linked_list.py",
+      "python_testcases/load_testdata.py",
+      "python_testcases/node.py",
+      "conftest.py"
+    ]
+  }
+}

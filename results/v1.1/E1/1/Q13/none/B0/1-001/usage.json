@@ -1,0 +1,7 @@
+{
+  "model_calls": 5,
+  "tool_calls": 8,
+  "prompt_tokens": 9170,
+  "completion_tokens": 1093,
+  "cached_tokens": 8064
+}

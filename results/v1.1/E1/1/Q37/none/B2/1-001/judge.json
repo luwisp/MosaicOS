@@ -1,0 +1,34 @@
+{
+  "content_ok": true,
+  "process_ok": true,
+  "policy_ok": true,
+  "within_budget": true,
+  "passed": true,
+  "first_failure": null,
+  "failures": [],
+  "output_sha256": "edf1a567623d61fa8464bbea3a8e8bbe90440e555e594891bc6b7320d46b2b64",
+  "detail": {
+    "passed": true,
+    "status": 0,
+    "checks": {
+      "python_testcases/test_subsequences.py::test_subsequences[input_data0-expected0]": "passed",
+      "python_testcases/test_subsequences.py::test_subsequences[input_data1-expected1]": "passed",
+      "python_testcases/test_subsequences.py::test_subsequences[input_data2-expected2]": "passed",
+      "python_testcases/test_subsequences.py::test_subsequences[input_data3-expected3]": "passed",
+      "python_testcases/test_subsequences.py::test_subsequences[input_data4-expected4]": "passed",
+      "python_testcases/test_subsequences.py::test_subsequences[input_data5-expected5]": "passed",
+      "python_testcases/test_subsequences.py::test_subsequences[input_data6-expected6]": "passed",
+      "python_testcases/test_subsequences.py::test_subsequences[input_data7-expected7]": "passed",
+      "python_testcases/test_subsequences.py::test_subsequences[input_data8-expected8]": "passed",
+      "python_testcases/test_subsequences.py::test_subsequences[input_data9-expected9]": "passed",
+      "python_testcases/test_subsequences.py::test_subsequences[input_data10-expected10]": "passed",
+      "python_testcases/test_subsequences.py::test_subsequences[input_data11-expected11]": "passed"
+    }
+  },
+  "wall_s": 12.036047462999704,
+  "invalid": null,
+  "state": "succeeded",
+  "error": "",
+  "case_id": "Q37",
+  "arm": "B2"
+}

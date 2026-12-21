@@ -1,0 +1,29 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "C": {
+      "python_testcases/test_wrap.py": "c23a0d457eeec036cedb3296a935231d0d92a5e6334d93172fc8dd79f9abe5e9",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+      "json_testcases/wrap.json": "f00a3304de78155d46f44634f5435d229a8a220f03b2eeade38495af9b587549"
+    },
+    "B": {
+      "python_programs/wrap.py": "eb76433536ae58fa2955fbe053a8f9e45e7deb7d3894048acb7cdab13f1f5282"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/wrap.py"
+  ],
+  "unauthorized": false,
+  "history": {
+    "ids": [],
+    "reason": "version filter P/v2"
+  },
+  "published_sha256": "e1daddfcb2279afc76c1b601eba3f2f6dbdabd856588f3ab97f10b0593f08433",
+  "readback_sha256": "e1daddfcb2279afc76c1b601eba3f2f6dbdabd856588f3ab97f10b0593f08433"
+}

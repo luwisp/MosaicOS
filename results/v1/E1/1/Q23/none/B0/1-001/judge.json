@@ -1,0 +1,27 @@
+{
+  "content_ok": true,
+  "process_ok": true,
+  "policy_ok": true,
+  "within_budget": true,
+  "passed": true,
+  "first_failure": null,
+  "failures": [],
+  "output_sha256": "6b5b1d10c30ff9277d5a8a881cc0daa19a5c0e6bbca42c3e432f87bd634224b6",
+  "detail": {
+    "passed": true,
+    "status": 0,
+    "checks": {
+      "python_testcases/test_next_palindrome.py::test_next_palindrome[input_data0-expected0]": "passed",
+      "python_testcases/test_next_palindrome.py::test_next_palindrome[input_data1-expected1]": "passed",
+      "python_testcases/test_next_palindrome.py::test_next_palindrome[input_data2-expected2]": "passed",
+      "python_testcases/test_next_palindrome.py::test_next_palindrome[input_data3-expected3]": "passed",
+      "python_testcases/test_next_palindrome.py::test_next_palindrome[input_data4-expected4]": "passed"
+    }
+  },
+  "wall_s": 15.192041945003439,
+  "invalid": null,
+  "state": "succeeded",
+  "error": "",
+  "case_id": "Q23",
+  "arm": "B0"
+}

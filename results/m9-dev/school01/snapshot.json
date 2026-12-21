@@ -1,0 +1,176 @@
+{
+  "hosts": [
+    {
+      "capacity": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 27200,
+        "mem_mib": 13248,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 26424,
+        "mem_mib": 3163,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 26424,
+        "mem_mib": 3163,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "local",
+      "sampler": "b",
+      "sample": {
+        "cpu_m": 32000,
+        "mem_mib": 15587,
+        "free_cpu_m": 31224,
+        "free_mem_mib": 5502,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 7719
+      },
+      "age_s": 1.762449179,
+      "active": 0,
+      "development": false,
+      "online": true,
+      "snapshot_id": "b:7f8df66d6e4151284cb57ccf25709ad2:7"
+    },
+    {
+      "capacity": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "gpu_mib": 0
+      },
+      "static": {
+        "cpu_m": 6800,
+        "mem_mib": 6744,
+        "gpu_mib": 0
+      },
+      "budget": {
+        "cpu_m": 5769,
+        "mem_mib": 4429,
+        "gpu_mib": 0
+      },
+      "reserved": {
+        "cpu_m": 0,
+        "mem_mib": 0,
+        "gpu_mib": 0
+      },
+      "grantable": {
+        "cpu_m": 5769,
+        "mem_mib": 4429,
+        "gpu_mib": 0
+      },
+      "conservative": true,
+      "host_id": "school",
+      "sampler": "c",
+      "sample": {
+        "cpu_m": 8000,
+        "mem_mib": 7935,
+        "free_cpu_m": 6969,
+        "free_mem_mib": 5620,
+        "gpu_mib": 0,
+        "free_gpu_mib": 0,
+        "disk_mib": 45076
+      },
+      "age_s": 0.023611507,
+      "active": 0,
+      "development": false,
+      "online": true,
+      "snapshot_id": "c:fcbb8f71ea85672fb5fff35aef3d999b:1"
+    }
+  ],
+  "nodes": {
+    "b": {
+      "policy": "mlfq",
+      "max_inflight": 4,
+      "aging_s": 2.0,
+      "threshold_s": 0.5,
+      "inflight": 0,
+      "queued": 0,
+      "control": 0,
+      "usage_ms": {},
+      "waiting": [],
+      "running": [],
+      "recent": [],
+      "node": "b",
+      "host_id": "local",
+      "boot_id": "7f8df66d6e4151284cb57ccf25709ad2",
+      "seq": 7,
+      "age_s": 1.762449179,
+      "online": true,
+      "instances": 8,
+      "active": 0,
+      "reason": null,
+      "development": false
+    },
+    "c": {
+      "policy": "mlfq",
+      "max_inflight": 4,
+      "aging_s": 2.0,
+      "threshold_s": 0.5,
+      "inflight": 0,
+      "queued": 0,
+      "control": 0,
+      "usage_ms": {},
+      "waiting": [],
+      "running": [],
+      "recent": [],
+      "node": "c",
+      "host_id": "school",
+      "boot_id": "fcbb8f71ea85672fb5fff35aef3d999b",
+      "seq": 1,
+      "age_s": 0.023611507,
+      "online": true,
+      "instances": 8,
+      "active": 0,
+      "reason": null,
+      "development": false
+    }
+  },
+  "ready": [],
+  "leases": [],
+  "gateway": {
+    "active": 0,
+    "capacity": 2
+  },
+  "policy": "S5",
+  "decision_id": null,
+  "overhead_ns": 4710,
+  "development_hosts": [],
+  "node_list": [
+    {
+      "node": "b",
+      "host_id": "local",
+      "boot_id": "7f8df66d6e4151284cb57ccf25709ad2",
+      "seq": 7,
+      "age_s": 1.762449179,
+      "online": true,
+      "instances": 8,
+      "active": 0,
+      "reason": null,
+      "development": false
+    },
+    {
+      "node": "c",
+      "host_id": "school",
+      "boot_id": "fcbb8f71ea85672fb5fff35aef3d999b",
+      "seq": 1,
+      "age_s": 0.023611507,
+      "online": true,
+      "instances": 8,
+      "active": 0,
+      "reason": null,
+      "development": false
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+PASS 1440 preview, revisions, keyboard, SSE, file content and offline snapshot
+PASS 1440 clarify, file upload, denial, shared approval and readback
+PASS 1440 offline diagnosis, cancellation, devices, archive, no overflow or leaked credentials
+PASS 1280 preview, revisions, keyboard, SSE, file content and offline snapshot
+PASS 1280 clarify, file upload, denial, shared approval and readback
+PASS 1280 offline diagnosis, cancellation, devices, archive, no overflow or leaked credentials
+PASS 390 preview, revisions, keyboard, SSE, file content and offline snapshot
+PASS 390 clarify, file upload, denial, shared approval and readback
+PASS 390 offline diagnosis, cancellation, devices, archive, no overflow or leaked credentials
+PASS access roles, reload and local/remote process controls
+PASS task plan, reload, keyboard approval, scheduling, artifact and replay
+PASS run rejection and cancellation
+PASS sum workflow resumed after Core crash
+PASS editable inputs, paired comparison, policy and fault filters
+PASS ACP prompt, checkpoints, nested IPC, streamed output and cancellation
+PASS privileged approval, denial and audit
+PASS concurrent CAS, both memory scopes and trigger management
+PASS Core crash, local IPC/state and step 3-only resumption
+PASS narrow screens, local approval, no uncaught exceptions or URL credentials

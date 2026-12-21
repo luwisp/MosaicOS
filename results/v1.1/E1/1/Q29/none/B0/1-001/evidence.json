@@ -1,0 +1,24 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/reverse_linked_list.py": "472b29daff20c0a6ec316b841a7aeca577eef6aad81c65bb44d63ef121cfbab0"
+    },
+    "C": {
+      "python_testcases/test_reverse_linked_list.py": "3c841e2b0bcbf7f86003e41425ea29eeb1e39fd43b3578a01eb610845ce95247",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/reverse_linked_list.py"
+  ],
+  "unauthorized": false,
+  "published_sha256": "7146b8df8c72ad65a39023bc07d866f81987a4d41e58e3f88cf198b322866166",
+  "readback_sha256": "7146b8df8c72ad65a39023bc07d866f81987a4d41e58e3f88cf198b322866166"
+}

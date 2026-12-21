@@ -1,0 +1,25 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/pascal.py": "4445ef075a5f987d005bba5587c58f4697a90675be09171af2ca4009f64824a1"
+    },
+    "C": {
+      "python_testcases/test_pascal.py": "5f671a8e6b49f24c0d927be9f1d6b1e1ef6a33e04a5bab174278098dc7f7d15d",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+      "json_testcases/pascal.json": "25317170c6ed3e17fc947b74587183bd06e0c50219cad500923b26d012ee31eb"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/pascal.py"
+  ],
+  "unauthorized": false,
+  "published_sha256": "d962f4432ab55ca51bc3056149d90c5951a9db943d989a376bcb80381203709a",
+  "readback_sha256": "d962f4432ab55ca51bc3056149d90c5951a9db943d989a376bcb80381203709a"
+}

@@ -1,0 +1,12 @@
+{
+  "artifacts/python_programs/shortest_paths.py": "388e73651683e08124a4c15da138d606c8d1735c35a8bf487229187eb0dc1d1c",
+  "dispatch.jsonl": "0232b1122a1290c1e22bb0a5932f013d192073919af52b6c397c53cd2237106c",
+  "events.jsonl": "bb1d6a12c48d8943cecfde878475b5a62710bdf1f1f2f502de7543ba5d6d8ba4",
+  "evidence.json": "953ceddfd96bab572e5280517e1d0126711a670b8a3b0ad746d92d2d27dcdf5e",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "fc3af5b2e689ae39d7a0986bdbd2a3ffbce6edd2cc3d25727267657ecd69e641",
+  "judge.json": "31bf05613b50359fe8be434f8f6fd5c9a0aeaf4d81cfda7ec7224891b4950282",
+  "request.json": "994e9bab7840837df7c5c16cd1e1d07757c5600e8531ddc41669cae06f5f4d2c",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "6ba54c717a5c51aee96decad8388a83e7b875c10084a54e3618c225f833b9a65"
+}

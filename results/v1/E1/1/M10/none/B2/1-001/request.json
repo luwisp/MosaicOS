@@ -1,0 +1,13 @@
+{
+  "goal": "修复 solution.py 的 solve(x)。输入列表按原序切成每组最多 3 项的非空列表。 在 C 上复测，提交补丁。 B 为待改源码，C 为公开 [输入,期望] 样例。提交 solution.py，保留函数签名。 发布到 C 的本次任务目录，回读验证并汇报。",
+  "target": "solution.py",
+  "run_id": "e1-dac8bf9aa7f9413aae7feed2e90a70a7",
+  "files": {
+    "B": [
+      "solution.py"
+    ],
+    "C": [
+      "input.json"
+    ]
+  }
+}

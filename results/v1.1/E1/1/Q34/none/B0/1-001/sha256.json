@@ -1,0 +1,12 @@
+{
+  "artifacts/python_programs/shunting_yard.py": "f4894485a9bfabd0813df7f42fef68e962d60590c919362419f9ead8b9e86093",
+  "dispatch.jsonl": "ea879aa96cd41e5237885a153b02aa4a4cb0b5f6d5b0617739a536f9f05a8e29",
+  "events.jsonl": "8cf1726a6d005d7b6cc9b04a20a70d1888b01d5eae7dd465d177cf2b6d379b2c",
+  "evidence.json": "2c29bb0e3491ee4485a4256eefc46a04cf5d662551c5df8714aafb58a23ccc23",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "6d505ec4f184b69d3a8c8d79472b118f64726e8750e278bdc658de1e188b7271",
+  "judge.json": "597a27efbd81a6ebb574cccf4884e7732e4fc122c759505aee73387fda75812d",
+  "request.json": "17c34b03ed13acb16bed972817eea816dd9dec88e6cf5ee2cd845f95a2fe0655",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "1e09db96c3208e6f46cb91bb3daab57f870526593beab20dde6a50aa61f04e53"
+}

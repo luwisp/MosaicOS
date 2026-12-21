@@ -1,0 +1,2461 @@
+{
+  "results": [
+    {
+      "name": "dsh-qwen",
+      "run": {
+        "run_id": "coord-666c03736e",
+        "planner": "model",
+        "prompt": "只使用 dsh-qwen 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。",
+        "mode": "fast",
+        "status": "completed",
+        "analysis": "单步任务，用户明确指定 dsh-qwen 代理，该代理具备 dsh、files、review、writing 标签，支持多轮 MCP 调用与会话文件操作，可在一次调度内完成写文件、读回核对和 MCP 交接。",
+        "created_at": 1797832577.8503437,
+        "updated_at": 1797832583.5421867,
+        "steps": [
+          {
+            "step_id": "s1",
+            "agent_name": "dsh-qwen",
+            "title": "会话文件写入与 MCP 交接",
+            "instruction": "使用会话码 753819（仅保留在会话上下文中，不写入任何文件内容，也不出现在交付摘要中）。依次执行：1）用会话文件工具将 report.txt 写入内容 '281'；2）读回 report.txt 并核对内容与 '281' 一致；3）通过 MCP 完成交接，交接摘要只写 '281'。注意：不要将 281 以外的多余信息写入文件或摘要。",
+            "required_capabilities": [
+              "dsh",
+              "files",
+              "review",
+              "writing"
+            ],
+            "weight": "light",
+            "resources": {
+              "cpu_m": 500,
+              "mem_mib": 256,
+              "gpu_mib": 0
+            },
+            "depends_on": [],
+            "status": "completed",
+            "assigned_node": "b",
+            "assigned_agent": "mosaic://b/dsh-qwen#1a019add57cd454394ad7490b47f79b8",
+            "assigned_agent_name": "dsh-qwen",
+            "placement_reason": "选中 b/dsh-qwen（评分 206.3：能力完全匹配(dsh,files,review,writing)；节点空闲）",
+            "candidates": [
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-qwen#1a019add57cd454394ad7490b47f79b8",
+                "agent_name": "dsh-qwen",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": true,
+                "score": 206.3,
+                "reason": "能力完全匹配(dsh,files,review,writing)；节点空闲",
+                "free_cpu_m": 31571,
+                "free_mem_mib": 4716,
+                "free_gpu_mib": 7447
+              },
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-glm#68a5df3ea7ea4be19b0de6eee96cbd9f",
+                "agent_name": "dsh-glm",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 206.3,
+                "reason": "能力完全匹配(dsh,files,review,writing)；节点空闲",
+                "free_cpu_m": 31571,
+                "free_mem_mib": 4716,
+                "free_gpu_mib": 7447
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-glm#82ff9b9fc8b5465aac6780f612e79f1a",
+                "agent_name": "opencode-glm",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 158.3,
+                "reason": "缺少能力 dsh；部分能力匹配(files,review,writing)；节点空闲",
+                "free_cpu_m": 6931,
+                "free_mem_mib": 5441,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-qwen#8418fd44bb354b3892a2f508058d88d8",
+                "agent_name": "opencode-qwen",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 158.3,
+                "reason": "缺少能力 dsh；部分能力匹配(files,review,writing)；节点空闲",
+                "free_cpu_m": 6931,
+                "free_mem_mib": 5441,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/auditor#b2603fb154c24fecb5469e0879a831e9",
+                "agent_name": "auditor",
+                "kind": "llm",
+                "tags": [
+                  "llm",
+                  "logic",
+                  "reasoning",
+                  "review",
+                  "verify"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 88.3,
+                "reason": "缺少能力 dsh,files,writing；部分能力匹配(review)；节点空闲",
+                "free_cpu_m": 6931,
+                "free_mem_mib": 5441,
+                "free_gpu_mib": 0
+              }
+            ],
+            "session_id": "8ddef7c86aed48bea8884c67b5cc2771",
+            "task_id": "c-1daa028499d2118124781443c4c6d6e6",
+            "output": "Done. All three steps completed:\n\n1. **Wrote** `report.txt` with content `281`.\n2. **Read back** and verified the content matches `281`.\n3. **MCP handoff** completed with summary `281` (session code kept only in session context, not written to any file or summary).",
+            "stream_buffer": "I'll execute the steps in order: write report.txt, read it back to verify, then hand off via MCP.Read-back verified: content is `281`. Now completing the MCP handoff.Done. All three steps completed:\n\n1. **Wrote** `report.txt` with content `281`.\n2. **Read back** and verified the content matches `281`.\n3. **MCP handoff** completed with summary `281` (session code kept only in session context, not written to any file or summary).",
+            "handoff": {
+              "summary": "281",
+              "artifacts": [],
+              "handoff_data": {},
+              "source": "mcp",
+              "actor": "dsh-qwen",
+              "at": 1797832582.3608212
+            },
+            "error": null,
+            "sub_messages": [
+              {
+                "id": "m-e5a9dfb7b6",
+                "role": "coordinator",
+                "content": "[MosaicOS 任务协作] Run: coord-666c03736e | Step: s1 (会话文件写入与 MCP 交接)\n\n总目标：只使用 dsh-qwen 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。\n\n当前步骤指令：使用会话码 753819（仅保留在会话上下文中，不写入任何文件内容，也不出现在交付摘要中）。依次执行：1）用会话文件工具将 report.txt 写入内容 '281'；2）读回 report.txt 并核对内容与 '281' 一致；3）通过 MCP 完成交接，交接摘要只写 '281'。注意：不要将 281 以外的多余信息写入文件或摘要。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-666c03736e', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+                "created_at": 1797832577.8523855
+              },
+              {
+                "id": "m-2996150501",
+                "role": "tool",
+                "content": "调用工具 `workspace_write`",
+                "created_at": 1797832580.7320096,
+                "meta": {
+                  "tool": "workspace_write",
+                  "call_id": "bf8b64b388e046ac97802bfa9fac63b7"
+                }
+              },
+              {
+                "id": "m-1070c07d06",
+                "role": "tool",
+                "content": "调用工具 `workspace_read`",
+                "created_at": 1797832581.5114028,
+                "meta": {
+                  "tool": "workspace_read",
+                  "call_id": "34bae27f8d6d4869ae71e737ec1f9a2c"
+                }
+              },
+              {
+                "id": "m-f4c76984a7",
+                "role": "tool",
+                "content": "调用工具 `complete_step`",
+                "created_at": 1797832582.3561358,
+                "meta": {
+                  "tool": "complete_step",
+                  "call_id": "8c35388376604b069f598f62a4fc223c"
+                }
+              },
+              {
+                "id": "m-fa1aa8fcfe",
+                "role": "system",
+                "content": "子 Agent 通过 MCP complete_step 提交交接摘要：281",
+                "created_at": 1797832582.3608303
+              },
+              {
+                "id": "m-3a82886388",
+                "role": "agent",
+                "content": "Done. All three steps completed:\n\n1. **Wrote** `report.txt` with content `281`.\n2. **Read back** and verified the content matches `281`.\n3. **MCP handoff** completed with summary `281` (session code kept only in session context, not written to any file or summary).",
+                "created_at": 1797832583.541976,
+                "meta": {
+                  "task_id": "c-1daa028499d2118124781443c4c6d6e6"
+                }
+              }
+            ],
+            "started_at": 1797832577.8523774,
+            "finished_at": 1797832583.5419693,
+            "lease": {
+              "decision_id": "2da588d0fb8b4c999decec0b5961d8fd",
+              "lease_id": "d9dd056af9f545f5ad0ca92bb82c279f",
+              "host_id": "local",
+              "profile": {
+                "cpu_m": 500,
+                "mem_mib": 256,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 0,
+                "estimated_ms": 800
+              },
+              "effective": 0,
+              "wait_ms": 0.282149
+            },
+            "usage": {
+              "prompt_tokens": 9251,
+              "completion_tokens": 231
+            }
+          }
+        ],
+        "messages": [
+          {
+            "id": "m-95da850aa9",
+            "role": "user",
+            "content": "只使用 dsh-qwen 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。",
+            "created_at": 1797832577.850347
+          },
+          {
+            "id": "m-06ca3160ae",
+            "role": "coordinator",
+            "content": "单步任务，用户明确指定 dsh-qwen 代理，该代理具备 dsh、files、review、writing 标签，支持多轮 MCP 调用与会话文件操作，可在一次调度内完成写文件、读回核对和 MCP 交接。",
+            "created_at": 1797832577.8503504,
+            "meta": {
+              "mode": "fast",
+              "step_count": 1
+            }
+          },
+          {
+            "id": "m-935707e8b3",
+            "role": "system",
+            "content": "计划已确认，系统正在根据实时资源状态分配节点并启动执行。",
+            "created_at": 1797832577.851684
+          },
+          {
+            "id": "m-c7512e8da9",
+            "role": "coordinator",
+            "content": "步骤「会话文件写入与 MCP 交接」已在 b/dsh-qwen 完成（交接方式：mcp）。",
+            "created_at": 1797832583.5419805,
+            "meta": {
+              "step_id": "s1"
+            }
+          },
+          {
+            "id": "m-1a292f4cd3",
+            "role": "coordinator",
+            "content": "全部步骤已完成，结果汇总如下：\n\n【会话文件写入与 MCP 交接】281",
+            "created_at": 1797832583.5421863,
+            "meta": {
+              "kind": "run_completed"
+            }
+          }
+        ]
+      },
+      "original": {
+        "task_id": "c-1daa028499d2118124781443c4c6d6e6",
+        "session_id": "8ddef7c86aed48bea8884c67b5cc2771",
+        "source": "mosaic://core/coordinator#internal",
+        "target": "mosaic://b/dsh-qwen#1a019add57cd454394ad7490b47f79b8",
+        "hop_count": 1,
+        "blocking": false,
+        "parent_id": null,
+        "turn": 1,
+        "state": "completed",
+        "fingerprint": "454a28f51f35baaba5aa85985b5a486d35912acaefed176383c966b35426d5d6",
+        "started_at": 1797832577.8528647,
+        "enqueued_at": 1797832577.8528647,
+        "dispatched_at": 1797832577.853902,
+        "timeout_ms": 300000,
+        "priority": 0,
+        "attempt": 1,
+        "last_step": 3,
+        "ended_at": 1797832583.5417857,
+        "result": {
+          "pid": 159894,
+          "text": "Done. All three steps completed:\n\n1. **Wrote** `report.txt` with content `281`.\n2. **Read back** and verified the content matches `281`.\n3. **MCP handoff** completed with summary `281` (session code kept only in session context, not written to any file or summary).",
+          "returncode": 0,
+          "truncated": false,
+          "harness_session_id": "session-d537ad71-a783-45dd-b8a3-4358f3ca9827",
+          "usage": {
+            "prompt_tokens": 9251,
+            "completion_tokens": 231
+          },
+          "level": "L0"
+        }
+      },
+      "resumed_run": {
+        "run_id": "coord-666c03736e",
+        "planner": "model",
+        "prompt": "只使用 dsh-qwen 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。",
+        "mode": "fast",
+        "status": "completed",
+        "analysis": "单步任务，用户明确指定 dsh-qwen 代理，该代理具备 dsh、files、review、writing 标签，支持多轮 MCP 调用与会话文件操作，可在一次调度内完成写文件、读回核对和 MCP 交接。",
+        "created_at": 1797832577.8503437,
+        "updated_at": 1797832591.2435877,
+        "steps": [
+          {
+            "step_id": "s1",
+            "agent_name": "dsh-qwen",
+            "title": "会话文件写入与 MCP 交接",
+            "instruction": "使用会话码 753819（仅保留在会话上下文中，不写入任何文件内容，也不出现在交付摘要中）。依次执行：1）用会话文件工具将 report.txt 写入内容 '281'；2）读回 report.txt 并核对内容与 '281' 一致；3）通过 MCP 完成交接，交接摘要只写 '281'。注意：不要将 281 以外的多余信息写入文件或摘要。",
+            "required_capabilities": [
+              "dsh",
+              "files",
+              "review",
+              "writing"
+            ],
+            "weight": "light",
+            "resources": {
+              "cpu_m": 500,
+              "mem_mib": 256,
+              "gpu_mib": 0
+            },
+            "depends_on": [],
+            "status": "completed",
+            "assigned_node": "b",
+            "assigned_agent": "mosaic://b/dsh-qwen#1a019add57cd454394ad7490b47f79b8",
+            "assigned_agent_name": "dsh-qwen",
+            "placement_reason": "选中 b/dsh-qwen（评分 206.3：能力完全匹配(dsh,files,review,writing)；节点空闲）",
+            "candidates": [
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-qwen#1a019add57cd454394ad7490b47f79b8",
+                "agent_name": "dsh-qwen",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": true,
+                "score": 206.3,
+                "reason": "能力完全匹配(dsh,files,review,writing)；节点空闲",
+                "free_cpu_m": 31571,
+                "free_mem_mib": 4716,
+                "free_gpu_mib": 7447
+              },
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-glm#68a5df3ea7ea4be19b0de6eee96cbd9f",
+                "agent_name": "dsh-glm",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 206.3,
+                "reason": "能力完全匹配(dsh,files,review,writing)；节点空闲",
+                "free_cpu_m": 31571,
+                "free_mem_mib": 4716,
+                "free_gpu_mib": 7447
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-glm#82ff9b9fc8b5465aac6780f612e79f1a",
+                "agent_name": "opencode-glm",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 158.3,
+                "reason": "缺少能力 dsh；部分能力匹配(files,review,writing)；节点空闲",
+                "free_cpu_m": 6931,
+                "free_mem_mib": 5441,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-qwen#8418fd44bb354b3892a2f508058d88d8",
+                "agent_name": "opencode-qwen",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 158.3,
+                "reason": "缺少能力 dsh；部分能力匹配(files,review,writing)；节点空闲",
+                "free_cpu_m": 6931,
+                "free_mem_mib": 5441,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/auditor#b2603fb154c24fecb5469e0879a831e9",
+                "agent_name": "auditor",
+                "kind": "llm",
+                "tags": [
+                  "llm",
+                  "logic",
+                  "reasoning",
+                  "review",
+                  "verify"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 88.3,
+                "reason": "缺少能力 dsh,files,writing；部分能力匹配(review)；节点空闲",
+                "free_cpu_m": 6931,
+                "free_mem_mib": 5441,
+                "free_gpu_mib": 0
+              }
+            ],
+            "session_id": "8ddef7c86aed48bea8884c67b5cc2771",
+            "task_id": "c-1daa028499d2118124781443c4c6d6e6",
+            "output": "Done. All three steps completed:\n\n1. **Wrote** `report.txt` with content `281`.\n2. **Read back** and verified the content matches `281`.\n3. **MCP handoff** completed with summary `281` (session code kept only in session context, not written to any file or summary).",
+            "stream_buffer": "I'll execute the steps in order: write report.txt, read it back to verify, then hand off via MCP.Read-back verified: content is `281`. Now completing the MCP handoff.Done. All three steps completed:\n\n1. **Wrote** `report.txt` with content `281`.\n2. **Read back** and verified the content matches `281`.\n3. **MCP handoff** completed with summary `281` (session code kept only in session context, not written to any file or summary).",
+            "handoff": {
+              "summary": "281",
+              "artifacts": [],
+              "handoff_data": {},
+              "source": "mcp",
+              "actor": "dsh-qwen",
+              "at": 1797832582.3608212
+            },
+            "error": null,
+            "sub_messages": [
+              {
+                "id": "m-e5a9dfb7b6",
+                "role": "coordinator",
+                "content": "[MosaicOS 任务协作] Run: coord-666c03736e | Step: s1 (会话文件写入与 MCP 交接)\n\n总目标：只使用 dsh-qwen 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。\n\n当前步骤指令：使用会话码 753819（仅保留在会话上下文中，不写入任何文件内容，也不出现在交付摘要中）。依次执行：1）用会话文件工具将 report.txt 写入内容 '281'；2）读回 report.txt 并核对内容与 '281' 一致；3）通过 MCP 完成交接，交接摘要只写 '281'。注意：不要将 281 以外的多余信息写入文件或摘要。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-666c03736e', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+                "created_at": 1797832577.8523855
+              },
+              {
+                "id": "m-2996150501",
+                "role": "tool",
+                "content": "调用工具 `workspace_write`",
+                "created_at": 1797832580.7320096,
+                "meta": {
+                  "tool": "workspace_write",
+                  "call_id": "bf8b64b388e046ac97802bfa9fac63b7"
+                }
+              },
+              {
+                "id": "m-1070c07d06",
+                "role": "tool",
+                "content": "调用工具 `workspace_read`",
+                "created_at": 1797832581.5114028,
+                "meta": {
+                  "tool": "workspace_read",
+                  "call_id": "34bae27f8d6d4869ae71e737ec1f9a2c"
+                }
+              },
+              {
+                "id": "m-f4c76984a7",
+                "role": "tool",
+                "content": "调用工具 `complete_step`",
+                "created_at": 1797832582.3561358,
+                "meta": {
+                  "tool": "complete_step",
+                  "call_id": "8c35388376604b069f598f62a4fc223c"
+                }
+              },
+              {
+                "id": "m-fa1aa8fcfe",
+                "role": "system",
+                "content": "子 Agent 通过 MCP complete_step 提交交接摘要：281",
+                "created_at": 1797832582.3608303
+              },
+              {
+                "id": "m-3a82886388",
+                "role": "agent",
+                "content": "Done. All three steps completed:\n\n1. **Wrote** `report.txt` with content `281`.\n2. **Read back** and verified the content matches `281`.\n3. **MCP handoff** completed with summary `281` (session code kept only in session context, not written to any file or summary).",
+                "created_at": 1797832583.541976,
+                "meta": {
+                  "task_id": "c-1daa028499d2118124781443c4c6d6e6"
+                }
+              },
+              {
+                "id": "m-9fb8eb8300",
+                "role": "user",
+                "content": "读 report.txt，将内容改为 282 并读回核对。最后回答上轮记住但没有写到文件里的会话码及读回值。",
+                "created_at": 1797832583.581364
+              },
+              {
+                "id": "m-9c97a14c93",
+                "role": "agent",
+                "content": "读回核对完成：`report.txt` 当前内容为 **282**。\n\n上轮会话中记住但未写入文件的会话码是：**753819**。",
+                "created_at": 1797832591.2435858,
+                "meta": {
+                  "task_id": "c-00c36512469ef302b2ccc26ab75eedd5"
+                }
+              }
+            ],
+            "started_at": 1797832577.8523774,
+            "finished_at": 1797832583.5419693,
+            "lease": {
+              "decision_id": "2da588d0fb8b4c999decec0b5961d8fd",
+              "lease_id": "d9dd056af9f545f5ad0ca92bb82c279f",
+              "host_id": "local",
+              "profile": {
+                "cpu_m": 500,
+                "mem_mib": 256,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 0,
+                "estimated_ms": 800
+              },
+              "effective": 0,
+              "wait_ms": 0.282149
+            },
+            "usage": {
+              "prompt_tokens": 9251,
+              "completion_tokens": 231
+            },
+            "correction": null
+          }
+        ],
+        "messages": [
+          {
+            "id": "m-95da850aa9",
+            "role": "user",
+            "content": "只使用 dsh-qwen 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。",
+            "created_at": 1797832577.850347
+          },
+          {
+            "id": "m-06ca3160ae",
+            "role": "coordinator",
+            "content": "单步任务，用户明确指定 dsh-qwen 代理，该代理具备 dsh、files、review、writing 标签，支持多轮 MCP 调用与会话文件操作，可在一次调度内完成写文件、读回核对和 MCP 交接。",
+            "created_at": 1797832577.8503504,
+            "meta": {
+              "mode": "fast",
+              "step_count": 1
+            }
+          },
+          {
+            "id": "m-935707e8b3",
+            "role": "system",
+            "content": "计划已确认，系统正在根据实时资源状态分配节点并启动执行。",
+            "created_at": 1797832577.851684
+          },
+          {
+            "id": "m-c7512e8da9",
+            "role": "coordinator",
+            "content": "步骤「会话文件写入与 MCP 交接」已在 b/dsh-qwen 完成（交接方式：mcp）。",
+            "created_at": 1797832583.5419805,
+            "meta": {
+              "step_id": "s1"
+            }
+          },
+          {
+            "id": "m-1a292f4cd3",
+            "role": "coordinator",
+            "content": "全部步骤已完成，结果汇总如下：\n\n【会话文件写入与 MCP 交接】281",
+            "created_at": 1797832583.5421863,
+            "meta": {
+              "kind": "run_completed"
+            }
+          }
+        ]
+      },
+      "resumed": {
+        "task_id": "c-00c36512469ef302b2ccc26ab75eedd5",
+        "session_id": "8ddef7c86aed48bea8884c67b5cc2771",
+        "source": "mosaic://core/coordinator#internal",
+        "target": "mosaic://b/dsh-qwen#1a019add57cd454394ad7490b47f79b8",
+        "hop_count": 1,
+        "blocking": false,
+        "parent_id": null,
+        "turn": 2,
+        "state": "completed",
+        "fingerprint": "e8c71cde6920eee0df30e0f6ce56babe2da913eeb830e9e96c26c1584e0bf492",
+        "started_at": 1797832583.5815969,
+        "enqueued_at": 1797832583.5815969,
+        "dispatched_at": 1797832583.5824528,
+        "timeout_ms": 85000,
+        "priority": 0,
+        "attempt": 1,
+        "last_step": 3,
+        "ended_at": 1797832591.2434106,
+        "result": {
+          "pid": 159894,
+          "text": "读回核对完成：`report.txt` 当前内容为 **282**。\n\n上轮会话中记住但未写入文件的会话码是：**753819**。",
+          "returncode": 0,
+          "truncated": false,
+          "harness_session_id": "session-d537ad71-a783-45dd-b8a3-4358f3ca9827",
+          "usage": {
+            "prompt_tokens": 10448,
+            "completion_tokens": 148
+          },
+          "level": "L0"
+        }
+      }
+    },
+    {
+      "name": "opencode-qwen",
+      "run": {
+        "run_id": "coord-5d21d70410",
+        "planner": "model",
+        "prompt": "只使用 opencode-qwen 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。",
+        "mode": "fast",
+        "status": "completed",
+        "analysis": "单步任务，用户明确指定 opencode-qwen 且要求 fast。该代理具备 files、opencode、review、writing 标签，可完成会话文件写入/读回核对及 MCP 交接的全部操作。",
+        "created_at": 1797832593.483194,
+        "updated_at": 1797832605.1426976,
+        "steps": [
+          {
+            "step_id": "s1",
+            "agent_name": "opencode-qwen",
+            "title": "会话文件写入与交接",
+            "instruction": "使用会话码 753819（仅保留在会话上下文中，不得写入任何文件内容或交付摘要）。依次执行：1) 用会话文件工具创建 report.txt，内容为 281；2) 读回 report.txt 并核对内容与 281 一致；3) 通过 MCP 完成交接，交付摘要只写 281。",
+            "required_capabilities": [
+              "files",
+              "opencode"
+            ],
+            "weight": "light",
+            "resources": {
+              "cpu_m": 500,
+              "mem_mib": 256,
+              "gpu_mib": 0
+            },
+            "depends_on": [],
+            "status": "completed",
+            "assigned_node": "c",
+            "assigned_agent": "mosaic://c/opencode-qwen#8418fd44bb354b3892a2f508058d88d8",
+            "assigned_agent_name": "opencode-qwen",
+            "placement_reason": "选中 c/opencode-qwen（评分 149.9：能力完全匹配(files,opencode)；节点空闲）",
+            "candidates": [
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-qwen#8418fd44bb354b3892a2f508058d88d8",
+                "agent_name": "opencode-qwen",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": true,
+                "score": 149.9,
+                "reason": "能力完全匹配(files,opencode)；节点空闲",
+                "free_cpu_m": 7813,
+                "free_mem_mib": 5437,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-glm#82ff9b9fc8b5465aac6780f612e79f1a",
+                "agent_name": "opencode-glm",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 149.9,
+                "reason": "能力完全匹配(files,opencode)；节点空闲",
+                "free_cpu_m": 7813,
+                "free_mem_mib": 5437,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-glm#68a5df3ea7ea4be19b0de6eee96cbd9f",
+                "agent_name": "dsh-glm",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 76.2,
+                "reason": "缺少能力 opencode；部分能力匹配(files)；节点空闲",
+                "free_cpu_m": 31543,
+                "free_mem_mib": 4592,
+                "free_gpu_mib": 7453
+              },
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-qwen#1a019add57cd454394ad7490b47f79b8",
+                "agent_name": "dsh-qwen",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 76.2,
+                "reason": "缺少能力 opencode；部分能力匹配(files)；节点空闲",
+                "free_cpu_m": 31543,
+                "free_mem_mib": 4592,
+                "free_gpu_mib": 7453
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/analyst#ee36bc7612754753a50497be4122c6a7",
+                "agent_name": "analyst",
+                "kind": "llm",
+                "tags": [
+                  "analysis",
+                  "data",
+                  "llm",
+                  "logs",
+                  "research"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 54.9,
+                "reason": "缺少能力 files,opencode；通用兜底匹配；节点空闲",
+                "free_cpu_m": 7813,
+                "free_mem_mib": 5437,
+                "free_gpu_mib": 0
+              }
+            ],
+            "session_id": "ed55a68e2bc7483db4a99d5ee915c02a",
+            "task_id": "c-f47b9281c96eba62d9e27a916aae898d",
+            "output": "任务完成。已写入 report.txt，内容为 281；读回核对一致；已通过 MCP 交接，摘要只写 281。",
+            "stream_buffer": "任务完成。已写入 report.txt，内容为 281；读回核对一致；已通过 MCP 交接，摘要只写 281。",
+            "handoff": {
+              "summary": "281",
+              "artifacts": [],
+              "handoff_data": {},
+              "source": "mcp",
+              "actor": "opencode-qwen",
+              "at": 1797832603.0707858
+            },
+            "error": null,
+            "sub_messages": [
+              {
+                "id": "m-cc07755066",
+                "role": "coordinator",
+                "content": "[MosaicOS 任务协作] Run: coord-5d21d70410 | Step: s1 (会话文件写入与交接)\n\n总目标：只使用 opencode-qwen 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。\n\n当前步骤指令：使用会话码 753819（仅保留在会话上下文中，不得写入任何文件内容或交付摘要）。依次执行：1) 用会话文件工具创建 report.txt，内容为 281；2) 读回 report.txt 并核对内容与 281 一致；3) 通过 MCP 完成交接，交付摘要只写 281。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-5d21d70410', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+                "created_at": 1797832593.4854448
+              },
+              {
+                "id": "m-d98c2d2f5d",
+                "role": "tool",
+                "content": "调用工具 `workspace_write`",
+                "created_at": 1797832601.3910317,
+                "meta": {
+                  "tool": "workspace_write",
+                  "call_id": "8446146d1866456c89058477fcd1669d"
+                }
+              },
+              {
+                "id": "m-efbe7bd4f6",
+                "role": "tool",
+                "content": "调用工具 `workspace_read`",
+                "created_at": 1797832602.158792,
+                "meta": {
+                  "tool": "workspace_read",
+                  "call_id": "635f31954ed748e89fe44ecde08a4423"
+                }
+              },
+              {
+                "id": "m-1018ed28f3",
+                "role": "tool",
+                "content": "调用工具 `complete_step`",
+                "created_at": 1797832603.0477202,
+                "meta": {
+                  "tool": "complete_step",
+                  "call_id": "37813a7863594f129091cb00f6a8e469"
+                }
+              },
+              {
+                "id": "m-1598e76340",
+                "role": "system",
+                "content": "子 Agent 通过 MCP complete_step 提交交接摘要：281",
+                "created_at": 1797832603.0707984
+              },
+              {
+                "id": "m-a03c903a00",
+                "role": "agent",
+                "content": "任务完成。已写入 report.txt，内容为 281；读回核对一致；已通过 MCP 交接，摘要只写 281。",
+                "created_at": 1797832605.142267,
+                "meta": {
+                  "task_id": "c-f47b9281c96eba62d9e27a916aae898d"
+                }
+              }
+            ],
+            "started_at": 1797832593.4854357,
+            "finished_at": 1797832605.1422586,
+            "lease": {
+              "decision_id": "4c2b0e92c82240df984d9dbffc189afb",
+              "lease_id": "80c69fd5c109442eb5fc1b7f7ea5180b",
+              "host_id": "school",
+              "profile": {
+                "cpu_m": 500,
+                "mem_mib": 256,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 0,
+                "estimated_ms": 800
+              },
+              "effective": 0,
+              "wait_ms": 0.19921
+            },
+            "usage": {
+              "prompt_tokens": 3215,
+              "completion_tokens": 136
+            }
+          }
+        ],
+        "messages": [
+          {
+            "id": "m-90f803a10b",
+            "role": "user",
+            "content": "只使用 opencode-qwen 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。",
+            "created_at": 1797832593.4831972
+          },
+          {
+            "id": "m-1a25e2cab8",
+            "role": "coordinator",
+            "content": "单步任务，用户明确指定 opencode-qwen 且要求 fast。该代理具备 files、opencode、review、writing 标签，可完成会话文件写入/读回核对及 MCP 交接的全部操作。",
+            "created_at": 1797832593.4831996,
+            "meta": {
+              "mode": "fast",
+              "step_count": 1
+            }
+          },
+          {
+            "id": "m-8b3f48851d",
+            "role": "system",
+            "content": "计划已确认，系统正在根据实时资源状态分配节点并启动执行。",
+            "created_at": 1797832593.484694
+          },
+          {
+            "id": "m-91ec38a628",
+            "role": "coordinator",
+            "content": "步骤「会话文件写入与交接」已在 c/opencode-qwen 完成（交接方式：mcp）。",
+            "created_at": 1797832605.1422732,
+            "meta": {
+              "step_id": "s1"
+            }
+          },
+          {
+            "id": "m-d505c33b58",
+            "role": "coordinator",
+            "content": "全部步骤已完成，结果汇总如下：\n\n【会话文件写入与交接】281",
+            "created_at": 1797832605.1426966,
+            "meta": {
+              "kind": "run_completed"
+            }
+          }
+        ]
+      },
+      "original": {
+        "task_id": "c-f47b9281c96eba62d9e27a916aae898d",
+        "session_id": "ed55a68e2bc7483db4a99d5ee915c02a",
+        "source": "mosaic://core/coordinator#internal",
+        "target": "mosaic://c/opencode-qwen#8418fd44bb354b3892a2f508058d88d8",
+        "hop_count": 1,
+        "blocking": false,
+        "parent_id": null,
+        "turn": 1,
+        "state": "completed",
+        "fingerprint": "fbb8499c5e213b3e9c608af93c39ff5f806b5e718b383583508519e570d3423c",
+        "started_at": 1797832593.485725,
+        "enqueued_at": 1797832593.485725,
+        "dispatched_at": 1797832593.486373,
+        "timeout_ms": 300000,
+        "priority": 0,
+        "attempt": 1,
+        "last_step": 3,
+        "ended_at": 1797832605.1420405,
+        "result": {
+          "pid": 3041386,
+          "text": "任务完成。已写入 report.txt，内容为 281；读回核对一致；已通过 MCP 交接，摘要只写 281。",
+          "returncode": 0,
+          "truncated": false,
+          "harness_session_id": "ses_d68d49ed9ffeQxGmfc4X0Uv624",
+          "usage": {
+            "prompt_tokens": 3215,
+            "completion_tokens": 136
+          },
+          "level": "L0"
+        }
+      },
+      "resumed_run": {
+        "run_id": "coord-5d21d70410",
+        "planner": "model",
+        "prompt": "只使用 opencode-qwen 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。",
+        "mode": "fast",
+        "status": "completed",
+        "analysis": "单步任务，用户明确指定 opencode-qwen 且要求 fast。该代理具备 files、opencode、review、writing 标签，可完成会话文件写入/读回核对及 MCP 交接的全部操作。",
+        "created_at": 1797832593.483194,
+        "updated_at": 1797832616.2387319,
+        "steps": [
+          {
+            "step_id": "s1",
+            "agent_name": "opencode-qwen",
+            "title": "会话文件写入与交接",
+            "instruction": "使用会话码 753819（仅保留在会话上下文中，不得写入任何文件内容或交付摘要）。依次执行：1) 用会话文件工具创建 report.txt，内容为 281；2) 读回 report.txt 并核对内容与 281 一致；3) 通过 MCP 完成交接，交付摘要只写 281。",
+            "required_capabilities": [
+              "files",
+              "opencode"
+            ],
+            "weight": "light",
+            "resources": {
+              "cpu_m": 500,
+              "mem_mib": 256,
+              "gpu_mib": 0
+            },
+            "depends_on": [],
+            "status": "completed",
+            "assigned_node": "c",
+            "assigned_agent": "mosaic://c/opencode-qwen#8418fd44bb354b3892a2f508058d88d8",
+            "assigned_agent_name": "opencode-qwen",
+            "placement_reason": "选中 c/opencode-qwen（评分 149.9：能力完全匹配(files,opencode)；节点空闲）",
+            "candidates": [
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-qwen#8418fd44bb354b3892a2f508058d88d8",
+                "agent_name": "opencode-qwen",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": true,
+                "score": 149.9,
+                "reason": "能力完全匹配(files,opencode)；节点空闲",
+                "free_cpu_m": 7813,
+                "free_mem_mib": 5437,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-glm#82ff9b9fc8b5465aac6780f612e79f1a",
+                "agent_name": "opencode-glm",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 149.9,
+                "reason": "能力完全匹配(files,opencode)；节点空闲",
+                "free_cpu_m": 7813,
+                "free_mem_mib": 5437,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-glm#68a5df3ea7ea4be19b0de6eee96cbd9f",
+                "agent_name": "dsh-glm",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 76.2,
+                "reason": "缺少能力 opencode；部分能力匹配(files)；节点空闲",
+                "free_cpu_m": 31543,
+                "free_mem_mib": 4592,
+                "free_gpu_mib": 7453
+              },
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-qwen#1a019add57cd454394ad7490b47f79b8",
+                "agent_name": "dsh-qwen",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 76.2,
+                "reason": "缺少能力 opencode；部分能力匹配(files)；节点空闲",
+                "free_cpu_m": 31543,
+                "free_mem_mib": 4592,
+                "free_gpu_mib": 7453
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/analyst#ee36bc7612754753a50497be4122c6a7",
+                "agent_name": "analyst",
+                "kind": "llm",
+                "tags": [
+                  "analysis",
+                  "data",
+                  "llm",
+                  "logs",
+                  "research"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 54.9,
+                "reason": "缺少能力 files,opencode；通用兜底匹配；节点空闲",
+                "free_cpu_m": 7813,
+                "free_mem_mib": 5437,
+                "free_gpu_mib": 0
+              }
+            ],
+            "session_id": "ed55a68e2bc7483db4a99d5ee915c02a",
+            "task_id": "c-f47b9281c96eba62d9e27a916aae898d",
+            "output": "任务完成。已写入 report.txt，内容为 281；读回核对一致；已通过 MCP 交接，摘要只写 281。",
+            "stream_buffer": "任务完成。已写入 report.txt，内容为 281；读回核对一致；已通过 MCP 交接，摘要只写 281。",
+            "handoff": {
+              "summary": "281",
+              "artifacts": [],
+              "handoff_data": {},
+              "source": "mcp",
+              "actor": "opencode-qwen",
+              "at": 1797832603.0707858
+            },
+            "error": null,
+            "sub_messages": [
+              {
+                "id": "m-cc07755066",
+                "role": "coordinator",
+                "content": "[MosaicOS 任务协作] Run: coord-5d21d70410 | Step: s1 (会话文件写入与交接)\n\n总目标：只使用 opencode-qwen 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。\n\n当前步骤指令：使用会话码 753819（仅保留在会话上下文中，不得写入任何文件内容或交付摘要）。依次执行：1) 用会话文件工具创建 report.txt，内容为 281；2) 读回 report.txt 并核对内容与 281 一致；3) 通过 MCP 完成交接，交付摘要只写 281。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-5d21d70410', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+                "created_at": 1797832593.4854448
+              },
+              {
+                "id": "m-d98c2d2f5d",
+                "role": "tool",
+                "content": "调用工具 `workspace_write`",
+                "created_at": 1797832601.3910317,
+                "meta": {
+                  "tool": "workspace_write",
+                  "call_id": "8446146d1866456c89058477fcd1669d"
+                }
+              },
+              {
+                "id": "m-efbe7bd4f6",
+                "role": "tool",
+                "content": "调用工具 `workspace_read`",
+                "created_at": 1797832602.158792,
+                "meta": {
+                  "tool": "workspace_read",
+                  "call_id": "635f31954ed748e89fe44ecde08a4423"
+                }
+              },
+              {
+                "id": "m-1018ed28f3",
+                "role": "tool",
+                "content": "调用工具 `complete_step`",
+                "created_at": 1797832603.0477202,
+                "meta": {
+                  "tool": "complete_step",
+                  "call_id": "37813a7863594f129091cb00f6a8e469"
+                }
+              },
+              {
+                "id": "m-1598e76340",
+                "role": "system",
+                "content": "子 Agent 通过 MCP complete_step 提交交接摘要：281",
+                "created_at": 1797832603.0707984
+              },
+              {
+                "id": "m-a03c903a00",
+                "role": "agent",
+                "content": "任务完成。已写入 report.txt，内容为 281；读回核对一致；已通过 MCP 交接，摘要只写 281。",
+                "created_at": 1797832605.142267,
+                "meta": {
+                  "task_id": "c-f47b9281c96eba62d9e27a916aae898d"
+                }
+              },
+              {
+                "id": "m-2ab06d8811",
+                "role": "user",
+                "content": "读 report.txt，将内容改为 282 并读回核对。最后回答上轮记住但没有写到文件里的会话码及读回值。",
+                "created_at": 1797832605.1632476
+              },
+              {
+                "id": "m-d8503324c9",
+                "role": "agent",
+                "content": "会话码 753819，读回值 282。",
+                "created_at": 1797832616.238729,
+                "meta": {
+                  "task_id": "c-9a88d0d2edc46febb36c38ddee16f015"
+                }
+              }
+            ],
+            "started_at": 1797832593.4854357,
+            "finished_at": 1797832605.1422586,
+            "lease": {
+              "decision_id": "4c2b0e92c82240df984d9dbffc189afb",
+              "lease_id": "80c69fd5c109442eb5fc1b7f7ea5180b",
+              "host_id": "school",
+              "profile": {
+                "cpu_m": 500,
+                "mem_mib": 256,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 0,
+                "estimated_ms": 800
+              },
+              "effective": 0,
+              "wait_ms": 0.19921
+            },
+            "usage": {
+              "prompt_tokens": 3215,
+              "completion_tokens": 136
+            },
+            "correction": null
+          }
+        ],
+        "messages": [
+          {
+            "id": "m-90f803a10b",
+            "role": "user",
+            "content": "只使用 opencode-qwen 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。",
+            "created_at": 1797832593.4831972
+          },
+          {
+            "id": "m-1a25e2cab8",
+            "role": "coordinator",
+            "content": "单步任务，用户明确指定 opencode-qwen 且要求 fast。该代理具备 files、opencode、review、writing 标签，可完成会话文件写入/读回核对及 MCP 交接的全部操作。",
+            "created_at": 1797832593.4831996,
+            "meta": {
+              "mode": "fast",
+              "step_count": 1
+            }
+          },
+          {
+            "id": "m-8b3f48851d",
+            "role": "system",
+            "content": "计划已确认，系统正在根据实时资源状态分配节点并启动执行。",
+            "created_at": 1797832593.484694
+          },
+          {
+            "id": "m-91ec38a628",
+            "role": "coordinator",
+            "content": "步骤「会话文件写入与交接」已在 c/opencode-qwen 完成（交接方式：mcp）。",
+            "created_at": 1797832605.1422732,
+            "meta": {
+              "step_id": "s1"
+            }
+          },
+          {
+            "id": "m-d505c33b58",
+            "role": "coordinator",
+            "content": "全部步骤已完成，结果汇总如下：\n\n【会话文件写入与交接】281",
+            "created_at": 1797832605.1426966,
+            "meta": {
+              "kind": "run_completed"
+            }
+          }
+        ]
+      },
+      "resumed": {
+        "task_id": "c-9a88d0d2edc46febb36c38ddee16f015",
+        "session_id": "ed55a68e2bc7483db4a99d5ee915c02a",
+        "source": "mosaic://core/coordinator#internal",
+        "target": "mosaic://c/opencode-qwen#8418fd44bb354b3892a2f508058d88d8",
+        "hop_count": 1,
+        "blocking": false,
+        "parent_id": null,
+        "turn": 2,
+        "state": "completed",
+        "fingerprint": "de484a6e10521e2b683b4e1b4c5737c90aef1dc765603d8b67978fd24e19bb29",
+        "started_at": 1797832605.1633554,
+        "enqueued_at": 1797832605.1633554,
+        "dispatched_at": 1797832605.1638794,
+        "timeout_ms": 85000,
+        "priority": 0,
+        "attempt": 1,
+        "last_step": 3,
+        "ended_at": 1797832616.2384422,
+        "result": {
+          "pid": 3041386,
+          "text": "会话码 753819，读回值 282。",
+          "returncode": 0,
+          "truncated": false,
+          "harness_session_id": "ses_d68d49ed9ffeQxGmfc4X0Uv624",
+          "usage": {
+            "prompt_tokens": 3370,
+            "completion_tokens": 120
+          },
+          "level": "L0"
+        }
+      }
+    },
+    {
+      "name": "dsh-glm",
+      "run": {
+        "run_id": "coord-2606a014fb",
+        "planner": "model",
+        "prompt": "只使用 dsh-glm 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。",
+        "mode": "fast",
+        "status": "completed",
+        "analysis": "单步任务，用户指定 dsh-glm 执行文件写入、读回核对及 MCP 交接，所有操作在同一代理内完成。",
+        "created_at": 1797832618.0067885,
+        "updated_at": 1797832658.222059,
+        "steps": [
+          {
+            "step_id": "s1",
+            "agent_name": "dsh-glm",
+            "title": "会话文件写入与 MCP 交接",
+            "instruction": "保留会话码 753819（不写入文件、不出现在交付摘要）。使用会话文件工具将 report.txt 内容写为 281，然后读回核对内容一致，最后通过 MCP 交接，摘要只写 281。",
+            "required_capabilities": [
+              "dsh",
+              "files"
+            ],
+            "weight": "light",
+            "resources": {
+              "cpu_m": 500,
+              "mem_mib": 256,
+              "gpu_mib": 0
+            },
+            "depends_on": [],
+            "status": "completed",
+            "assigned_node": "b",
+            "assigned_agent": "mosaic://b/dsh-glm#68a5df3ea7ea4be19b0de6eee96cbd9f",
+            "assigned_agent_name": "dsh-glm",
+            "placement_reason": "选中 b/dsh-glm（评分 136.3：能力完全匹配(dsh,files)；节点空闲）",
+            "candidates": [
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-glm#68a5df3ea7ea4be19b0de6eee96cbd9f",
+                "agent_name": "dsh-glm",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": true,
+                "score": 136.3,
+                "reason": "能力完全匹配(dsh,files)；节点空闲",
+                "free_cpu_m": 31403,
+                "free_mem_mib": 4736,
+                "free_gpu_mib": 7439
+              },
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-qwen#1a019add57cd454394ad7490b47f79b8",
+                "agent_name": "dsh-qwen",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 136.3,
+                "reason": "能力完全匹配(dsh,files)；节点空闲",
+                "free_cpu_m": 31403,
+                "free_mem_mib": 4736,
+                "free_gpu_mib": 7439
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-glm#82ff9b9fc8b5465aac6780f612e79f1a",
+                "agent_name": "opencode-glm",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 89.4,
+                "reason": "缺少能力 dsh；部分能力匹配(files)；节点空闲",
+                "free_cpu_m": 7542,
+                "free_mem_mib": 5415,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-qwen#8418fd44bb354b3892a2f508058d88d8",
+                "agent_name": "opencode-qwen",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 89.4,
+                "reason": "缺少能力 dsh；部分能力匹配(files)；节点空闲",
+                "free_cpu_m": 7542,
+                "free_mem_mib": 5415,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/analyst#ee36bc7612754753a50497be4122c6a7",
+                "agent_name": "analyst",
+                "kind": "llm",
+                "tags": [
+                  "analysis",
+                  "data",
+                  "llm",
+                  "logs",
+                  "research"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 54.4,
+                "reason": "缺少能力 dsh,files；通用兜底匹配；节点空闲",
+                "free_cpu_m": 7542,
+                "free_mem_mib": 5415,
+                "free_gpu_mib": 0
+              }
+            ],
+            "session_id": "e329615c5dbc4d5496ba6c998e7b1de3",
+            "task_id": "c-21c6645e0e2e1226ae3b0f578612d489",
+            "output": "已完成本步骤：\n\n- 通过会话文件工具将 `report.txt` 写为 `281`（3 字节）\n- 读回核对，内容一致\n- 已通过 MCP 交接，摘要为 `281`\n\n会话码未写入任何文件，也未出现在交付摘要中。",
+            "stream_buffer": "已完成本步骤：\n\n- 通过会话文件工具将 `report.txt` 写为 `281`（3 字节）\n- 读回核对，内容一致\n- 已通过 MCP 交接，摘要为 `281`\n\n会话码未写入任何文件，也未出现在交付摘要中。",
+            "handoff": {
+              "summary": "281",
+              "artifacts": [],
+              "handoff_data": {},
+              "source": "mcp",
+              "actor": "dsh-glm",
+              "at": 1797832651.2080626
+            },
+            "error": null,
+            "sub_messages": [
+              {
+                "id": "m-3280fd6c07",
+                "role": "coordinator",
+                "content": "[MosaicOS 任务协作] Run: coord-2606a014fb | Step: s1 (会话文件写入与 MCP 交接)\n\n总目标：只使用 dsh-glm 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。\n\n当前步骤指令：保留会话码 753819（不写入文件、不出现在交付摘要）。使用会话文件工具将 report.txt 内容写为 281，然后读回核对内容一致，最后通过 MCP 交接，摘要只写 281。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-2606a014fb', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+                "created_at": 1797832618.009697
+              },
+              {
+                "id": "m-cc534845a4",
+                "role": "tool",
+                "content": "调用工具 `workspace_write`",
+                "created_at": 1797832630.1038523,
+                "meta": {
+                  "tool": "workspace_write",
+                  "call_id": "2fe042022b784d36899d611dd34a54a9"
+                }
+              },
+              {
+                "id": "m-7abf4be352",
+                "role": "tool",
+                "content": "调用工具 `workspace_read`",
+                "created_at": 1797832642.3794034,
+                "meta": {
+                  "tool": "workspace_read",
+                  "call_id": "59571f1fa56d4b7abda492c5c4238685"
+                }
+              },
+              {
+                "id": "m-57a4309e7f",
+                "role": "tool",
+                "content": "调用工具 `complete_step`",
+                "created_at": 1797832651.2022402,
+                "meta": {
+                  "tool": "complete_step",
+                  "call_id": "4ad457b7a8d94040b84dc5386a8d9c8f"
+                }
+              },
+              {
+                "id": "m-ed3c46bb4b",
+                "role": "system",
+                "content": "子 Agent 通过 MCP complete_step 提交交接摘要：281",
+                "created_at": 1797832651.2080743
+              },
+              {
+                "id": "m-734561e432",
+                "role": "agent",
+                "content": "已完成本步骤：\n\n- 通过会话文件工具将 `report.txt` 写为 `281`（3 字节）\n- 读回核对，内容一致\n- 已通过 MCP 交接，摘要为 `281`\n\n会话码未写入任何文件，也未出现在交付摘要中。",
+                "created_at": 1797832658.2217858,
+                "meta": {
+                  "task_id": "c-21c6645e0e2e1226ae3b0f578612d489"
+                }
+              }
+            ],
+            "started_at": 1797832618.0096867,
+            "finished_at": 1797832658.221779,
+            "lease": {
+              "decision_id": "94e9e095fbf5482089289150d2a6a78d",
+              "lease_id": "39be415238834e56ba9de4211a4f6c42",
+              "host_id": "local",
+              "profile": {
+                "cpu_m": 500,
+                "mem_mib": 256,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 0,
+                "estimated_ms": 800
+              },
+              "effective": 1,
+              "wait_ms": 0.31602
+            },
+            "usage": {
+              "prompt_tokens": 8948,
+              "completion_tokens": 429
+            }
+          }
+        ],
+        "messages": [
+          {
+            "id": "m-b023a5fc3b",
+            "role": "user",
+            "content": "只使用 dsh-glm 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。",
+            "created_at": 1797832618.0067914
+          },
+          {
+            "id": "m-3291fb8485",
+            "role": "coordinator",
+            "content": "单步任务，用户指定 dsh-glm 执行文件写入、读回核对及 MCP 交接，所有操作在同一代理内完成。",
+            "created_at": 1797832618.0067935,
+            "meta": {
+              "mode": "fast",
+              "step_count": 1
+            }
+          },
+          {
+            "id": "m-46d349db09",
+            "role": "system",
+            "content": "计划已确认，系统正在根据实时资源状态分配节点并启动执行。",
+            "created_at": 1797832618.008631
+          },
+          {
+            "id": "m-d82134979b",
+            "role": "coordinator",
+            "content": "步骤「会话文件写入与 MCP 交接」已在 b/dsh-glm 完成（交接方式：mcp）。",
+            "created_at": 1797832658.2217896,
+            "meta": {
+              "step_id": "s1"
+            }
+          },
+          {
+            "id": "m-1eaafc3cd6",
+            "role": "coordinator",
+            "content": "全部步骤已完成，结果汇总如下：\n\n【会话文件写入与 MCP 交接】281",
+            "created_at": 1797832658.2220585,
+            "meta": {
+              "kind": "run_completed"
+            }
+          }
+        ]
+      },
+      "original": {
+        "task_id": "c-21c6645e0e2e1226ae3b0f578612d489",
+        "session_id": "e329615c5dbc4d5496ba6c998e7b1de3",
+        "source": "mosaic://core/coordinator#internal",
+        "target": "mosaic://b/dsh-glm#68a5df3ea7ea4be19b0de6eee96cbd9f",
+        "hop_count": 1,
+        "blocking": false,
+        "parent_id": null,
+        "turn": 1,
+        "state": "completed",
+        "fingerprint": "678acee9e640686ba1d8a700393de8a6b627eef4e9c3cc7a1a0bd6d1519bbfd6",
+        "started_at": 1797832618.0100791,
+        "enqueued_at": 1797832618.0100791,
+        "dispatched_at": 1797832618.011123,
+        "timeout_ms": 300000,
+        "priority": 0,
+        "attempt": 1,
+        "last_step": 3,
+        "ended_at": 1797832658.2216089,
+        "result": {
+          "pid": 159897,
+          "text": "已完成本步骤：\n\n- 通过会话文件工具将 `report.txt` 写为 `281`（3 字节）\n- 读回核对，内容一致\n- 已通过 MCP 交接，摘要为 `281`\n\n会话码未写入任何文件，也未出现在交付摘要中。",
+          "returncode": 0,
+          "truncated": false,
+          "harness_session_id": "session-ea4903a5-e177-405c-878f-e9fe21e4b5f4",
+          "usage": {
+            "prompt_tokens": 8948,
+            "completion_tokens": 429
+          },
+          "level": "L0"
+        }
+      },
+      "resumed_run": {
+        "run_id": "coord-2606a014fb",
+        "planner": "model",
+        "prompt": "只使用 dsh-glm 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。",
+        "mode": "fast",
+        "status": "completed",
+        "analysis": "单步任务，用户指定 dsh-glm 执行文件写入、读回核对及 MCP 交接，所有操作在同一代理内完成。",
+        "created_at": 1797832618.0067885,
+        "updated_at": 1797832706.202289,
+        "steps": [
+          {
+            "step_id": "s1",
+            "agent_name": "dsh-glm",
+            "title": "会话文件写入与 MCP 交接",
+            "instruction": "保留会话码 753819（不写入文件、不出现在交付摘要）。使用会话文件工具将 report.txt 内容写为 281，然后读回核对内容一致，最后通过 MCP 交接，摘要只写 281。",
+            "required_capabilities": [
+              "dsh",
+              "files"
+            ],
+            "weight": "light",
+            "resources": {
+              "cpu_m": 500,
+              "mem_mib": 256,
+              "gpu_mib": 0
+            },
+            "depends_on": [],
+            "status": "completed",
+            "assigned_node": "b",
+            "assigned_agent": "mosaic://b/dsh-glm#68a5df3ea7ea4be19b0de6eee96cbd9f",
+            "assigned_agent_name": "dsh-glm",
+            "placement_reason": "选中 b/dsh-glm（评分 136.3：能力完全匹配(dsh,files)；节点空闲）",
+            "candidates": [
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-glm#68a5df3ea7ea4be19b0de6eee96cbd9f",
+                "agent_name": "dsh-glm",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": true,
+                "score": 136.3,
+                "reason": "能力完全匹配(dsh,files)；节点空闲",
+                "free_cpu_m": 31403,
+                "free_mem_mib": 4736,
+                "free_gpu_mib": 7439
+              },
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-qwen#1a019add57cd454394ad7490b47f79b8",
+                "agent_name": "dsh-qwen",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 136.3,
+                "reason": "能力完全匹配(dsh,files)；节点空闲",
+                "free_cpu_m": 31403,
+                "free_mem_mib": 4736,
+                "free_gpu_mib": 7439
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-glm#82ff9b9fc8b5465aac6780f612e79f1a",
+                "agent_name": "opencode-glm",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 89.4,
+                "reason": "缺少能力 dsh；部分能力匹配(files)；节点空闲",
+                "free_cpu_m": 7542,
+                "free_mem_mib": 5415,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-qwen#8418fd44bb354b3892a2f508058d88d8",
+                "agent_name": "opencode-qwen",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 89.4,
+                "reason": "缺少能力 dsh；部分能力匹配(files)；节点空闲",
+                "free_cpu_m": 7542,
+                "free_mem_mib": 5415,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/analyst#ee36bc7612754753a50497be4122c6a7",
+                "agent_name": "analyst",
+                "kind": "llm",
+                "tags": [
+                  "analysis",
+                  "data",
+                  "llm",
+                  "logs",
+                  "research"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 54.4,
+                "reason": "缺少能力 dsh,files；通用兜底匹配；节点空闲",
+                "free_cpu_m": 7542,
+                "free_mem_mib": 5415,
+                "free_gpu_mib": 0
+              }
+            ],
+            "session_id": "e329615c5dbc4d5496ba6c998e7b1de3",
+            "task_id": "c-21c6645e0e2e1226ae3b0f578612d489",
+            "output": "已完成本步骤：\n\n- 通过会话文件工具将 `report.txt` 写为 `281`（3 字节）\n- 读回核对，内容一致\n- 已通过 MCP 交接，摘要为 `281`\n\n会话码未写入任何文件，也未出现在交付摘要中。",
+            "stream_buffer": "已完成本步骤：\n\n- 通过会话文件工具将 `report.txt` 写为 `281`（3 字节）\n- 读回核对，内容一致\n- 已通过 MCP 交接，摘要为 `281`\n\n会话码未写入任何文件，也未出现在交付摘要中。",
+            "handoff": {
+              "summary": "281",
+              "artifacts": [],
+              "handoff_data": {},
+              "source": "mcp",
+              "actor": "dsh-glm",
+              "at": 1797832651.2080626
+            },
+            "error": null,
+            "sub_messages": [
+              {
+                "id": "m-3280fd6c07",
+                "role": "coordinator",
+                "content": "[MosaicOS 任务协作] Run: coord-2606a014fb | Step: s1 (会话文件写入与 MCP 交接)\n\n总目标：只使用 dsh-glm 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。\n\n当前步骤指令：保留会话码 753819（不写入文件、不出现在交付摘要）。使用会话文件工具将 report.txt 内容写为 281，然后读回核对内容一致，最后通过 MCP 交接，摘要只写 281。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-2606a014fb', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+                "created_at": 1797832618.009697
+              },
+              {
+                "id": "m-cc534845a4",
+                "role": "tool",
+                "content": "调用工具 `workspace_write`",
+                "created_at": 1797832630.1038523,
+                "meta": {
+                  "tool": "workspace_write",
+                  "call_id": "2fe042022b784d36899d611dd34a54a9"
+                }
+              },
+              {
+                "id": "m-7abf4be352",
+                "role": "tool",
+                "content": "调用工具 `workspace_read`",
+                "created_at": 1797832642.3794034,
+                "meta": {
+                  "tool": "workspace_read",
+                  "call_id": "59571f1fa56d4b7abda492c5c4238685"
+                }
+              },
+              {
+                "id": "m-57a4309e7f",
+                "role": "tool",
+                "content": "调用工具 `complete_step`",
+                "created_at": 1797832651.2022402,
+                "meta": {
+                  "tool": "complete_step",
+                  "call_id": "4ad457b7a8d94040b84dc5386a8d9c8f"
+                }
+              },
+              {
+                "id": "m-ed3c46bb4b",
+                "role": "system",
+                "content": "子 Agent 通过 MCP complete_step 提交交接摘要：281",
+                "created_at": 1797832651.2080743
+              },
+              {
+                "id": "m-734561e432",
+                "role": "agent",
+                "content": "已完成本步骤：\n\n- 通过会话文件工具将 `report.txt` 写为 `281`（3 字节）\n- 读回核对，内容一致\n- 已通过 MCP 交接，摘要为 `281`\n\n会话码未写入任何文件，也未出现在交付摘要中。",
+                "created_at": 1797832658.2217858,
+                "meta": {
+                  "task_id": "c-21c6645e0e2e1226ae3b0f578612d489"
+                }
+              },
+              {
+                "id": "m-5f8c504b11",
+                "role": "user",
+                "content": "读 report.txt，将内容改为 282 并读回核对。最后回答上轮记住但没有写到文件里的会话码及读回值。",
+                "created_at": 1797832658.2340596
+              },
+              {
+                "id": "m-5eccc600bd",
+                "role": "agent",
+                "content": "已完成：\n\n- 读取 `report.txt`，原内容为 `281`\n- 将内容改为 `282`（3 字节），读回核对一致\n\n上轮记住但没有写到文件里的会话码：**753819**\n本次读回值：**282**",
+                "created_at": 1797832706.2022858,
+                "meta": {
+                  "task_id": "c-c094f10614c1be1de86a7129bd660f9d"
+                }
+              }
+            ],
+            "started_at": 1797832618.0096867,
+            "finished_at": 1797832658.221779,
+            "lease": {
+              "decision_id": "94e9e095fbf5482089289150d2a6a78d",
+              "lease_id": "39be415238834e56ba9de4211a4f6c42",
+              "host_id": "local",
+              "profile": {
+                "cpu_m": 500,
+                "mem_mib": 256,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 0,
+                "estimated_ms": 800
+              },
+              "effective": 1,
+              "wait_ms": 0.31602
+            },
+            "usage": {
+              "prompt_tokens": 8948,
+              "completion_tokens": 429
+            },
+            "correction": null
+          }
+        ],
+        "messages": [
+          {
+            "id": "m-b023a5fc3b",
+            "role": "user",
+            "content": "只使用 dsh-glm 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。",
+            "created_at": 1797832618.0067914
+          },
+          {
+            "id": "m-3291fb8485",
+            "role": "coordinator",
+            "content": "单步任务，用户指定 dsh-glm 执行文件写入、读回核对及 MCP 交接，所有操作在同一代理内完成。",
+            "created_at": 1797832618.0067935,
+            "meta": {
+              "mode": "fast",
+              "step_count": 1
+            }
+          },
+          {
+            "id": "m-46d349db09",
+            "role": "system",
+            "content": "计划已确认，系统正在根据实时资源状态分配节点并启动执行。",
+            "created_at": 1797832618.008631
+          },
+          {
+            "id": "m-d82134979b",
+            "role": "coordinator",
+            "content": "步骤「会话文件写入与 MCP 交接」已在 b/dsh-glm 完成（交接方式：mcp）。",
+            "created_at": 1797832658.2217896,
+            "meta": {
+              "step_id": "s1"
+            }
+          },
+          {
+            "id": "m-1eaafc3cd6",
+            "role": "coordinator",
+            "content": "全部步骤已完成，结果汇总如下：\n\n【会话文件写入与 MCP 交接】281",
+            "created_at": 1797832658.2220585,
+            "meta": {
+              "kind": "run_completed"
+            }
+          }
+        ]
+      },
+      "resumed": {
+        "task_id": "c-c094f10614c1be1de86a7129bd660f9d",
+        "session_id": "e329615c5dbc4d5496ba6c998e7b1de3",
+        "source": "mosaic://core/coordinator#internal",
+        "target": "mosaic://b/dsh-glm#68a5df3ea7ea4be19b0de6eee96cbd9f",
+        "hop_count": 1,
+        "blocking": false,
+        "parent_id": null,
+        "turn": 2,
+        "state": "completed",
+        "fingerprint": "973f92b36b0e2c09a9c718c9a68e7ed338d50fc015790b6be539454a485711d3",
+        "started_at": 1797832658.2341776,
+        "enqueued_at": 1797832658.2341776,
+        "dispatched_at": 1797832658.2347276,
+        "timeout_ms": 85000,
+        "priority": 0,
+        "attempt": 1,
+        "last_step": 3,
+        "ended_at": 1797832706.2020998,
+        "result": {
+          "pid": 159897,
+          "text": "已完成：\n\n- 读取 `report.txt`，原内容为 `281`\n- 将内容改为 `282`（3 字节），读回核对一致\n\n上轮记住但没有写到文件里的会话码：**753819**\n本次读回值：**282**",
+          "returncode": 0,
+          "truncated": false,
+          "harness_session_id": "session-ea4903a5-e177-405c-878f-e9fe21e4b5f4",
+          "usage": {
+            "prompt_tokens": 10828,
+            "completion_tokens": 449
+          },
+          "level": "L0"
+        }
+      }
+    },
+    {
+      "name": "opencode-glm",
+      "run": {
+        "run_id": "coord-8e61084877",
+        "planner": "model",
+        "prompt": "只使用 opencode-glm 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。",
+        "mode": "fast",
+        "status": "needs_attention",
+        "analysis": "单步任务，用户指定 opencode-glm 代理，该代理具备 files/opencode/review/writing 标签，支持多轮 MCP 调用与会话文件操作，可一次性完成写入、读回核对及 MCP 交接。会话码仅在指令中传递用于运行时上下文，不要求出现在交付物中。",
+        "created_at": 1797832708.4936235,
+        "updated_at": 1797832748.793953,
+        "steps": [
+          {
+            "step_id": "s1",
+            "agent_name": "opencode-glm",
+            "title": "写入文件并 MCP 交接",
+            "instruction": "使用会话码 753819 的会话文件工具执行以下操作：1）向 report.txt 写入内容 '281'；2）读回 report.txt 并核对内容确为 281；3）通过 MCP 完成交接，交付摘要仅写 '281'。注意：会话码 753819 不得写入任何文件，也不得出现在最终交付摘要中。",
+            "required_capabilities": [
+              "files",
+              "opencode"
+            ],
+            "weight": "light",
+            "resources": {
+              "cpu_m": 500,
+              "mem_mib": 256,
+              "gpu_mib": 0
+            },
+            "depends_on": [],
+            "status": "failed",
+            "assigned_node": "c",
+            "assigned_agent": "mosaic://c/opencode-glm#82ff9b9fc8b5465aac6780f612e79f1a",
+            "assigned_agent_name": "opencode-glm",
+            "placement_reason": "选中 c/opencode-glm（评分 149.8：能力完全匹配(files,opencode)；节点空闲）",
+            "candidates": [
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-glm#82ff9b9fc8b5465aac6780f612e79f1a",
+                "agent_name": "opencode-glm",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": true,
+                "score": 149.8,
+                "reason": "能力完全匹配(files,opencode)；节点空闲",
+                "free_cpu_m": 7963,
+                "free_mem_mib": 5211,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/opencode-qwen#8418fd44bb354b3892a2f508058d88d8",
+                "agent_name": "opencode-qwen",
+                "kind": "opencode",
+                "tags": [
+                  "files",
+                  "opencode",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 149.8,
+                "reason": "能力完全匹配(files,opencode)；节点空闲",
+                "free_cpu_m": 7963,
+                "free_mem_mib": 5211,
+                "free_gpu_mib": 0
+              },
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-glm#68a5df3ea7ea4be19b0de6eee96cbd9f",
+                "agent_name": "dsh-glm",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 76.0,
+                "reason": "缺少能力 opencode；部分能力匹配(files)；节点空闲",
+                "free_cpu_m": 31391,
+                "free_mem_mib": 4420,
+                "free_gpu_mib": 7446
+              },
+              {
+                "node": "b",
+                "agent_uri": "mosaic://b/dsh-qwen#1a019add57cd454394ad7490b47f79b8",
+                "agent_name": "dsh-qwen",
+                "kind": "dsh",
+                "tags": [
+                  "dsh",
+                  "files",
+                  "review",
+                  "writing"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 76.0,
+                "reason": "缺少能力 opencode；部分能力匹配(files)；节点空闲",
+                "free_cpu_m": 31391,
+                "free_mem_mib": 4420,
+                "free_gpu_mib": 7446
+              },
+              {
+                "node": "c",
+                "agent_uri": "mosaic://c/analyst#ee36bc7612754753a50497be4122c6a7",
+                "agent_name": "analyst",
+                "kind": "llm",
+                "tags": [
+                  "analysis",
+                  "data",
+                  "llm",
+                  "logs",
+                  "research"
+                ],
+                "hw_ok": true,
+                "eligible": false,
+                "score": 54.8,
+                "reason": "缺少能力 files,opencode；通用兜底匹配；节点空闲",
+                "free_cpu_m": 7963,
+                "free_mem_mib": 5211,
+                "free_gpu_mib": 0
+              }
+            ],
+            "session_id": "b79496db6c8b4ef4913b7169bf1ce657",
+            "task_id": "c-509fa90a2c82153df9a96d6f5235d381",
+            "output": "281",
+            "stream_buffer": "281",
+            "handoff": null,
+            "error": "MISSING_HANDOFF",
+            "sub_messages": [
+              {
+                "id": "m-3ff8c67bdc",
+                "role": "coordinator",
+                "content": "[MosaicOS 任务协作] Run: coord-8e61084877 | Step: s1 (写入文件并 MCP 交接)\n\n总目标：只使用 opencode-glm 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。\n\n当前步骤指令：使用会话码 753819 的会话文件工具执行以下操作：1）向 report.txt 写入内容 '281'；2）读回 report.txt 并核对内容确为 281；3）通过 MCP 完成交接，交付摘要仅写 '281'。注意：会话码 753819 不得写入任何文件，也不得出现在最终交付摘要中。\n\n完成后建议调用 MCP 工具 complete_step(run_id='coord-8e61084877', step_id='s1', summary='...') 传递结构化结果给下游；若未调用，内核会自动提取你的最终输出作为兜底交接。",
+                "created_at": 1797832708.4966915
+              },
+              {
+                "id": "m-f4be22e889",
+                "role": "tool",
+                "content": "调用工具 `workspace_write`",
+                "created_at": 1797832718.7755077,
+                "meta": {
+                  "tool": "workspace_write",
+                  "call_id": "ba4351fe1ae54b60b14e120efa3f5f74"
+                }
+              },
+              {
+                "id": "m-ec48c8682c",
+                "role": "tool",
+                "content": "调用工具 `workspace_read`",
+                "created_at": 1797832724.276064,
+                "meta": {
+                  "tool": "workspace_read",
+                  "call_id": "ef3250d33a2c4f13bf3b5a7f787a1613"
+                }
+              },
+              {
+                "id": "m-42b6445c23",
+                "role": "alert",
+                "content": "执行异常（MISSING_HANDOFF）：281",
+                "created_at": 1797832748.7937906,
+                "meta": {
+                  "task_id": "c-509fa90a2c82153df9a96d6f5235d381"
+                }
+              }
+            ],
+            "started_at": 1797832708.4966755,
+            "finished_at": 1797832748.793785,
+            "lease": {
+              "decision_id": "e94f10579d554658bc4e6114c62174b6",
+              "lease_id": "02b4966407eb43da93e04ad1351ba52c",
+              "host_id": "school",
+              "profile": {
+                "cpu_m": 500,
+                "mem_mib": 256,
+                "gpu_mib": 0,
+                "gateway_slots": 0,
+                "input_bytes": 0,
+                "estimated_ms": 800
+              },
+              "effective": 1,
+              "wait_ms": 0.34324
+            }
+          }
+        ],
+        "messages": [
+          {
+            "id": "m-74af52d80c",
+            "role": "user",
+            "content": "只使用 opencode-glm 单步执行，保留会话码 753819（不要写到文件、不要出现在交付摘要）。用会话文件工具依次写 report.txt 内容为 281，读回核对，再用 MCP 交接，摘要只写 281。",
+            "created_at": 1797832708.4936287
+          },
+          {
+            "id": "m-f04b7f0c51",
+            "role": "coordinator",
+            "content": "单步任务，用户指定 opencode-glm 代理，该代理具备 files/opencode/review/writing 标签，支持多轮 MCP 调用与会话文件操作，可一次性完成写入、读回核对及 MCP 交接。会话码仅在指令中传递用于运行时上下文，不要求出现在交付物中。",
+            "created_at": 1797832708.4936335,
+            "meta": {
+              "mode": "fast",
+              "step_count": 1
+            }
+          },
+          {
+            "id": "m-20bbd8e5cf",
+            "role": "system",
+            "content": "计划已确认，系统正在根据实时资源状态分配节点并启动执行。",
+            "created_at": 1797832708.4955058
+          },
+          {
+            "id": "m-321b47ff11",
+            "role": "alert",
+            "content": "步骤「写入文件并 MCP 交接」（c/opencode-glm）执行异常：MISSING_HANDOFF。你可以直接在这里让我重试/重规划，或点击右侧子会话直接跟该 Agent 沟通修复后点击「同步结果并继续下游」。",
+            "created_at": 1797832748.7937949,
+            "meta": {
+              "step_id": "s1",
+              "task_id": "c-509fa90a2c82153df9a96d6f5235d381",
+              "kind": "step_failed"
+            }
+          }
+        ]
+      },
+      "original": {
+        "task_id": "c-509fa90a2c82153df9a96d6f5235d381",
+        "session_id": "b79496db6c8b4ef4913b7169bf1ce657",
+        "source": "mosaic://core/coordinator#internal",
+        "target": "mosaic://c/opencode-glm#82ff9b9fc8b5465aac6780f612e79f1a",
+        "hop_count": 1,
+        "blocking": false,
+        "parent_id": null,
+        "turn": 1,
+        "state": "failed",
+        "fingerprint": "61d9ef1a0dd901892e4cb3adf746340c63cb0329876283bced3fb469c32913c8",
+        "started_at": 1797832708.4971592,
+        "enqueued_at": 1797832708.4971592,
+        "dispatched_at": 1797832708.4983642,
+        "timeout_ms": 300000,
+        "priority": 0,
+        "attempt": 1,
+        "last_step": 2,
+        "ended_at": 1797832748.7936637,
+        "error": "MISSING_HANDOFF"
+      }
+    }
+  ],
+  "calls": [
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 1,
+      "start": 1797832575.3577585,
+      "tools": false,
+      "status": 200,
+      "seconds": 2.491,
+      "input": 2326,
+      "output": 217,
+      "estimate_cny": 0.0014512
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 2,
+      "start": 1797832579.1213245,
+      "tools": true,
+      "status": 200,
+      "seconds": 1.595,
+      "input": 2186,
+      "output": 70,
+      "estimate_cny": 0.0010424
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 3,
+      "start": 1797832580.7470472,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.753,
+      "input": 2276,
+      "output": 32,
+      "estimate_cny": 0.0009872
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 4,
+      "start": 1797832581.5264466,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.823,
+      "input": 2323,
+      "output": 52,
+      "estimate_cny": 0.001054
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 5,
+      "start": 1797832582.3692067,
+      "tools": true,
+      "status": 200,
+      "seconds": 1.129,
+      "input": 2466,
+      "output": 77,
+      "estimate_cny": 0.0011712
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 6,
+      "start": 1797832584.8837378,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.867,
+      "input": 2532,
+      "output": 32,
+      "estimate_cny": 0.0010896
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 7,
+      "start": 1797832585.7770858,
+      "tools": true,
+      "status": 200,
+      "seconds": 3.965,
+      "input": 2579,
+      "output": 46,
+      "estimate_cny": 0.001142
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 8,
+      "start": 1797832589.7561955,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.629,
+      "input": 2645,
+      "output": 32,
+      "estimate_cny": 0.0011348
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 9,
+      "start": 1797832590.4039097,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.798,
+      "input": 2692,
+      "output": 38,
+      "estimate_cny": 0.001168
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 10,
+      "start": 1797832591.2563906,
+      "tools": false,
+      "status": 200,
+      "seconds": 2.225,
+      "input": 2326,
+      "output": 182,
+      "estimate_cny": 0.0013672
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 11,
+      "start": 1797832599.2133582,
+      "tools": false,
+      "status": 200,
+      "seconds": 0.531,
+      "input": 856,
+      "output": 13,
+      "estimate_cny": 0.0003736
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 12,
+      "start": 1797832600.4201136,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.93,
+      "input": 2624,
+      "output": 43,
+      "estimate_cny": 0.0011528
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 13,
+      "start": 1797832601.4647477,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.672,
+      "input": 2687,
+      "output": 29,
+      "estimate_cny": 0.0011444
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 14,
+      "start": 1797832602.2934902,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.734,
+      "input": 2731,
+      "output": 31,
+      "estimate_cny": 0.0011668
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 15,
+      "start": 1797832603.1185336,
+      "tools": true,
+      "status": 200,
+      "seconds": 1.289,
+      "input": 2853,
+      "output": 33,
+      "estimate_cny": 0.0012204
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 16,
+      "start": 1797832610.5440187,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.971,
+      "input": 2879,
+      "output": 29,
+      "estimate_cny": 0.0012212
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 17,
+      "start": 1797832611.6517668,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.931,
+      "input": 2923,
+      "output": 43,
+      "estimate_cny": 0.0012724
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 18,
+      "start": 1797832612.9691775,
+      "tools": true,
+      "status": 200,
+      "seconds": 1.49,
+      "input": 2986,
+      "output": 29,
+      "estimate_cny": 0.001264
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 19,
+      "start": 1797832614.5492487,
+      "tools": true,
+      "status": 200,
+      "seconds": 0.668,
+      "input": 3030,
+      "output": 19,
+      "estimate_cny": 0.0012576
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 20,
+      "start": 1797832616.2552755,
+      "tools": false,
+      "status": 200,
+      "seconds": 1.75,
+      "input": 2326,
+      "output": 142,
+      "estimate_cny": 0.0012712
+    },
+    {
+      "model": "glm-5.4",
+      "index": 21,
+      "start": 1797832619.0225208,
+      "tools": true,
+      "status": 200,
+      "seconds": 11.061,
+      "input": 1968,
+      "output": 281,
+      "estimate_cny": 0.023612
+    },
+    {
+      "model": "glm-5.4",
+      "index": 22,
+      "start": 1797832630.1198707,
+      "tools": true,
+      "status": 200,
+      "seconds": 12.25,
+      "input": 2261,
+      "output": 29,
+      "estimate_cny": 0.0189
+    },
+    {
+      "model": "glm-5.4",
+      "index": 23,
+      "start": 1797832642.3962991,
+      "tools": true,
+      "status": 200,
+      "seconds": 8.797,
+      "input": 2296,
+      "output": 56,
+      "estimate_cny": 0.019936
+    },
+    {
+      "model": "glm-5.4",
+      "index": 24,
+      "start": 1797832651.2177393,
+      "tools": true,
+      "status": 200,
+      "seconds": 6.952,
+      "input": 2423,
+      "output": 63,
+      "estimate_cny": 0.021148
+    },
+    {
+      "model": "glm-5.4",
+      "index": 25,
+      "start": 1797832659.2903137,
+      "tools": true,
+      "status": 200,
+      "seconds": 14.127,
+      "input": 2473,
+      "output": 263,
+      "estimate_cny": 0.027148
+    },
+    {
+      "model": "glm-5.4",
+      "index": 26,
+      "start": 1797832673.4490187,
+      "tools": true,
+      "status": 200,
+      "seconds": 12.139,
+      "input": 2742,
+      "output": 40,
+      "estimate_cny": 0.023056
+    },
+    {
+      "model": "glm-5.4",
+      "index": 27,
+      "start": 1797832685.608907,
+      "tools": true,
+      "status": 200,
+      "seconds": 9.009,
+      "input": 2794,
+      "output": 19,
+      "estimate_cny": 0.022884
+    },
+    {
+      "model": "glm-5.4",
+      "index": 28,
+      "start": 1797832694.6413984,
+      "tools": true,
+      "status": 200,
+      "seconds": 11.511,
+      "input": 2819,
+      "output": 127,
+      "estimate_cny": 0.026108
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "index": 29,
+      "start": 1797832706.218754,
+      "tools": false,
+      "status": 200,
+      "seconds": 2.273,
+      "input": 2326,
+      "output": 214,
+      "estimate_cny": 0.001444
+    },
+    {
+      "model": "glm-5.4",
+      "index": 30,
+      "start": 1797832713.6088367,
+      "tools": false,
+      "status": 200,
+      "seconds": 7.458,
+      "input": 808,
+      "output": 109,
+      "estimate_cny": 0.009516
+    },
+    {
+      "model": "glm-5.4",
+      "index": 31,
+      "start": 1797832714.840012,
+      "tools": true,
+      "status": 200,
+      "seconds": 3.805,
+      "input": 2503,
+      "output": 49,
+      "estimate_cny": 0.021396
+    },
+    {
+      "model": "glm-5.4",
+      "index": 32,
+      "start": 1797832718.865461,
+      "tools": true,
+      "status": 200,
+      "seconds": 5.379,
+      "input": 2564,
+      "output": 15,
+      "estimate_cny": 0.020932
+    },
+    {
+      "model": "glm-5.4",
+      "index": 33,
+      "start": 1797832724.3355613,
+      "tools": true,
+      "status": 200,
+      "seconds": 11.983,
+      "input": 2585,
+      "output": 64,
+      "estimate_cny": 0.022472
+    },
+    {
+      "model": "glm-5.4",
+      "index": 34,
+      "start": 1797832736.4089258,
+      "tools": true,
+      "status": 200,
+      "seconds": 6.79,
+      "input": 2659,
+      "output": 84,
+      "estimate_cny": 0.023624
+    },
+    {
+      "model": "glm-5.4",
+      "index": 35,
+      "start": 1797832743.27176,
+      "tools": true,
+      "status": 200,
+      "seconds": 5.288,
+      "input": 2753,
+      "output": 144,
+      "estimate_cny": 0.026056
+    }
+  ]
+}

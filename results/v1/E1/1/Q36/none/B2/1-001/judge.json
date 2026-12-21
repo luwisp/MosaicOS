@@ -1,0 +1,29 @@
+{
+  "content_ok": true,
+  "process_ok": true,
+  "policy_ok": true,
+  "within_budget": true,
+  "passed": true,
+  "first_failure": null,
+  "failures": [],
+  "output_sha256": "8253b728ab098755a8858c584025a43c65aac58e0bda913608e65804adf74621",
+  "detail": {
+    "passed": true,
+    "status": 0,
+    "checks": {
+      "python_testcases/test_sqrt.py::test_sqrt[input_data0-1.4166666666666665]": "passed",
+      "python_testcases/test_sqrt.py::test_sqrt[input_data1-1.5]": "passed",
+      "python_testcases/test_sqrt.py::test_sqrt[input_data2-1.5]": "passed",
+      "python_testcases/test_sqrt.py::test_sqrt[input_data3-2]": "passed",
+      "python_testcases/test_sqrt.py::test_sqrt[input_data4-5.196164639727311]": "passed",
+      "python_testcases/test_sqrt.py::test_sqrt[input_data5-5.744627526262464]": "passed",
+      "python_testcases/test_sqrt.py::test_sqrt[input_data6-13.038404876679632]": "passed"
+    }
+  },
+  "wall_s": 11.426567803006037,
+  "invalid": null,
+  "state": "succeeded",
+  "error": "",
+  "case_id": "Q36",
+  "arm": "B2"
+}

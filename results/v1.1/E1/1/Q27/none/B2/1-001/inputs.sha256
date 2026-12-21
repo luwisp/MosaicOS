@@ -1,0 +1,12 @@
+{
+  "B": {
+    "python_programs/powerset.py": "3e3deb045ed61fbe82725cd7e7b0fb4d00f411f87f0f91358109ec0204c61ae9"
+  },
+  "C": {
+    "python_testcases/test_powerset.py": "9b0b816ba26a0a14fc8387946a2c1f08a85cb7c4e5d0c52c29e9fd640ae89d4e",
+    "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+    "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+    "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+    "json_testcases/powerset.json": "99b3a5af3674fdb4acc0f54921cc388a86999264f5ec03276b1f1eea5463e8c5"
+  }
+}

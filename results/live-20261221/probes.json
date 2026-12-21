@@ -1,0 +1,282 @@
+[
+  {
+    "model": "qwen4-35b-a3b",
+    "status": 200,
+    "code": null,
+    "elapsed": 0.82,
+    "answer": {
+      "name": "complete_step",
+      "arguments": "{\"summary\": \"695\"}"
+    },
+    "input": 195,
+    "output": 48,
+    "batch": "probe",
+    "estimate_cny": 0.0001932
+  },
+  {
+    "model": "glm-5.4",
+    "status": 400,
+    "code": "invalid_parameter_error",
+    "elapsed": 0.25,
+    "answer": "",
+    "input": 0,
+    "output": 0,
+    "batch": "probe",
+    "estimate_cny": 0.0
+  },
+  {
+    "model": "qwen4-max",
+    "status": 200,
+    "code": null,
+    "elapsed": 1.11,
+    "answer": {
+      "name": "complete_step",
+      "arguments": "{\"summary\": \"695\"}"
+    },
+    "input": 195,
+    "output": 29,
+    "batch": "probe",
+    "estimate_cny": 0.00282
+  },
+  {
+    "model": "qwen3.8-flash",
+    "status": 200,
+    "code": null,
+    "elapsed": 0.69,
+    "answer": {
+      "name": "complete_step",
+      "arguments": "{\"summary\": \"695\"}"
+    },
+    "input": 307,
+    "output": 28,
+    "batch": "probe",
+    "estimate_cny": 0.0003212
+  },
+  {
+    "model": "qwen3-coder-flash",
+    "status": 200,
+    "code": null,
+    "elapsed": 0.66,
+    "answer": {
+      "arguments": "{\"summary\": \"37 * 19 - 8 = 703 - 8 = 695\"}",
+      "name": "complete_step"
+    },
+    "input": 308,
+    "output": 43,
+    "batch": "probe",
+    "estimate_cny": 0.00048
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "status": 200,
+    "code": null,
+    "elapsed": 0.67,
+    "answer": {
+      "name": "complete_step",
+      "arguments": "{\"summary\": \"695\"}"
+    },
+    "input": 291,
+    "output": 37,
+    "batch": "probe",
+    "estimate_cny": 0.000878
+  },
+  {
+    "model": "kimi-k3.1-pro",
+    "status": 200,
+    "code": null,
+    "elapsed": 1.08,
+    "answer": {
+      "name": "complete_step",
+      "arguments": "{\"summary\":\"695\"}"
+    },
+    "input": 121,
+    "output": 42,
+    "batch": "probe",
+    "estimate_cny": 0.004429
+  },
+  {
+    "model": "MiniMax/MiniMax-M4",
+    "status": 400,
+    "code": null,
+    "elapsed": 0.26,
+    "answer": "",
+    "input": 0,
+    "output": 0,
+    "batch": "probe"
+  },
+  {
+    "model": "MiniMax/MiniMax-M3.1-Flash",
+    "status": 400,
+    "code": "invalid_parameter_error",
+    "elapsed": 0.65,
+    "answer": "",
+    "input": 0,
+    "output": 0,
+    "batch": "probe"
+  },
+  {
+    "model": "qwen3.5-35b-a3b",
+    "status": 200,
+    "code": null,
+    "elapsed": 0.53,
+    "answer": {
+      "arguments": "{\"summary\": \"621\"}",
+      "name": "complete_step"
+    },
+    "input": 298,
+    "output": 28,
+    "batch": "probe",
+    "estimate_cny": 0.0002088
+  },
+  {
+    "model": "glm-5.3",
+    "status": 400,
+    "code": "invalid_parameter_error",
+    "elapsed": 0.43,
+    "answer": "",
+    "input": 0,
+    "output": 0,
+    "batch": "probe",
+    "estimate_cny": 0.0
+  },
+  {
+    "model": "qwen3.8-27b",
+    "status": 200,
+    "code": null,
+    "elapsed": 0.57,
+    "answer": {
+      "arguments": "{\"summary\": \"695\"}",
+      "name": "complete_step"
+    },
+    "input": 307,
+    "output": 29,
+    "batch": "probe",
+    "estimate_cny": 0.001269
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "status": 200,
+    "code": null,
+    "elapsed": 2.04,
+    "answer": {
+      "arguments": "{\"summary\": \"695\"}",
+      "name": "complete_step"
+    },
+    "input": 300,
+    "output": 43,
+    "batch": "probe",
+    "estimate_cny": 0.004632
+  },
+  {
+    "model": "qwen3.8-max",
+    "status": 200,
+    "code": null,
+    "elapsed": 0.92,
+    "answer": {
+      "name": "complete_step",
+      "arguments": "{\"summary\": \"695\"}"
+    },
+    "input": 298,
+    "output": 28,
+    "batch": "probe",
+    "estimate_cny": 0.004584
+  },
+  {
+    "model": "kimi-k2.5",
+    "status": 200,
+    "code": null,
+    "elapsed": 0.61,
+    "answer": {
+      "arguments": "{\"summary\": \"695\"}",
+      "name": "complete_step"
+    },
+    "input": 76,
+    "output": 17,
+    "batch": "probe",
+    "estimate_cny": 0.000661
+  },
+  {
+    "model": "qwen3.6-35b-a3b",
+    "status": 200,
+    "code": null,
+    "elapsed": 0.58,
+    "answer": {
+      "arguments": "{\"summary\": \"695\"}",
+      "name": "complete_step"
+    },
+    "input": 298,
+    "output": 28,
+    "batch": "probe",
+    "estimate_cny": 0.0008388
+  },
+  {
+    "model": "glm-5.4",
+    "status": 400,
+    "code": "invalid_parameter_error",
+    "elapsed": 0.24,
+    "answer": "",
+    "input": 0,
+    "output": 0,
+    "batch": "retry",
+    "estimate_cny": 0.0
+  },
+  {
+    "model": "glm-5.3",
+    "status": 400,
+    "code": "invalid_parameter_error",
+    "elapsed": 0.67,
+    "answer": "",
+    "input": 0,
+    "output": 0,
+    "batch": "retry",
+    "estimate_cny": 0.0
+  },
+  {
+    "model": "MiniMax/MiniMax-M4",
+    "status": 400,
+    "code": null,
+    "elapsed": 0.39,
+    "answer": "",
+    "input": 0,
+    "output": 0,
+    "batch": "retry"
+  },
+  {
+    "model": "MiniMax/MiniMax-M3.1-Flash",
+    "status": 400,
+    "code": "invalid_parameter_error",
+    "elapsed": 0.51,
+    "answer": "",
+    "input": 0,
+    "output": 0,
+    "batch": "retry"
+  },
+  {
+    "model": "glm-5.4",
+    "status": 200,
+    "code": null,
+    "elapsed": 0.66,
+    "answer": {
+      "name": "complete_step",
+      "arguments": "{\"summary\": \"695\"}"
+    },
+    "input": 182,
+    "output": 13,
+    "batch": "glm",
+    "estimate_cny": 0.00182
+  },
+  {
+    "model": "glm-5.3",
+    "status": 200,
+    "code": null,
+    "elapsed": 0.95,
+    "answer": {
+      "name": "complete_step",
+      "arguments": "{\"summary\": \"695\"}"
+    },
+    "input": 182,
+    "output": 55,
+    "batch": "glm",
+    "estimate_cny": 0.002996
+  }
+]

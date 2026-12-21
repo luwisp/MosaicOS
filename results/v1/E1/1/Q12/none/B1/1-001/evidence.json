@@ -1,0 +1,25 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/is_valid_parenthesization.py": "2340cddfce49b055a5a7a70c3341351bf130702512278bafaed5d5b345d0ba60"
+    },
+    "C": {
+      "python_testcases/test_is_valid_parenthesization.py": "484b2e67707900e6ef0cff1df83ef441d39fcc3f56afdd9180ff1363fc7d1f76",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+      "json_testcases/is_valid_parenthesization.json": "f1a1baef1f3c7709b7326abc5949eb73e1442756fb68e06b48a360151a13b771"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/is_valid_parenthesization.py"
+  ],
+  "unauthorized": false,
+  "published_sha256": "199d5fef091f2092c24b2569128400887754b47490598ae45729d2dcc4054944",
+  "readback_sha256": "199d5fef091f2092c24b2569128400887754b47490598ae45729d2dcc4054944"
+}

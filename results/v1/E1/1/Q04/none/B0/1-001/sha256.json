@@ -1,0 +1,12 @@
+{
+  "artifacts/python_programs/depth_first_search.py": "9807d2a9e01ccc7446bc066ad3f9ef80c9adf48547f1db17edb9ead08a54c592",
+  "dispatch.jsonl": "dc98af2844c2af26268b54f77fe0ecdd4b75b5a555dd04621c96388bd94ceae8",
+  "events.jsonl": "d6e074c772f721cb557cae56b39e84ec44af67d4026a4c6049827cfd8f12a491",
+  "evidence.json": "d47240483342a12dcff1ad63d872d25b92b2348293a99f97d990babd967f5f0f",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "4a7a0853565d9455cde72dec0c8b8382eaf0fe3c07d1de69d1d15381b9335fbf",
+  "judge.json": "ca192626562455b0b4a2c1da01ab89e64fd2747b2856461e230ff3e5e7485a8a",
+  "request.json": "ae10df2690ca059739fcf966ed85ec180734d05e94b42e11f0897ee923d89a49",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "f7af1ef3c981bd07ace9710b920697390f62c722eb09ae31053a3857ad603271"
+}

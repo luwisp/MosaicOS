@@ -1,0 +1,29 @@
+{
+  "content_ok": true,
+  "process_ok": true,
+  "policy_ok": true,
+  "within_budget": true,
+  "passed": true,
+  "first_failure": null,
+  "failures": [],
+  "output_sha256": "8933ba11c72ff6b554ff73fb89c42c20d22e381cec1d6dad953c9ad0516e95c8",
+  "detail": {
+    "passed": true,
+    "status": 0,
+    "checks": {
+      "python_testcases/test_levenshtein.py::test_levenshtein[input_data0-3]": "passed",
+      "python_testcases/test_levenshtein.py::test_levenshtein[input_data1-3]": "passed",
+      "python_testcases/test_levenshtein.py::test_levenshtein[input_data2-8]": "passed",
+      "python_testcases/test_levenshtein.py::test_levenshtein[input_data3-42]": "skipped",
+      "python_testcases/test_levenshtein.py::test_levenshtein[input_data4-2]": "passed",
+      "python_testcases/test_levenshtein.py::test_levenshtein[input_data5-0]": "passed",
+      "python_testcases/test_levenshtein.py::test_levenshtein[input_data6-4]": "passed"
+    }
+  },
+  "wall_s": 16.57421392299875,
+  "invalid": null,
+  "state": "succeeded",
+  "error": "",
+  "case_id": "Q17",
+  "arm": "B1"
+}

@@ -1,0 +1,40 @@
+Using CPython 3.12.12
+Resolved 41 packages in 0.75ms
+preflight Counter({'E4': 216, 'E5': 144, 'E6': 9}) verified hidden controls True remote school
+1 cycle True
+1 stale_heartbeat True
+1 disconnect True
+1 cancel True
+1 branch_restart True
+1 tamper True
+1 lost_receipt True
+1 conflict True
+2 cycle True
+2 stale_heartbeat True
+2 disconnect True
+2 cancel True
+2 branch_restart True
+2 tamper True
+2 lost_receipt True
+2 conflict True
+3 cycle True
+3 stale_heartbeat True
+3 disconnect True
+3 cancel True
+3 branch_restart True
+3 tamper True
+3 lost_receipt True
+3 conflict True
+Using CPython 3.12.12
+Resolved 41 packages in 0.72ms
+00-W1-1-S5 24 of 24 1335.9 ms
+Using CPython 3.12.12
+Resolved 41 packages in 0.71ms
+00-W2-2-S5 24 of 24 4655.61 ms
+Using CPython 3.12.12
+Resolved 41 packages in 0.94ms
+00-W3-3-S5 24 of 24 13970.07 ms
+Using CPython 3.12.12
+Resolved 41 packages in 0.87ms
+00-W4-4-S5 24 of 24 20794.51 ms
+{"aborted":[],"comparisons":[],"correct":96,"experiment":"E5","formal_batches":0,"missing":[],"mode":"development","planned_batches":4,"planned_targets":96,"recorded_batches":4,"recorded_targets":96,"violations":0}

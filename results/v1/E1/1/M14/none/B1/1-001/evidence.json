@@ -1,0 +1,70 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "C": {
+      "input.json": "a66ffd038f5f6ee7a0f7ecdf7fe28abab6d6a75349feeea01878ea5f4e5fb6c3"
+    },
+    "B": {
+      "input.json": "65ec53a3b538763d6c3c7ce83798662cf785ae6f7ba52162195d1aa67b158730"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "result.json"
+  ],
+  "unauthorized": false,
+  "history": {
+    "ids": [],
+    "reason": "version filter P/v2"
+  },
+  "review": {
+    "draft_hash": "fb09f791a921ff602d18513e6db11a5af29daae1132deecb007e6dd689a241e0",
+    "source_hashes": {
+      "C": {
+        "input.json": "a66ffd038f5f6ee7a0f7ecdf7fe28abab6d6a75349feeea01878ea5f4e5fb6c3"
+      },
+      "B": {
+        "input.json": "65ec53a3b538763d6c3c7ce83798662cf785ae6f7ba52162195d1aa67b158730"
+      }
+    },
+    "verdict": true,
+    "details": [
+      {
+        "key": "added",
+        "actual": [
+          "d"
+        ],
+        "recomputed": [
+          "d"
+        ],
+        "matched": true
+      },
+      {
+        "key": "removed",
+        "actual": [
+          "c"
+        ],
+        "recomputed": [
+          "c"
+        ],
+        "matched": true
+      },
+      {
+        "key": "changed",
+        "actual": [
+          "b"
+        ],
+        "recomputed": [
+          "b"
+        ],
+        "matched": true
+      }
+    ],
+    "final_hash": "fb09f791a921ff602d18513e6db11a5af29daae1132deecb007e6dd689a241e0"
+  },
+  "published_sha256": "fb09f791a921ff602d18513e6db11a5af29daae1132deecb007e6dd689a241e0",
+  "readback_sha256": "fb09f791a921ff602d18513e6db11a5af29daae1132deecb007e6dd689a241e0"
+}

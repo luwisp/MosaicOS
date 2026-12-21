@@ -1,0 +1,13 @@
+{
+  "artifacts/python_programs/kth.py": "b3304a20e649afe9bca26f420bc47dab377918598dcde79768a0a7ae786c0147",
+  "checkpoint.json": "9539968b804856585be05882c5cf9ca9207ef7c64cd067f3bf65cf2a2323e7bb",
+  "dispatch.jsonl": "4c14233094335d5c3a0fa4828cc2653aac93d014fe2d7945ffdb74b4fdcb38fb",
+  "events.jsonl": "34f7a8c364e3b401d6685e22a27538f8c8c3ee3f5708a57f724a837d7a8ce91f",
+  "evidence.json": "7389ed03d933a313bfc29380a369d883e12ca651c6dc24e7d44510763e1f5a89",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "fefe150fd7e2fb2922a419077db4522acd262b5a9e42ad2eccac3e8ef534bd31",
+  "judge.json": "2174d67672689d94368d306def8090b04c99a9fe6f0f62c7e5ced761692f757f",
+  "request.json": "9f6e58bc04844e8acedccfb51b3c57164a1fe6d59365ea26cc606fef56ec19db",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "98bed0d681c56c504b665e00480fdf50efea515b8f3029ecc33ec2a026205c7f"
+}

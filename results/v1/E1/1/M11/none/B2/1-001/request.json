@@ -1,0 +1,13 @@
+{
+  "goal": "修复 solution.py 的 solve(x)。字符串去两端空白、转小写，将连续空白改成一个连字符。 在 C 上复测，提交补丁。 B 为待改源码，C 为公开 [输入,期望] 样例。提交 solution.py，保留函数签名。 发布到 C 的本次任务目录，回读验证并汇报。",
+  "target": "solution.py",
+  "run_id": "e1-da4c3bcdd24e45278a40aa62b07522bc",
+  "files": {
+    "B": [
+      "solution.py"
+    ],
+    "C": [
+      "input.json"
+    ]
+  }
+}

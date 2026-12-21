@@ -1,0 +1,26 @@
+{
+  "E7": {
+    "planned": 24,
+    "observed": 24,
+    "passed": 24
+  },
+  "E5": {
+    "mode": "development",
+    "formal_batches": 0,
+    "planned_formal": 144,
+    "observed_targets": 96,
+    "correct": 96,
+    "violations": 0
+  },
+  "E4": {
+    "recorded_targets": 0,
+    "planned_targets": 216,
+    "correct": null
+  },
+  "E6": {
+    "recorded_targets": 0,
+    "planned_targets": 108,
+    "correct": null
+  },
+  "development": {}
+}

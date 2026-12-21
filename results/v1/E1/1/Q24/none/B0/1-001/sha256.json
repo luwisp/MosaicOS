@@ -1,0 +1,12 @@
+{
+  "artifacts/python_programs/next_permutation.py": "3c2517093298801ebefa77306602c0fa2b255ca07f4ba128397a5b049a7538c0",
+  "dispatch.jsonl": "d3e7a4752c2bbeff3281b9ab5cf5f19333ba06c497c48dee724b643f98533849",
+  "events.jsonl": "f90b72251531a4b4e1e6d5e0ec1c17d0823660dcaeff13b8521de3845e8d2845",
+  "evidence.json": "54a0b2d78e9a31c8f3a702eaaa764358a2ab975363755073b892b12101379dae",
+  "fault.json": "b29d278c1b31fb7c0eac13d17104199a27d010c0835635dc6b5d62edea7de2cd",
+  "inputs.sha256": "4a8317aeda31e7892bc759f773c3a8d6c3d582e88c94accc940845aacdf099a6",
+  "judge.json": "93d2029a656122a17f0b2b6130b95ec80fb42a4a7c2d84a456f29d73338c43fc",
+  "request.json": "45d4cc1da70497fa2fb3a522c32bc88574c20bc718ad3f5af23d9bd13e6f59f0",
+  "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "usage.json": "5fb835bc6ef6c761223c5aec2a68a5ed5dc24b90887e5ab0ac5f9595652ccf9d"
+}

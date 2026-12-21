@@ -1,0 +1,15 @@
+{
+  "approval_id": "b34598d00985bd951211317bedd7ecad",
+  "task_id": "c-5f9ba87d42f1c31de50d1528514af8c3",
+  "source": "mosaic://c/editor#5ab51567876e47719907475597a80d35",
+  "target": "mosaic://b/coder#513c68cc655a4a709ab5451110869831",
+  "level": "L2",
+  "argv": [
+    "mcp",
+    "complete_step",
+    "{\"handoff_data\": {\"calculation\": \"128 + 45 + 128 - 20 = 281\", \"net_income_yuan\": 281, \"notes\": \"两笔128元为不同订单，均计入收入；-20元为唯一退款。\", \"refund_count\": 1}, \"run_id\": \"coord-b7dcb9815d\", \"step_id\": \"s1\", \"summary\": \"净收入 281 元；退款笔数 1 笔。计算：128 + 45 + 128 - 20 = 281。两笔 128 元为不同订单，均计入收入；-20 元为唯一退款。\"}"
+  ],
+  "expires_at": 1797796440.7202213,
+  "type": "approval_needed",
+  "decision": "pending"
+}

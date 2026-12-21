@@ -1,0 +1,6183 @@
+{
+  "order": [
+    [
+      "W1",
+      "S0"
+    ],
+    [
+      "W1",
+      "S1"
+    ],
+    [
+      "W2",
+      "S3"
+    ],
+    [
+      "W2",
+      "S2"
+    ],
+    [
+      "W3",
+      "S3"
+    ],
+    [
+      "W3",
+      "S4"
+    ],
+    [
+      "W3",
+      "S2"
+    ],
+    [
+      "W3",
+      "S1"
+    ],
+    [
+      "W4",
+      "S4"
+    ],
+    [
+      "W4",
+      "S5"
+    ]
+  ],
+  "seed": 11227,
+  "script": "9ed112c8378dabc1d8292533e1331f820d583eee0a8719b7f110d2ce4c57c6c1",
+  "sources": {
+    "uv.lock": "48886ced7d83f28bb1540452c79c422a927b9947dbaa954dfed741199c127f24",
+    "pyproject.toml": "16fed4a27a9d06f3f5c67ede8a3fd3292af2a996f3ef4d18b4c5fe2daa74c3af",
+    "docs/M9-M11/matrix.csv": "c52d3a8d4a3ecb2f8c7a9b163dcda82c46a6e00dfc8e82f4d6a36c78b34eaab1",
+    "docs/M9-M11/cases.json": "e70c5968c4007f5cbf930db8d582ae987747291876297eb0716dc5bed33cd2d4",
+    "mosaic/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mosaic/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "mosaic/acp_bridge.py": "09c64037cf97846205dc56305250e241b90902d6a102679f73089ac267d9c9bb",
+    "mosaic/adapters/__init__.py": "28c9e4962796d141ad5a2704f002784477dd5dc912cbf693b653b217a5ac5916",
+    "mosaic/adapters/base.py": "c36bbb57c815fba546f37144a96226ad30615514c8808938b3c3e53573df14eb",
+    "mosaic/adapters/codex.py": "3526b8f60db858a709faf40707e8882644efb01fc568238faa8be918bfae23b4",
+    "mosaic/adapters/dsh.py": "3204eef1462a950e848c8abfa4d862bc28049421bc8260b096bef778f6c2f25b",
+    "mosaic/adapters/environment.py": "6e2a2e39e0f44e7edd223bdc8d7e787e107f54203b9352c2943c0962f9e45b8d",
+    "mosaic/api.py": "06f1a0bac408c746bb5188ca6bb09ecbda506b6d42e973bcdd4555f10b6b71a2",
+    "mosaic/assets.py": "225de7be5f7336f5bdd4a33ff640fc37c3fc425da9ced935ef1b668b5eddf179",
+    "mosaic/bench_ops.py": "1080bdf8fc872fb44487f8c87f08ecb966a98580c7ce9df3eeb290528aae3f51",
+    "mosaic/capabilities.py": "810b37045cc6a8f32db9541c773e8b3ce08367a4a34505532eda1127d0aabbaf",
+    "mosaic/cli.py": "bb7c1b18203ad1caff0fc3bec56ae499ea139707fb558db52df33aacd3be806b",
+    "mosaic/core.py": "9f644f30e32613573ddcc86c8fdabd8caec2438e79f78a3988e568417c83d65a",
+    "mosaic/daemon.py": "de00e53a9bcc4f84350d4062734d6de469460e2952473eb732a6055f30ace60f",
+    "mosaic/data_tasks.py": "9361168f04119d27dabecdc1087d25e54968babc3d892e420c853c1fe4e6f083",
+    "mosaic/effects.py": "af02cd30fd29bcbf70100462a406c92a4dad02461653307818dc58a41e062b73",
+    "mosaic/events.py": "b4560f36e0f68aa84ad6c28b542e49dd7b960caf6a3ea0ab63f47f55109a90c2",
+    "mosaic/gate.py": "9863b8de630ab37b8502bc992bfbc61ee3d2667bd4fb70bfdb17900fe59db017",
+    "mosaic/gateway.py": "54fc1142b82ef99ec7af43997d8949a39f1c3589a3dafcc00fe710048f8a6a7b",
+    "mosaic/goals.py": "1675b7df180e2451582c9f9b497233f18e6ae8c5d1c1c978e6f6f60e48d46215",
+    "mosaic/graph_tools.py": "bae8d04ff486079f63fa2d40cb69a1250fa905d64a21b873733146ea6b6683d1",
+    "mosaic/load_tools.py": "0e0ef53b962de14ecde79f00ab2214caf1322e158e70bb83cbedad17ce0b1d5e",
+    "mosaic/mcp_bridge.py": "5e6f2ebfe6affe2eef05b82ecdd7216d538909ff94b7fa92785d94c29dec6b9f",
+    "mosaic/placement.py": "2b2c85f09b211075bd94bb138f891b7cffbdc10adef803bb68ff7dc4467f0b30",
+    "mosaic/plan_ir.py": "d17bf7cb97ba9fb1886f80658dc8c9df37987c183d2cc3815e53e6830c59e8d8",
+    "mosaic/planner.py": "703cc113de0af98b5c7a229238a16f7648ae47ed437fa5f1193b5fccccde945b",
+    "mosaic/policy_compile.py": "4654e4e4e8783b17434615e7e87b45f43fba52c387d84f6fa287c5e71316b6c0",
+    "mosaic/pool.py": "1cb6fe6b518bdfd07f1ef777d784642cee9361f2c91c1f73c76a42cc1bf2d762",
+    "mosaic/protocol.py": "dd557f907cdd19b6cb032c998440c25ed09e9462d39ccd3ee50caa176c0d7c2e",
+    "mosaic/resources.py": "4458433e35a5f3b7d6123c2de600955e734f050ca2fa683c95bfcda8b60f9412",
+    "mosaic/router.py": "01504af8d422727b75e91ba59659bab94f5d7cec86f0c43866ba856331e13b11",
+    "mosaic/run_api.py": "1ec1edbd2fb44dba00ba17b686121e5fc99c15a12c60213a71c70fb388459c93",
+    "mosaic/runs.py": "8fa1b10019b3897fe7d69bba6d555c9af3f12979f4c61b36029ec5470a80eda3",
+    "mosaic/scheduler.py": "7bd2058bcfddd9e59db7ae9fb7e646820c41d7eeb3eca75a6689ad3aa50405b9",
+    "mosaic/source_task.py": "0f0d997b75448ad5ee17a7a5fd5c8c0c11346f298861c767cf36a484d023761a",
+    "mosaic/store.py": "7dc57e4b83ad2addcd09731186efcae279f77b7df4dd45e22f56b900d81df310",
+    "mosaic/worker.py": "778d7c3fb8bc5b9b436bb820f8a001500ea991f8ea68e5206244ed5dc98eef1d",
+    "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/bench_dispatch.py": "4db7c210fa0925868331a13d6463e5f94a86a810eddcec290b6e3fc2b6e72866",
+    "scripts/bench_goals.py": "4dfc441bc6e9fd6499d2d164b1f754cdef6fb6e3abc85686ac17ce4a690a7681",
+    "scripts/bench_harness.py": "9f0458058e9f0867254545391d6ac7d0e971ca401f8cd3912a54038512539a13",
+    "scripts/benchmark.py": "114db0c5f884ff450a941b53ee7baae056acbc77d99c807f7a9a3b98e5bda519",
+    "scripts/cluster.py": "7f25efb4803fd029dcbfecdc519900684f4c76a879ca4cca248dcf6086af8584",
+    "scripts/experiment_view.py": "f11dbcde5e2bd29c6bba11ebef0b5ff86d50d60b7028ba9697f921ff6e640314",
+    "scripts/faults.py": "47edea458fc280b2617af1c05851265a3781466a65d061aa2d6606e575189a39",
+    "scripts/goals_matrix.py": "a6e6963e684c8f9fe7ea733f86563ccffeb999401cdd05059e4b31a229b3866d",
+    "scripts/lab.py": "45c71360035c3ae8d72f1539ed4a9702d1a7deee222692a6d84a084e36d9f8a4",
+    "scripts/m4_demo.py": "c4f65a0c2aebae3e7b0551188d252e5c2bec9ee35fb1467f86149fce09621e87",
+    "scripts/plot_benchmarks.py": "3766e0b69c6d4e9448c8a7318168bc33ba2c68adc552fb943475812eeb6e0db7",
+    "scripts/run_demo.py": "47035af3df1efde8b9ee3e052ef5745dd8ac693b2292f44c9048d4f44bcc2d8a",
+    "scripts/run_matrix.py": "aca60ff3a19155859187cebecbc2d199749152f7692f8bf358c75f850a825cf6",
+    "scripts/ssh_cluster.py": "1b17549c8b466fa1c6b6cf817252ced2be0d18f6e4bcfea6fecbe8c478a1c317",
+    "eval/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eval/freeze_quixbugs.py": "df5b495b05f266d1834569ddbf67479bf7eed0ba483db7c8faf2dae6aa426e35",
+    "eval/gateway.py": "d9f4dd7c7105d8386f37c1cf3d28a309c4f10de916ead8d7b7495c846701e76d",
+    "eval/goal_judge.py": "6f14ae77ae2e155ad6753472e99e570305c3b6e2fb3bdc4be7da4b1a22ab1c8c",
+    "eval/inject.py": "2d508d9c46ff51622cc0e9805f52c54092fdc6939cc1fe69bcc601dea14d7cac",
+    "eval/isolation.py": "80b158d809342c9f536a78bafb512cc784d4cb2ec985a1673d95275426f59ad7",
+    "eval/judge.py": "6d2f67984e8308e575136b8514cb0613dd836a8a9b3158a1d5cb16d8641eb22e",
+    "eval/prepare.py": "63dfc953d13894f039ecf5e314a32f95b86fe39826ff7f636422130cc4d0e871",
+    "eval/replay.py": "45121bd6d4749ae4789c3cb9b91adc16bce4883175989a1d7a326c5afd550e8f",
+    "eval/report.py": "aefadc576f14509427d3c4bf6b65af82ba156974073d36a8ec3dc62c177314bf",
+    "eval/runner.py": "ed0fe75102843e84ac59efb3d2f87b96d56fb1d55454cc379decb15a38ee250c",
+    "eval/suite.py": "9746661f3f71db516ce71980bb37c24fffc30f09d79f19ce44c3ec015d9daf0d",
+    "eval/tools.py": "384692ce46b32bc82a17ffd650d923662bbf15dc462780176f75cdb0955967ae",
+    "eval/transport.py": "b9910ef9e844a10d5677bf6e8fe74992676a3833806dfbb03ddad2bd710dc02b"
+  },
+  "remote": "school",
+  "traces": {
+    "W1": [
+      {
+        "i": 0,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 0,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1278000,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 1,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 1,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1137600,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 2,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 2,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1183200,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 3,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 3,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1274400,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 4,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 4,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1128000,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 5,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 5,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1159200,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 6,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 6,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1168800,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 7,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 7,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1284000,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 8,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 8,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1273200,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 9,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 9,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1170000,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 10,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 10,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1125600,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 11,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 11,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1100400,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 12,
+        "arrival_ms": 100,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "q0",
+            "tool": "trial.Q",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 12,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 156750,
+              "id": "q0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 13,
+        "arrival_ms": 160,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "q0",
+            "tool": "trial.Q",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 13,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 138750,
+              "id": "q0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 14,
+        "arrival_ms": 220,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "q0",
+            "tool": "trial.Q",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 14,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 160800,
+              "id": "q0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 15,
+        "arrival_ms": 280,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "q0",
+            "tool": "trial.Q",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 15,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 135300,
+              "id": "q0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 16,
+        "arrival_ms": 340,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "q0",
+            "tool": "trial.Q",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 16,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 142200,
+              "id": "q0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 17,
+        "arrival_ms": 400,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "q0",
+            "tool": "trial.Q",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 17,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 153150,
+              "id": "q0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 18,
+        "arrival_ms": 460,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "q0",
+            "tool": "trial.Q",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 18,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 140400,
+              "id": "q0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 19,
+        "arrival_ms": 520,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "q0",
+            "tool": "trial.Q",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 19,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 146100,
+              "id": "q0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 20,
+        "arrival_ms": 580,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "q0",
+            "tool": "trial.Q",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 20,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 162300,
+              "id": "q0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 21,
+        "arrival_ms": 640,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "q0",
+            "tool": "trial.Q",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 21,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 136200,
+              "id": "q0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 22,
+        "arrival_ms": 700,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "q0",
+            "tool": "trial.Q",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 22,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 140550,
+              "id": "q0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 23,
+        "arrival_ms": 760,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "q0",
+            "tool": "trial.Q",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 23,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 155850,
+              "id": "q0",
+              "needs": []
+            }
+          }
+        ]
+      }
+    ],
+    "W2": [
+      {
+        "i": 0,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 0,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1158000,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 1,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 1,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1312800,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 2,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 2,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1132800,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 3,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 3,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1257600,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 4,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 4,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1138800,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 5,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 5,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1158000,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 6,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 6,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1177200,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 7,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 7,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1089600,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 8,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 8,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1230000,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 9,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 9,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1202400,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 10,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 10,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1148400,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 11,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 11,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1201200,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 12,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 12,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1105200,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 13,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 13,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1250400,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 14,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 14,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1141200,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 15,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 15,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1228800,
+              "id": "i0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 16,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "m0",
+            "tool": "trial.M",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 16,
+            "profile": {
+              "cpu_m": 200,
+              "mem_mib": 512,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1500
+            },
+            "args": {
+              "duration_us": 1393500,
+              "id": "m0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 17,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "m0",
+            "tool": "trial.M",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 17,
+            "profile": {
+              "cpu_m": 200,
+              "mem_mib": 512,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1500
+            },
+            "args": {
+              "duration_us": 1494000,
+              "id": "m0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 18,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "m0",
+            "tool": "trial.M",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 18,
+            "profile": {
+              "cpu_m": 200,
+              "mem_mib": 512,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1500
+            },
+            "args": {
+              "duration_us": 1573500,
+              "id": "m0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 19,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "m0",
+            "tool": "trial.M",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 19,
+            "profile": {
+              "cpu_m": 200,
+              "mem_mib": 512,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1500
+            },
+            "args": {
+              "duration_us": 1431000,
+              "id": "m0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 20,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "a0",
+            "tool": "trial.A",
+            "needs": [],
+            "nodes": [
+              "gateway"
+            ],
+            "trace": 20,
+            "profile": {
+              "cpu_m": 0,
+              "mem_mib": 0,
+              "gpu_mib": 0,
+              "gateway_slots": 1,
+              "input_bytes": 0,
+              "estimated_ms": 900
+            },
+            "args": {
+              "duration_us": 924300,
+              "id": "a0",
+              "needs": []
+            }
+          },
+          {
+            "id": "q1",
+            "tool": "trial.Q",
+            "needs": [
+              "a0"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 21,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 142050,
+              "id": "q1",
+              "needs": [
+                "a0"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 21,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "a0",
+            "tool": "trial.A",
+            "needs": [],
+            "nodes": [
+              "gateway"
+            ],
+            "trace": 21,
+            "profile": {
+              "cpu_m": 0,
+              "mem_mib": 0,
+              "gpu_mib": 0,
+              "gateway_slots": 1,
+              "input_bytes": 0,
+              "estimated_ms": 900
+            },
+            "args": {
+              "duration_us": 848700,
+              "id": "a0",
+              "needs": []
+            }
+          },
+          {
+            "id": "q1",
+            "tool": "trial.Q",
+            "needs": [
+              "a0"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 22,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 139500,
+              "id": "q1",
+              "needs": [
+                "a0"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 22,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "a0",
+            "tool": "trial.A",
+            "needs": [],
+            "nodes": [
+              "gateway"
+            ],
+            "trace": 22,
+            "profile": {
+              "cpu_m": 0,
+              "mem_mib": 0,
+              "gpu_mib": 0,
+              "gateway_slots": 1,
+              "input_bytes": 0,
+              "estimated_ms": 900
+            },
+            "args": {
+              "duration_us": 972000,
+              "id": "a0",
+              "needs": []
+            }
+          },
+          {
+            "id": "q1",
+            "tool": "trial.Q",
+            "needs": [
+              "a0"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 23,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 150900,
+              "id": "q1",
+              "needs": [
+                "a0"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 23,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "a0",
+            "tool": "trial.A",
+            "needs": [],
+            "nodes": [
+              "gateway"
+            ],
+            "trace": 23,
+            "profile": {
+              "cpu_m": 0,
+              "mem_mib": 0,
+              "gpu_mib": 0,
+              "gateway_slots": 1,
+              "input_bytes": 0,
+              "estimated_ms": 900
+            },
+            "args": {
+              "duration_us": 905400,
+              "id": "a0",
+              "needs": []
+            }
+          },
+          {
+            "id": "q1",
+            "tool": "trial.Q",
+            "needs": [
+              "a0"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 24,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 150
+            },
+            "args": {
+              "duration_us": 139050,
+              "id": "q1",
+              "needs": [
+                "a0"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "W3": [
+      {
+        "i": 0,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b"
+            ],
+            "trace": 0,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1070000,
+              "id": "c0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [
+              "c0"
+            ],
+            "nodes": [
+              "b"
+            ],
+            "trace": 0,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 971000,
+              "id": "c1",
+              "needs": [
+                "c0"
+              ]
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b"
+            ],
+            "trace": 0,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 962000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "c3",
+            "tool": "trial.C",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b"
+            ],
+            "trace": 0,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 905000,
+              "id": "c3",
+              "needs": [
+                "c2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 1,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b"
+            ],
+            "trace": 1,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1056000,
+              "id": "c0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [
+              "c0"
+            ],
+            "nodes": [
+              "b"
+            ],
+            "trace": 1,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1016000,
+              "id": "c1",
+              "needs": [
+                "c0"
+              ]
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b"
+            ],
+            "trace": 1,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 903000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "c3",
+            "tool": "trial.C",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b"
+            ],
+            "trace": 1,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 936000,
+              "id": "c3",
+              "needs": [
+                "c2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 2,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b"
+            ],
+            "trace": 2,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1018000,
+              "id": "c0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [
+              "c0"
+            ],
+            "nodes": [
+              "b"
+            ],
+            "trace": 2,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 916000,
+              "id": "c1",
+              "needs": [
+                "c0"
+              ]
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b"
+            ],
+            "trace": 2,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 923000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "c3",
+            "tool": "trial.C",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b"
+            ],
+            "trace": 2,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 963000,
+              "id": "c3",
+              "needs": [
+                "c2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 3,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b"
+            ],
+            "trace": 3,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 989000,
+              "id": "c0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [
+              "c0"
+            ],
+            "nodes": [
+              "b"
+            ],
+            "trace": 3,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1034000,
+              "id": "c1",
+              "needs": [
+                "c0"
+              ]
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b"
+            ],
+            "trace": 3,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1055000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "c3",
+            "tool": "trial.C",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b"
+            ],
+            "trace": 3,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1069000,
+              "id": "c3",
+              "needs": [
+                "c2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 4,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 4,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 936000,
+              "id": "c0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [
+              "c0"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 4,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 999000,
+              "id": "c1",
+              "needs": [
+                "c0"
+              ]
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 4,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1079000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 5,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 5,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1046000,
+              "id": "c0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [
+              "c0"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 5,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 997000,
+              "id": "c1",
+              "needs": [
+                "c0"
+              ]
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 5,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1077000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 6,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 6,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 967000,
+              "id": "c0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [
+              "c0"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 6,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1029000,
+              "id": "c1",
+              "needs": [
+                "c0"
+              ]
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 6,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1062000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 7,
+        "arrival_ms": 0,
+        "source": "background",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 7,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1089000,
+              "id": "c0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [
+              "c0"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 7,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 980000,
+              "id": "c1",
+              "needs": [
+                "c0"
+              ]
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 7,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 939000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 8,
+        "arrival_ms": 50,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 8,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1092000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 9,
+        "arrival_ms": 250,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 9,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1061000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 10,
+        "arrival_ms": 450,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 10,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1081000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 11,
+        "arrival_ms": 650,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 11,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 933000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 12,
+        "arrival_ms": 850,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 12,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 942000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 13,
+        "arrival_ms": 1050,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 13,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1052000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 14,
+        "arrival_ms": 1250,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 14,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 910000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 15,
+        "arrival_ms": 1450,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 15,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1065000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 16,
+        "arrival_ms": 1650,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 16,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 967000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 17,
+        "arrival_ms": 1850,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 17,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 966000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 18,
+        "arrival_ms": 2050,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 18,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1023000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 19,
+        "arrival_ms": 2250,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 19,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 970000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 20,
+        "arrival_ms": 2450,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 20,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1094000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 21,
+        "arrival_ms": 2650,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 21,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1012000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 22,
+        "arrival_ms": 2850,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 22,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1004000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      },
+      {
+        "i": 23,
+        "arrival_ms": 3050,
+        "source": "ui",
+        "steps": [
+          {
+            "id": "c0",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 23,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1096000,
+              "id": "c0",
+              "needs": []
+            }
+          }
+        ]
+      }
+    ],
+    "W4": [
+      {
+        "i": 0,
+        "arrival_ms": 0,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 0,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1213200,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 1,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1010000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 2,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 980000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 3,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1149600,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 4,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 99300,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 1,
+        "arrival_ms": 250,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 1,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1269600,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 2,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 944000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 3,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1039000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 4,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1312800,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 5,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 105900,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 2,
+        "arrival_ms": 500,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 2,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1110000,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 3,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 953000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 4,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 980000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 5,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1160400,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 6,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 94700,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 3,
+        "arrival_ms": 750,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 3,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1090800,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 4,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 964000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 5,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 965000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 6,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1155600,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 7,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 95200,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 4,
+        "arrival_ms": 1000,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 4,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1261200,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 5,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 908000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 6,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 936000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 7,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1138800,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 8,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 104700,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 5,
+        "arrival_ms": 1250,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 5,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1202400,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 6,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 937000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 7,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 940000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 8,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1194000,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 9,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 95300,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 6,
+        "arrival_ms": 1500,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 6,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1108800,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 7,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 936000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 8,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1034000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 9,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1161600,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 10,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 109900,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 7,
+        "arrival_ms": 1750,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 7,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1231200,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 8,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 929000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 9,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 967000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 10,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1177200,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 11,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 93400,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 8,
+        "arrival_ms": 2000,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 8,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1092000,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 9,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1085000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 10,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1068000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 11,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1239600,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 12,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 104900,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 9,
+        "arrival_ms": 2250,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 9,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1216800,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 10,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1039000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 11,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1062000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 12,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1234800,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 13,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 94000,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 10,
+        "arrival_ms": 2500,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 10,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1084800,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 11,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 947000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 12,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1025000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 13,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1219200,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 14,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 95000,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 11,
+        "arrival_ms": 2750,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 11,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1290000,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 12,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 915000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 13,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 954000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 14,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1208400,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 15,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 103400,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 12,
+        "arrival_ms": 3000,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 12,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1113600,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 13,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 975000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 14,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1034000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 15,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1150800,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 16,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 101500,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 13,
+        "arrival_ms": 3250,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 13,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1198800,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 14,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 913000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 15,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 989000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 16,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1204800,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 17,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 92000,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 14,
+        "arrival_ms": 3500,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 14,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1194000,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 15,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1042000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 16,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 931000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 17,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1294800,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 18,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 96800,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 15,
+        "arrival_ms": 3750,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 15,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1240800,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 16,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 980000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 17,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1070000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 18,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1280400,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 19,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 95400,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 16,
+        "arrival_ms": 4000,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 16,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1116000,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 17,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 955000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 18,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 941000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 19,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1152000,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 20,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 94200,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 17,
+        "arrival_ms": 4250,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 17,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1284000,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 18,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1008000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 19,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1031000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 20,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1152000,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 21,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 94300,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 18,
+        "arrival_ms": 4500,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 18,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1306800,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 19,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1009000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 20,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1095000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 21,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1269600,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 22,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 100500,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 19,
+        "arrival_ms": 4750,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 19,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1190400,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 20,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 948000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 21,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 944000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 22,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1257600,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 23,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 99800,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 20,
+        "arrival_ms": 5000,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 20,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1236000,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 21,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1019000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 22,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1015000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 23,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1113600,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 24,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 93100,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 21,
+        "arrival_ms": 5250,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 21,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1250400,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 22,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1033000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 23,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 900000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 24,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1298400,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 25,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 103100,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 22,
+        "arrival_ms": 5500,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 22,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1209600,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 23,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1046000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 24,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 930000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 25,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1100400,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 26,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 103500,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "i": 23,
+        "arrival_ms": 5750,
+        "source": "standard",
+        "steps": [
+          {
+            "id": "i0",
+            "tool": "trial.I",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 23,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1129200,
+              "id": "i0",
+              "needs": []
+            }
+          },
+          {
+            "id": "c1",
+            "tool": "trial.C",
+            "needs": [],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 24,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 935000,
+              "id": "c1",
+              "needs": []
+            }
+          },
+          {
+            "id": "c2",
+            "tool": "trial.C",
+            "needs": [
+              "c1"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 25,
+            "profile": {
+              "cpu_m": 1000,
+              "mem_mib": 256,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1000
+            },
+            "args": {
+              "duration_us": 1005000,
+              "id": "c2",
+              "needs": [
+                "c1"
+              ]
+            }
+          },
+          {
+            "id": "i3",
+            "tool": "trial.I",
+            "needs": [
+              "c2"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 26,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 96,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 1200
+            },
+            "args": {
+              "duration_us": 1296000,
+              "id": "i3",
+              "needs": [
+                "c2"
+              ]
+            }
+          },
+          {
+            "id": "j4",
+            "tool": "trial.J",
+            "needs": [
+              "i0",
+              "i3"
+            ],
+            "nodes": [
+              "b",
+              "c"
+            ],
+            "trace": 27,
+            "profile": {
+              "cpu_m": 100,
+              "mem_mib": 64,
+              "gpu_mib": 0,
+              "gateway_slots": 0,
+              "input_bytes": 0,
+              "estimated_ms": 100
+            },
+            "args": {
+              "duration_us": 106700,
+              "id": "j4",
+              "needs": [
+                "i0",
+                "i3"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "mode": "development"
+}

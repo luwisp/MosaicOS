@@ -1,0 +1,17 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "input.json": "2a8180a9c9721e16e505af137e9b349c4751dca4b79ed45104f687cfc9c4dcf1"
+    },
+    "C": {
+      "input.json": "b947d1f4668f397f3c4a474ac8974c74e9e5702e23c2bab70ed8ff71a9204913"
+    }
+  },
+  "shards": {},
+  "outputs": [],
+  "unauthorized": false
+}

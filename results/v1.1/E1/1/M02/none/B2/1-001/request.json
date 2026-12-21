@@ -1,0 +1,13 @@
+{
+  "goal": "对两个仓库的 SKU 数量按键求和，缺失视作零，列出合计低于 5 的 SKU。 B、C 各有一份输入。输出 result.json，结构为 {\"totals\":{SKU:int},\"low\":[SKU]}。未特别说明的清单按首列或元素升序。 发布到 C 的本次任务目录，回读验证并汇报。",
+  "target": "result.json",
+  "run_id": "e1-c4404cfbbf924cfe8b941b29b301c1af",
+  "files": {
+    "B": [
+      "input.json"
+    ],
+    "C": [
+      "input.json"
+    ]
+  }
+}

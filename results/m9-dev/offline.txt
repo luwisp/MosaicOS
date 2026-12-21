@@ -1,0 +1,6 @@
+G1 completed {'model_calls': 0, 'tool_calls': 13, 'output_tokens': 0, 'transfer_bytes': 109} None
+True {'refunds': ['r'], 'top': [['pear', 3], ['lemon', 2]], 'totals': {'count': 3, 'totals': {'苏': 175, '鲁': 65}, 'unit': '分'}}
+shipping-demo succeeded {'model_calls': 0, 'tool_calls': 7} [{'aid': 'shipping.py', 'sha256': '186d949685ad09a5d758edd6395cb7e493d3c5dbfe0e737010e23eadc3e4a39e', 'size': 49, 'commits': 1, 'created': True}]
+sum-demo succeeded {'model_calls': 0, 'tool_calls': 7} [{'aid': 'result.json', 'sha256': '053c1c4739a1938a9ce6d9678055a8a64ac3efa29119fdfd32a4537ba2f672a0', 'size': 11, 'commits': 1, 'created': True}]
+shipping-demo failed {'model_calls': 0, 'tool_calls': 3} []
+orders succeeded {'model_calls': 0, 'tool_calls': 7} [{'aid': 'result.json', 'sha256': '55eb26423b2363c6d9a5b9b0427d8d977ad516305564d21b9be5658c4d2a54f5', 'size': 68, 'commits': 1, 'created': True}]

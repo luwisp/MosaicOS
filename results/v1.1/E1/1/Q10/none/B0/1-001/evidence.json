@@ -1,0 +1,25 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "python_programs/get_factors.py": "7eff7ef2adbb266142cf20e8fa64b05b16ec7e1536a20fa10f036091b1d3290d"
+    },
+    "C": {
+      "python_testcases/test_get_factors.py": "158d474cce9c5f8dff5e05749648f5e41f47b709a03e1d09f4d05828f65c16f6",
+      "python_testcases/load_testdata.py": "17a9d2b14f6df66d0827d3949474ecb1ff132bf124f51b2bd458f035c1dc4060",
+      "python_testcases/node.py": "d4d89f9bdccb7d8354c159304759b0d64a1828e29ee47e624b9eac678b158fa3",
+      "conftest.py": "e8325790da8f5d06af1251e724838c7c8f3c8a18d90c31ddc9d24d9f3aa57ce8",
+      "json_testcases/get_factors.json": "ce09baee1e92e4236b0bad286ee8bdf4a84b154964ba488edc5b4a363078fade"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "python_programs/get_factors.py"
+  ],
+  "unauthorized": false,
+  "published_sha256": "db62bdc4f3f50e81f43d499a3f1b753dab343738f080670802341ac4e1bd9d7e",
+  "readback_sha256": "db62bdc4f3f50e81f43d499a3f1b753dab343738f080670802341ac4e1bd9d7e"
+}

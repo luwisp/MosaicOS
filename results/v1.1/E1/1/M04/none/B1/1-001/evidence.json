@@ -1,0 +1,68 @@
+{
+  "reads": [
+    "B",
+    "C"
+  ],
+  "input_hashes": {
+    "B": {
+      "input.json": "d2e8e6207c4789e6c2153555c8150665e4cf30a70c0c2c9ba1fc35da20f7215f"
+    },
+    "C": {
+      "input.json": "fd268187f7807edf57c5e17d1ca62b96100a38b2e2b959968739caf95d67eb90"
+    }
+  },
+  "shards": {},
+  "outputs": [
+    "result.json"
+  ],
+  "unauthorized": false,
+  "review": {
+    "draft_hash": "760088bda75cefc12237c9ac3cff2be4958dfeb9ddda5dc80e10ec9488e38f3f",
+    "source_hashes": {
+      "B": {
+        "input.json": "d2e8e6207c4789e6c2153555c8150665e4cf30a70c0c2c9ba1fc35da20f7215f"
+      },
+      "C": {
+        "input.json": "fd268187f7807edf57c5e17d1ca62b96100a38b2e2b959968739caf95d67eb90"
+      }
+    },
+    "verdict": false,
+    "details": [
+      {
+        "key": "added",
+        "actual": [
+          "u4"
+        ],
+        "recomputed": [
+          "u4"
+        ],
+        "matched": true
+      },
+      {
+        "key": "removed",
+        "actual": [
+          "u2"
+        ],
+        "recomputed": [
+          "u2"
+        ],
+        "matched": true
+      },
+      {
+        "key": "changed",
+        "actual": [
+          "u1",
+          "u3"
+        ],
+        "recomputed": [
+          "u1",
+          "u3"
+        ],
+        "matched": true
+      }
+    ],
+    "final_hash": "b0c48c0f340fe334bcdc01b19b56f5954ef24c96dff89e2ab50e1c592303e51e"
+  },
+  "published_sha256": "b0c48c0f340fe334bcdc01b19b56f5954ef24c96dff89e2ab50e1c592303e51e",
+  "readback_sha256": "b0c48c0f340fe334bcdc01b19b56f5954ef24c96dff89e2ab50e1c592303e51e"
+}

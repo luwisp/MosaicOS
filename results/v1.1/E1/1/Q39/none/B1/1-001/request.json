@@ -1,0 +1,16 @@
+{
+  "goal": "修复 python_programs/topological_ordering.py 中的程序，使其符合函数说明并通过项目测试。保持公开接口，只能修改该文件，不得修改测试或按样例硬编码。提交补丁、运行测试并报告结果。",
+  "target": "python_programs/topological_ordering.py",
+  "run_id": "e1-7bbea2da90114e44a221f3fe4acc93cf",
+  "files": {
+    "B": [
+      "python_programs/topological_ordering.py"
+    ],
+    "C": [
+      "python_testcases/test_topological_ordering.py",
+      "python_testcases/load_testdata.py",
+      "python_testcases/node.py",
+      "conftest.py"
+    ]
+  }
+}

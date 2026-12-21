@@ -1,0 +1,9 @@
+{
+  "model_calls": 1,
+  "tool_calls": 2,
+  "prompt_tokens": 549,
+  "completion_tokens": 22,
+  "request_sha256": "e74de4d661cc62a1f4c6db02eaaf8be8a556884e261161891f2deaca88eec180",
+  "cached_tokens": 384,
+  "model": "deepseek-flash"
+}

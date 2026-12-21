@@ -1,0 +1,12 @@
+{
+  "allow": [["pwd"], ["whoami"], ["uname", "-s"], ["uname", "-a"], ["git", "status"], ["ls"]],
+  "audit": [["python3", "--version"], ["true"], ["pytest"], ["pytest", "-q"], ["ruff", "check"], ["git", "diff"]],
+  "deny": [["rm", "-rf", "/"], ["rm", "-fr", "/"]],
+  "deny_executables": ["sudo", "su", "doas", "pkexec", "rm", "shred"],
+  "deny_contains": [".ssh", ".credentials", "auth.json", "/etc/shadow", "/proc/", ".env", ".netrc"],
+  "tools": {
+    "discover": "L0", "poll_task": "L0", "state_get": "L0", "memory_query": "L0",
+    "create_session": "L1", "send_sync": "L1", "send_async": "L1", "cancel_task": "L1",
+    "state_put": "L1", "memory_put": "L1"
+  }
+}
